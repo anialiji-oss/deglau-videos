@@ -1,0 +1,145 @@
+EVERY LAST GRAIN – Wüste Sandkorn für Sandkorn leer räumen (Incremental)
+Stand: 28.11.2026 – alle Clips 1080p mit Ton, keine Facecam, keine Streams, keine TikTok-Reuploads.
+Menütexte und Preise wurden aus Bildern in voller Auflösung abgelesen (genau wie im Spiel).
+
+======================================================================
+GEPRÜFTE FAKTEN
+======================================================================
+
+1) OFFIZIELLE SEITE / ENTWICKLER / PLATTFORM / PREIS
+   - Entwickler: OLIVER KUSO (Solo-Entwickler, Unity).
+   - Offizielle Seite: https://oliver-kuso.itch.io/every-last-grain
+     -> Browser-Spiel (HTML5), "Run game", kein Download. Kategorie "Free" -> KOSTENLOS. Status "In development"
+        (Demo). Bewertung 4.8/5 (193 Bewertungen). Laut Seite "Published 9 days ago" -> ca. 19.11.2026.
+        Maus + Tastatur, am besten im Vollbild. Handy/Tablet werden nicht unterstützt.
+   - Zweite offizielle Spielmöglichkeit: mana.gs/game/every-last-grain ("Play Now", kein Preis), dort KOOP für 1–4 Spieler,
+     Desktop-Browser. DangerouslyFunny hat auf mana.gs gespielt (Einblendung "mana.gs – To exit full screen").
+   - STEAM: noch KEINE Steam-Seite. Der Entwickler schreibt in den itch-Kommentaren: "it's definitely coming to Steam!"
+     und wartet auf die Freischaltung seines Steamworks-Kontos. Die Vollversion soll mehr Gebiete, größere Maschinen und
+     Überraschungen weiter unten bekommen (angekündigt: Oasen, ein Schiffswrack, eine Pyramide, ein Sandsturm).
+   - "everylastgrain.net": NICHT bestätigt. Es gibt viele Fan-/Werbe-Domains (everylastgraingame.com/.app, everylastgrain.org/.cc,
+     every-last-grain.wiki, playeverylastgrain.com), alle NICHT offiziell. Offiziell sind nur itch.io (Oliver Kuso) und mana.gs.
+   - NICHT verwechseln: "50 Trillion Grains Of Sand" (Steam) ist ein anderes Spiel.
+   - ACHTUNG KLON: Es gibt ein ZWEITES Spiel mit dem gleichen Namen (Dollar statt Münzen, "LOT EDGE"/"PARKING LOT",
+     Skill Points, "SUPPLY TERMINAL", Wasserzeichen everylastgrain.app, "2.5D Oasis Edition"). Das ist NICHT das Original.
+     13 YouTube-Videos zeigen den Klon -> alle aussortiert (Liste in quellen.txt).
+
+2) OFFIZIELLER TRAILER
+   - KEINEN gefunden: weder auf itch.io noch auf mana.gs (nur 3 Bilder) noch auf YouTube (Suchen "Every Last Grain trailer",
+     "Oliver Kuso Every Last Grain"). -> keine trailer.mp4.
+
+3) ANZAHL KÖRNER / ABLAUF
+   - Anzeige oben links: "1.6T grains left" (1,6 Billionen Körner, englisch "1.6 trillion"). Ganz am Anfang: "0 / 1" und
+     "Pick up a grain" – man hebt wirklich EIN Korn mit den Fingern auf.
+   - Ablauf: Korn/Sand zum OFEN ("Furnace – bring sand here to melt it", "melting: 4 s left") -> Glasscheiben ->
+     Verkaufstheke ("Sell counter – glass panes sell for 1 coin a grain").
+     Erstes Korn verkauft -> "+1 coin", nächstes Ziel "Earn 3 coins for your first upgrade".
+     Beispiel kurz danach: "1 pane, 6 grains – Sell for 6 coins".
+   - Der Preis pro Korn steigt durch "Finer glass": 1 -> 1.2 -> 1.4 -> 1.6 -> 1.8 -> 2 coins a grain.
+   - Riesige Verkäufe später: "+160,000 coins", "+46,400,000,000 coins", ganz am Ende "+2,053,478,110,322 coins"
+     (9 Scheiben, 883,239,055,161 Körner, 2 coins a grain).
+
+4) SHOP ("Shop", 4 Reiter: Tools / Carriers / Tool upgrades / Body and furnace) – PREISE (abgelesen)
+   Werkzeuge (Tools), immer eins nach dem anderen freigeschaltet:
+     Fingers ............ Start ("pinching")
+     Teaspoon ........... 33        "Scoops instead of pinching"
+     Trowel (Kelle) ..... 1,375     "15x faster than the teaspoon"
+     Shovel (Schaufel) .. 120K      "7x faster than the trowel"           <- 120K STIMMT
+     Backpack vacuum .... 2M        "Sucks up sand as you walk"
+     Metal detector ..... 300K      "Hear finds under the sand"
+     Buggy hose ......... 12M       "Drive out, hose up a trailer of sand, drive it home"
+     Dune sucker ........ 50M       (deutsch "Dünensauger: An einer Düne parken, sie häppchenweise wegsaugen")
+     Sand barge ......... 120B      "Drive it through the dunes and cut a canyon" (deutsch "Sandkahn")
+     Desert eater ....... Preis in keinem Video lesbar ("Needs the Sand barge", deutsch "Wüstenfresser")
+   Behälter (Carriers):
+     Hand -> Pocket 3 ("Carries 50 grains") -> Bucket 220 ("Carries 6,000 grains") -> Wheelbarrow 30K ("Carries 50,000 grains")
+     Bigger pocket 20 (dann 36 …), Bigger bucket 800, Bigger wheelbarrow 30K … 175K, Bigger vacuum tank (braucht den Sauger).
+   Body and furnace: Strong legs 200, Long stride 30 (später 1,920), Hotter furnace 2,000 (später 20M), Long chute 80,
+     Finer glass 30 (später 1,800 / 108K / 388M).
+   Tool upgrades: z. B. "Fingers: more per pinch" (2, 3, 5, 7, dann 10 Körner), "Teaspoon: quicker", "Shovel: quicker 145K",
+     "Shovel: bigger blade 426K", "Vacuum: stronger motor", "Vacuum: longer hose".
+   - Das Spiel gibt es auch auf DEUTSCH (Heaven): "Laden", "Werkzeuge", "Behälter", "Körper und Ofen", "1,6 Münzen pro Korn".
+
+5) WAS MAN TIEF UNTEN FINDET
+   - Funde ("finds", mit Metalldetektor hörbar) – gesehen: Pile of old coins, Pot of old coins, Toy camel, Big old bone
+     (deutsch "Großer alter Knochen"), Oil lamp, Treasure chest. Funde verkauft man an der Theke mit den Scheiben.
+     itch-Seite: "14 finds. One of them is very special." Endstatistik (DangerouslyFunny): "Finds dug up 27".
+   - Ganz unten: eine VERSCHÜTTETE STADT mit Ruinen, Marktständen (gestreifte Stoffdächer), Brunnen und einem großen
+     TEMPEL-GEBÄUDE mit Schatztruhe. Endstatistik: "Ruins uncovered 2 of 2".
+     mana.gs nennt es "an entire temple". Im Abspann: "It even came with a town that was buried under the sand."
+   - Ein SANDWURM: Beim Fahren mit dem Desert eater erscheint "The worm is coming for you!", der Wurm ist im Bild zu sehen.
+     Danach "The worm has left: its dunes are gone." (mana.gs: "something under the sand starts to move").
+   - Am Ende: "1 grain left – Pick up the last grain by hand" -> "The last grain – Pick it up". Abspann:
+     "You just sold the last grain of sand." / "The whole desert is gone. You sold every last grain." /
+     "With the sand gone, your land finally looks like the picture." (Zeichnung eines Hauses) / "It even came with a town that
+     was buried under the sand." / "So you sit down on your own land. Not bad for a pile of sand."
+   - Endbildschirm "The desert is empty": Time played 4 h 43 min, Grains removed 1.6T, Glass panes sold 111, Coins earned 3.6T,
+     Finds dug up 27, Ruins uncovered 2 of 2, Things bought 50 (DangerouslyFunny).
+
+6) WIDERSPRÜCHE
+   - "Tasche/Rucksack 50 Körner": Die Tasche heißt "Pocket" (deutsch "Tasche") und trägt 50 Körner. Der "Rucksack" ist der
+     Backpack VACUUM (Sauger, 2M), kein Behälter.
+   - "verschüttetes Haus": Im Spiel ist es eine ganze verschüttete STADT plus Tempel. Ein "Haus" gibt es nur als Zeichnung im Abspann.
+   - Spieldauer: mana.gs sagt "60 to 90 minutes"; DangerouslyFunny hatte 4 h 43 min, Unemployed George zeigt 100 % in 73 min (geschnitten).
+   - Funde: itch "14 finds" <-> Endstatistik "27" (vermutlich mehrfach gefundene Sachen wie "Pot of old coins x2").
+   - Webseite "everylastgrain.net" und viele andere Domains sind nicht offiziell (s. o.).
+   - Es gibt einen KLON gleichen Namens, nicht verwechseln (s. o.).
+
+======================================================================
+CLIPS
+======================================================================
+Quellen: G = Unemployed George "I Played 100% of Every Last Grain" https://www.youtube.com/watch?v=-3oVi87R37w (26.11.)
+         D = DangerouslyFunny "Every. Last. Grain." https://www.youtube.com/watch?v=wU613pWdvEY (27.11., auf mana.gs gespielt)
+         H = Heaven "Ein neues Wüsten Incremental ist da!" https://www.youtube.com/watch?v=SnEhgk2QvQE (27.11., DEUTSCHES Menü)
+
+01 ERSTES KORN / WÜSTE MIT ZÄHLER
+01a_erstes-korn_1.6T-grains-left_pick-up-a-grain_UnemployedGeorge.mp4   G 0:26–0:37  leere Wüste, "1.6T grains left", "0 / 1", "Pick up a grain", Korn aufheben, zum Ofen
+01b_start_wueste_pick-up-a-grain_DangerouslyFunny.mp4                    D 0:00–0:12  Spielstart, weite Wüste, "Pick up a grain"
+
+02 OFEN / GLAS / COINS
+02a_ofen_glas-verkaufen_plus-1-coin_UnemployedGeorge.mp4                 G 0:34–0:44  Korn in den Ofen, zur Theke, "+1 coin"
+02b_glas-verkaufen_plus-160000-coins_UnemployedGeorge.mp4                G 26:14–26:24 Scheiben verkaufen "+160,000 coins", danach Shop (Buggy hose 12M)
+02c_letzte-scheiben_plus-2-billionen-coins_UnemployedGeorge.mp4          G 1:11:52–1:12:06 Glasregal, "The last pane" in den Ofen, Funde-Liste, "+2,053,478,110,322 coins"
+
+03 SHOP (Preise lesbar)
+03a_shop_teeloeffel-33_tasche-3_DangerouslyFunny.mp4                     D 0:57–1:08  erster Shop: Teaspoon 33, Pocket 3 ("Carries 50 grains"), Fingers-Upgrade
+03b_shop_eimer-220_groessere-tasche_UnemployedGeorge.mp4                 G 2:22–2:32  Trowel 1,375; Bucket 220 ("Carries 6,000 grains"), Bigger pocket 20
+03c_shop_kelle-trowel-1375_UnemployedGeorge.mp4                          G 2:40–2:50  Trowel 1,375 ("15x faster than the teaspoon")
+03d_shop_schaufel-shovel-120K_UnemployedGeorge.mp4                       G 11:09–11:20 Shovel 120K kaufen, danach Backpack vacuum 2M
+03e_shop_backpack-vacuum-2M_metal-detector-300K_UnemployedGeorge.mp4     G 18:35–18:46 Backpack vacuum 2M, Metal detector 300K, Dune sucker gesperrt
+03f_shop_buggy-hose-12M_UnemployedGeorge.mp4                             G 26:40–26:52 Buggy hose 12M, Dune sucker, Sand barge; Bigger vacuum tank
+03g_laden-deutsch_duenensauger-50M_Heaven.mp4                            H 29:34–29:48 DEUTSCHER Laden: Dünensauger 50M, Sandkahn, Wüstenfresser, Upgrades
+03h_shop_sand-barge-120B_desert-eater_UnemployedGeorge.mp4               G 41:35–41:47 Hotter furnace 20M, Sand barge 120B, Desert eater, Shovel-Upgrades
+
+04 GRABEN – LOCH WIRD TIEFER
+04a_graben_teeloeffel_UnemployedGeorge.mp4                               G 3:08–3:20  (1 s Shop am Anfang) Graben mit Teelöffel, Eimer daneben
+04b_graben_kelle_fund-grosser-alter-knochen_UnemployedGeorge.mp4         G 7:18–7:30  Graben mit Kelle, Fund "Big old bone"
+04c_graben_schaufel-eimer_tiefes-loch_UnemployedGeorge.mp4               G 18:15–18:26 Schaufel + blauer Eimer, tiefes dunkles Loch
+04d_backpack-vacuum_krater-saugen_UnemployedGeorge.mp4                   G 26:24–26:37 Backpack-Sauger saugt einen großen Krater
+
+05 SPÄTERE UPGRADES / MASCHINEN / FAHRZEUGE
+05a_buggy-hose_duene-absaugen_UnemployedGeorge.mp4                       G 40:00–40:12 Buggy mit Schlauch saugt Dünen ab
+05b_dune-sucker_lkw-mit-rutsche_UnemployedGeorge.mp4                     G 44:20–44:32 "+46,400,000,000 coins", Dune-sucker-LKW (DUNEWORKS) am Lager, Buggy
+05c_sand-barge_canyon-schneiden_UnemployedGeorge.mp4                     G 48:00–48:12 Sand barge schneidet einen Canyon in die Dünen
+05d_desert-eater_riesenmaschine_UnemployedGeorge.mp4                     G 56:00–56:12 Desert eater frisst Dünen, Nahaufnahme der Fräse
+05e_wurm-kommt_the-worm-is-coming_UnemployedGeorge.mp4                   G 1:00:34–1:00:46 "The worm is coming for you!", Sandwurm im Bild
+
+06 FUNDE
+06a_fund_haufen-alter-muenzen_UnemployedGeorge.mp4                       G 5:59–6:11  "Pile of old coins" ausgraben
+06b_fund_topf-alter-muenzen_UnemployedGeorge.mp4                         G 7:32–7:46  "Pot of old coins" (Tonkrug) ausgraben
+06c_fund_spielzeug-kamel_UnemployedGeorge.mp4                            G 8:58–9:10  "Toy camel" ausgraben
+06d_fund_grosser-alter-knochen_Heaven.mp4                                H 27:02–27:14 "Großer alter Knochen – Erst freigraben, dann rausziehen" (deutsch)
+
+07 GANZ UNTEN / ENDE
+07a_das-letzte-korn_UnemployedGeorge.mp4                                 G 1:11:08–1:11:20 "The worm has left", "The last grain – Pick it up"
+07b_weg-zur-verschuetteten-stadt_ruinen_UnemployedGeorge.mp4             G 1:12:24–1:12:38 leerer Wüstenboden, Ruinen tauchen auf
+07c_verschuettete-stadt_marktstaende-brunnen_UnemployedGeorge.mp4        G 1:12:46–1:12:58 Stadt mit Marktständen, Brunnen, Mauern
+07d_tempel-gebaeude_schatztruhe_UnemployedGeorge.mp4                     G 1:13:00–1:13:12 großes Tempel-Gebäude, innen eine Schatztruhe
+07e_ende_stadt-unter-dem-sand_DangerouslyFunny.mp4                       D 1:26:16–1:26:30 Abspann: "You sold every last grain", Figur vor Tempel, Hauszeichnung
+07f_endstatistik_desert-is-empty_DangerouslyFunny.mp4                    D 1:26:40–1:26:52 "The desert is empty" (4 h 43 min, 1.6T, 111 Scheiben, 3.6T Coins)
+
+SHOWCASE
+0_showcase_riesige-duenen-desert-eater_UnemployedGeorge.mp4              G 54:30–54:42 Desert eater fährt durch ein riesiges Dünenmeer
+0_showcase_tiefer-canyon_DangerouslyFunny.mp4                            D 1:20:30–1:20:42 tiefer Canyon, Ruinen freigelegt, Desert eater
+0_showcase_viel-glas_ofen-scheiben_UnemployedGeorge.mp4                  G 15:08–15:20 Ofen, große Glasscheibe, Verkaufstheke (am Ende kurz Shop)
+(Weiteres "viel Glas": 02c – Glasregal voller Scheiben am Ende)
