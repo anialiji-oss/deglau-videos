@@ -1,0 +1,34 @@
+{
+ "background": {
+  "src": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/01b_start_wueste_pick-up-a-grain_DangerouslyFunny.mp4",
+  "time": 3.0,
+  "blur": 2,
+  "dark": 0.0
+ },
+ "objects": [
+  {
+   "src": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/05d_desert-eater_riesenmaschine_UnemployedGeorge.mp4",
+   "time": 3.0,
+   "x": 540,
+   "y": 1080,
+   "width": 900,
+   "stroke": 14,
+   "bright": 1.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "GANZE W\u00dcSTE",
+   "color": "#FFD000",
+   "y": 330,
+   "size": 170
+  },
+  {
+   "text": "LEER R\u00c4UMEN",
+   "color": "#FF3B8C",
+   "y": 1600,
+   "size": 160
+  }
+ ],
+ "output": "titelbild.jpg"
+}

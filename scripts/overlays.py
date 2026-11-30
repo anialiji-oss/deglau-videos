@@ -5,7 +5,7 @@ python3 scripts/overlays.py stamp   "GONE FOREVER" "#FF3B6B" 1.6 out.mov        
 python3 scripts/overlays.py counter "+$" 0 3800 2.5 out.mov                    # Geld-Box zählt hoch
 python3 scripts/overlays.py things  "MAGAZINE" 0 2 2.0 out.mov                 # Zähler 0 -> 2 "MAGAZINE"
 python3 scripts/overlays.py step    3 "RACE GEGEN YAGO" 3.0 out.mov            # Nummer-Kreis + Label-Schild oben links
-python3 scripts/overlays.py cta     4.0 out.mov                                # "FOLGEN" + "VIDEO SPEICHERN" mit Hand
+python3 scripts/overlays.py cta     4.0 out.mov ["FOLG MIR FÜR NEUE GAMES"]    # Folgen-Button (Text optional; GTA-Standard) + "VIDEO SPEICHERN"
 python3 scripts/overlays.py place   "EVELYN ANDREWS ANTIQUES" 2.5 out.mov       # gelbes Ortsschild (über Karte legen)
 python3 scripts/overlays.py liste   liste.json out.mov                          # Schritt-Liste zum Abfotografieren
     liste.json: {"title": "ALLE 12 UMSPANNWERKE", "sub": "Screenshot machen!", "dur": 9.0, "step": 0.18,
@@ -125,11 +125,11 @@ def step(num, label, dur, out):
     render(fn, dur, (W, H), out)
 
 
-def cta(dur, out):
+def cta(dur, out, line1="FOLG MIR FÜR MEHR GTA 6"):
     W, H = 900, 300
 
     def fn(im, t, dur):
-        for i, (txt, col, y) in enumerate([("FOLG MIR FÜR MEHR GTA 6", PINK, 70), ("VIDEO SPEICHERN", YEL, 200)]):
+        for i, (txt, col, y) in enumerate([(line1, PINK, 70), ("VIDEO SPEICHERN", YEL, 200)]):
             p = ease((t - i * 0.5) / 0.3)
             if p <= 0: continue
             card = Image.new("RGBA", (760, 110), (0, 0, 0, 0)); d = ImageDraw.Draw(card)
@@ -197,7 +197,7 @@ if __name__ == "__main__":
     elif k == "counter": counter(a[2], float(a[3]), float(a[4]), float(a[5]), a[6])
     elif k == "things": things(a[2], int(a[3]), int(a[4]), float(a[5]), a[6])
     elif k == "step": step(a[2], a[3], float(a[4]), a[5])
-    elif k == "cta": cta(float(a[2]), a[3])
+    elif k == "cta": cta(float(a[2]), a[3], *(a[4:5]))
     elif k == "place": place(a[2], float(a[3]), a[4])
     elif k == "liste": liste(a[2], a[3])
     print("ok", a[-1])

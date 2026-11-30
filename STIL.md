@@ -308,3 +308,6 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
   `#indiegame #gaming #newgames #whattoplay #steam #gamer #pcgaming #fyp #deglaugaming`
 - Auch erlaubt (allgemeine Plattform-/Genre-Tags): #steam #steamgames #pcgames #coop #multiplayer #simulator #horrorgame – je nach Spiel.
 - Bei GTA-Videos bleiben #gta6 #gtavi (das sind selbst große Hashtags), plus #gaming #whattoplay #fyp #deglaugaming.
+
+## Folgen-Button-Text (30.11.2026)
+- GTA-Videos: „FOLG MIR FÜR MEHR GTA 6“. Spiele-Videos (Steam/Indie): `python3 scripts/overlays.py cta DAUER out.mov "FOLG MIR FÜR NEUE GAMES"`.
