@@ -83,6 +83,19 @@ def build_captions(words, fixes, skip_ranges):
     return caps
 
 
+def cam_offset(cam, voice, sr=8000, secs=30):
+    """Wie viele Sekunden die Kamera-Aufnahme VOR der Stimme startet (Kreuzkorrelation der Tonspuren)."""
+    import numpy as np, subprocess as sp
+    rd = lambda f: np.frombuffer(sp.run(["ffmpeg", "-v", "error", "-i", f, "-t", str(secs + 20), "-ac", "1", "-ar", str(sr),
+                                         "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
+    a, b = rd(cam), rd(voice)[: sr * secs]
+    env = lambda x: np.abs(x) - np.abs(x).mean()
+    a, b = env(a), env(b); n = 1 << int(np.ceil(np.log2(len(a) + len(b))))
+    c = np.fft.irfft(np.fft.rfft(a, n) * np.conj(np.fft.rfft(b, n)), n)
+    lag = int(np.argmax(c)); lag = lag - n if lag > n // 2 else lag
+    return lag / sr
+
+
 def main(edit_path):
     base = os.path.dirname(os.path.abspath(edit_path))
     E = json.load(open(edit_path))
@@ -91,6 +104,9 @@ def main(edit_path):
     words = json.load(open(p(E["words"], base)))
     FLASH = E["flash"]; END = E["end"]
     src = {k: p(v, base) for k, v in E["sources"].items()}
+    FC = E.get("facecam")            # Facecam oben (Deglau 30.11.): {"src", "offset"(opt.), "h": 640, "crop": [x,y,w,h] Anteile (opt.)}
+    FH = FC.get("h", 640) if FC else 0
+    GH = H - FH                      # Höhe des Gameplay-Bereichs
 
     # ---- 1) Segmente einzeln rendern (9:16, exakte Länge) ----
     seg_files = []
@@ -113,18 +129,18 @@ def main(edit_path):
         if "fit" in sg:   # ganzes 16:9-Bild zeigen (Logos/Endbild), unscharfer Hintergrund dahinter
             fw = int(W * sg["fit"]) // 2 * 2
             vf = (f"setpts=(PTS-STARTPTS)/{speed:.5f},{pre}split[a][b];"
-                  f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=25:2,eq=brightness=-0.08[bg];"
+                  f"[a]scale={W}:{GH}:force_original_aspect_ratio=increase,crop={W}:{GH},boxblur=25:2,eq=brightness=-0.08[bg];"
                   f"[b]scale={fw}:-2:flags=lanczos[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,"
                   f"setsar=1,fps={FPS},tpad=stop_mode=clone:stop_duration=2")
         elif wide > 1.0:  # Standard (Deglau: Stufe 1.5): breiterer Ausschnitt, unscharfer Rand oben/unten
             vf = (f"setpts=(PTS-STARTPTS)/{speed:.5f},{pre}split[a][b];"
-                  f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=25:2,eq=brightness=-0.08[bg];"
+                  f"[a]scale={W}:{GH}:force_original_aspect_ratio=increase,crop={W}:{GH},boxblur=25:2,eq=brightness=-0.08[bg];"
                   f"[b]crop='min(iw,trunc(ih*9/16*{wide}/2)*2)':ih:(iw-ow)*{cx}:0,scale={W}:-2:flags=lanczos[fg];"
                   f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,fps={FPS},tpad=stop_mode=clone:stop_duration=2")
         else:
             vf = (f"setpts=(PTS-STARTPTS)/{speed:.5f},{pre}"
-                  f"crop=trunc(ih*9/16/{zoom}/2)*2:trunc(ih/{zoom}/2)*2:(iw-ow)*{cx}:(ih-oh)*{sg.get('cy', 0.5)},"
-                  f"scale={W}:{H}:flags=lanczos,setsar=1,fps={FPS},tpad=stop_mode=clone:stop_duration=2")
+                  f"crop=trunc(ih*{W}/{GH}/{zoom}/2)*2:trunc(ih/{zoom}/2)*2:(iw-ow)*{cx}:(ih-oh)*{sg.get('cy', 0.5)},"
+                  f"scale={W}:{GH}:flags=lanczos,setsar=1,fps={FPS},tpad=stop_mode=clone:stop_duration=2")
         f = os.path.join(tmp, f"seg{i:03d}.mp4")
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(ss), "-i", src[sg["src"][0]], "-an", "-vf", vf,
              "-frames:v", str(nfr), "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", f])
@@ -133,6 +149,25 @@ def main(edit_path):
     open(lst, "w").write("".join(f"file '{f}'\n" for f in seg_files))
     base_v = os.path.join(tmp, "base.mp4")
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", base_v])
+    if FC:
+        cam = p(FC["src"], base)
+        off = FC.get("offset")
+        if off is None:
+            off = cam_offset(cam, voice)
+            print(f"Facecam-Versatz automatisch: {off:+.3f} s")
+        cx, cy, cw, ch = FC.get("crop", [0.125, 0.06, 0.75, 0.79])
+        grade = ("colortemperature=temperature=5000:mix=0.8,eq=contrast=1.18:brightness=0.04:saturation=1.6:gamma=1.08,"
+                 "curves=master='0/0 0.25/0.2 0.75/0.82 1/1',split[x][y];[y]bilateral=sigmaS=6:sigmaR=0.06[sm];"
+                 "[x][sm]blend=all_mode=normal:all_opacity=0.55,unsharp=5:5:0.4,vignette=PI/6,") if FC.get("grade", True) else ""
+        mirror = "hflip," if FC.get("mirror") else ""
+        ss = max(0.0, off); pad = max(0.0, -off)
+        fcv = os.path.join(tmp, "facecam.mp4")
+        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ss:.3f}", "-i", cam, "-i", base_v, "-filter_complex",
+             f"[0:v]fps={FPS},setpts=PTS-STARTPTS,tpad=start_duration={pad:.3f}:start_mode=clone:stop_mode=clone:stop_duration=600,"
+             f"crop=iw*{cw}:ih*{ch}:iw*{cx}:ih*{cy},{mirror}scale={W}:{FH}:flags=lanczos,setsar=1,{grade}format=yuv420p[fc];"
+             f"[1:v]setsar=1[gp];[fc][gp]vstack=shortest=1,drawbox=x=0:y={FH-4}:w={W}:h=8:color=0xFFD000:t=fill,format=yuv420p[o]",
+             "-map", "[o]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", fcv])
+        base_v = fcv
 
     # ---- 2) Grafiken ----
     title = os.path.join(tmp, "title.png")
@@ -163,8 +198,8 @@ def main(edit_path):
          f"{dark}[g0];"
          f"color=white:s={W}x{H}:d=0.5,format=rgba,fade=out:st=0.05:d=0.45:alpha=1,setpts=PTS+{FLASH}/TB[fl];"
          f"[g0][fl]overlay=eof_action=pass[g1];"
-         f"[1:v]scale=175:-1[lg];[g1][lg]overlay=x=(W-w)/2+8:y=128[g2];"
-         f"[2:v]format=rgba[tt];[g2][tt]overlay=x=(W-w)/2:y=292:enable='lt(t,{FLASH})'[g3]")
+         + (f"[1:v]scale=150:-1[lg];[g1][lg]overlay=x=W-w-28:y=28[g2];" if FC else f"[1:v]scale=175:-1[lg];[g1][lg]overlay=x=(W-w)/2+8:y=128[g2];") +
+         f"[2:v]format=rgba[tt];[g2][tt]overlay=x=(W-w)/2:y={292 + (FH + 20 if FC else 0) - (292 if FC else 0)}:enable='lt(t,{FLASH})'[g3]")
     last = "g3"
     for j, (f, bw) in enumerate(big):
         t0, t1 = bw["t"]; y0 = bw["y"]; idx = 3 + j
@@ -184,7 +219,7 @@ def main(edit_path):
         else:
             pre = f"format=rgba,scale={sz}:-2,rotate=a='{ang}':c=none:ow=iw:oh=ih,fade=in:st={t0}:d=0.06:alpha=1,"
         v += (f";[{idx}:v]{pre}fade=out:st={t1-0.1}:d=0.1:alpha=1[ic{j}];"
-              f"[{last}][ic{j}]overlay=x=(W-w)/2+{ic.get('dx', 0)}:y={ic.get('y', 700)}:enable='between(t,{t0},{t1})'[ik{j}]")
+              f"[{last}][ic{j}]overlay=x=(W-w)/2+{ic.get('dx', 0)}:y={int(ic.get('y', 700) + (FH * 0.75 if FC else 0))}:enable='between(t,{t0},{t1})'[ik{j}]")
         last = f"ik{j}"
     cdir = os.path.join(tmp, "w"); os.makedirs(cdir)
     dt = []
@@ -195,7 +230,7 @@ def main(edit_path):
             fs -= 2
         col = E.get("caption_colors", {}).get(w.strip(".,!?").upper(), "white")   # Schlüsselwörter farbig (z. B. pink)
         dt.append(f"drawtext=fontfile={A}/caption.ttf:textfile={tf}:fontsize={fs}:fontcolor={col}:borderw=7:bordercolor=black:"
-                  f"x=(w-text_w)/2:y=h*0.57:enable='gte(t,{s:.3f})*lt(t,{e:.3f})'")
+                  f"x=(w-text_w)/2:y=h*{0.72 if FC else 0.57}:enable='gte(t,{s:.3f})*lt(t,{e:.3f})'")
     v += f";[{last}]" + ",".join(dt) + "[vout]"
 
     # ---- 4) Audio ----

@@ -315,3 +315,10 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 ## Stimme klarer – „B“ (Deglau, 30.11.2026)
 - Voice-FX hat jetzt zusätzlich EQ: -2 dB bei 200 Hz, +4 dB bei 3,5 kHz, +2 dB Höhen ab 9 kHz (Deglau klang etwas dumpf). Standard in render.py.
 - Deglau spricht sehr schnell (~260–275 Wörter/min, andere Creator ~200–245): Scripts lieber etwas kürzer halten.
+
+## Facecam-Layout (Deglau, 30.11.2026)
+- In edit.json: `"facecam": {"src": "kamera.mp4", "h": 640, "crop": [x,y,w,h] (Anteile, opt.), "offset": s (opt.), "mirror": false}`
+  -> oben 1080x640 Facecam (wärmer, Kontrast, Haut leicht geglättet, Vignette), gelber Trennstrich, darunter Gameplay in voller Breite (1080x1280).
+- Ohne "offset" wird der Versatz Kamera ↔ Stimme automatisch über den Ton bestimmt (Kamera-Video mit Ton schicken!).
+- Logo dann klein oben rechts, Einblendungen (icons) automatisch nach unten verschoben, Untertitel bei 72 % Höhe.
+- Kamera-Videos <25 MB: Deglau hat dafür `facecam_klein.ps1` auf seinem PC.

@@ -1,0 +1,618 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/every-last-grain/test_facecam_layout.mp4",
+ "sources": {
+  "06a": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/06a_fund_haufen-alter-muenzen_UnemployedGeorge.mp4",
+  "03f": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/03f_shop_buggy-hose-12M_UnemployedGeorge.mp4",
+  "07a": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/07a_das-letzte-korn_UnemployedGeorge.mp4",
+  "sdd": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/0_showcase_riesige-duenen-desert-eater_UnemployedGeorge.mp4",
+  "06d": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/06d_fund_grosser-alter-knochen_Heaven.mp4",
+  "03e": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/03e_shop_backpack-vacuum-2M_metal-detector-300K_UnemployedGeorge.mp4",
+  "04d": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/04d_backpack-vacuum_krater-saugen_UnemployedGeorge.mp4",
+  "07d": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/07d_tempel-gebaeude_schatztruhe_UnemployedGeorge.mp4",
+  "07f": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/07f_endstatistik_desert-is-empty_DangerouslyFunny.mp4",
+  "02b": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/02b_glas-verkaufen_plus-160000-coins_UnemployedGeorge.mp4",
+  "02a": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/02a_ofen_glas-verkaufen_plus-1-coin_UnemployedGeorge.mp4",
+  "04c": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/04c_graben_schaufel-eimer_tiefes-loch_UnemployedGeorge.mp4",
+  "07e": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/07e_ende_stadt-unter-dem-sand_DangerouslyFunny.mp4",
+  "03c": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/03c_shop_kelle-trowel-1375_UnemployedGeorge.mp4",
+  "03a": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/03a_shop_teeloeffel-33_tasche-3_DangerouslyFunny.mp4",
+  "stc": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/0_showcase_tiefer-canyon_DangerouslyFunny.mp4",
+  "04a": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/04a_graben_teeloeffel_UnemployedGeorge.mp4",
+  "05c": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/05c_sand-barge_canyon-schneiden_UnemployedGeorge.mp4",
+  "07c": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/07c_verschuettete-stadt_marktstaende-brunnen_UnemployedGeorge.mp4",
+  "03d": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/03d_shop_schaufel-shovel-120K_UnemployedGeorge.mp4",
+  "07b": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/07b_weg-zur-verschuetteten-stadt_ruinen_UnemployedGeorge.mp4",
+  "03g": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/03g_laden-deutsch_duenensauger-50M_Heaven.mp4",
+  "05e": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/05e_wurm-kommt_the-worm-is-coming_UnemployedGeorge.mp4",
+  "01b": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/01b_start_wueste_pick-up-a-grain_DangerouslyFunny.mp4",
+  "03b": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/03b_shop_eimer-220_groessere-tasche_UnemployedGeorge.mp4",
+  "05d": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/05d_desert-eater_riesenmaschine_UnemployedGeorge.mp4",
+  "01a": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/01a_erstes-korn_1.6T-grains-left_pick-up-a-grain_UnemployedGeorge.mp4",
+  "05a": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/05a_buggy-hose_duene-absaugen_UnemployedGeorge.mp4",
+  "svg": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/0_showcase_viel-glas_ofen-scheiben_UnemployedGeorge.mp4",
+  "05b": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/05b_dune-sucker_lkw-mit-rutsche_UnemployedGeorge.mp4",
+  "04b": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/04b_graben_kelle_fund-grosser-alter-knochen_UnemployedGeorge.mp4",
+  "02c": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/sand/02c_letzte-scheiben_plus-2-billionen-coins_UnemployedGeorge.mp4"
+ },
+ "_quellen": "Clips: Unemployed George, DangerouslyFunny, Heaven (YouTube) – Links in quellen_uebersicht.txt",
+ "flash": 4.6,
+ "end": 60.0,
+ "title": {
+  "lines": [
+   "Ganze Wüste",
+   "leer räumen"
+  ],
+  "emojis": [
+   "🏜️",
+   "🔥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "in",
+   ""
+  ],
+  [
+   "einen",
+   "ein"
+  ],
+  [
+   "griebt",
+   "grabt"
+  ]
+ ],
+ "caption_colors": {
+  "WÜSTE": "#FFD000",
+  "SANDKORN": "#FFD000",
+  "GLAS": "#3FC5FF",
+  "MÜNZE": "#39FF14",
+  "MASCHINEN": "#FF3B8C",
+  "SCHÄTZE": "#39FF14",
+  "STADT": "#FFD000",
+  "KOSTENLOS": "#39FF14",
+  "STEAM": "#3FC5FF"
+ },
+ "bigwords": [],
+ "icons": [
+  {
+   "img": "videos/every-last-grain/ov/pl_koerner.mov",
+   "t": [
+    1.6,
+    3.2
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/every-last-grain/ov/pl_muenze.mov",
+   "t": [
+    7.2,
+    8.4
+   ],
+   "spin": 0,
+   "size": 600,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/every-last-grain/ov/up.mov",
+   "t": [
+    8.8,
+    13.6
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 310,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/every-last-grain/ov/cta.mov",
+   "t": [
+    13.8,
+    17.4
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click",
+   "clicks": [
+    14.3
+   ]
+  },
+  {
+   "img": "videos/every-last-grain/ov/st_stadt.mov",
+   "t": [
+    21.8,
+    23.1
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/every-last-grain/ov/pl_gratis.mov",
+   "t": [
+    24.9,
+    26.5
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    26.95,
+    27.6
+   ],
+   "size": 260,
+   "y": 690,
+   "spin": 1.0,
+   "sfx": "steam_sound"
+  }
+ ],
+ "sfx": [],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.6
+   ],
+   "src": [
+    "sdd",
+    1.0,
+    null
+   ],
+   "_": "Hook Dünen"
+  },
+  {
+   "t": [
+    1.6,
+    3.0
+   ],
+   "src": [
+    "01a",
+    2.0,
+    null
+   ],
+   "_": "1.6T"
+  },
+  {
+   "t": [
+    3.0,
+    4.6
+   ],
+   "src": [
+    "01a",
+    5.0,
+    null
+   ],
+   "_": "Korn"
+  },
+  {
+   "t": [
+    4.6,
+    6.0
+   ],
+   "src": [
+    "02a",
+    1.0,
+    null
+   ],
+   "_": "Ofen"
+  },
+  {
+   "t": [
+    6.0,
+    7.9
+   ],
+   "src": [
+    "02a",
+    5.0,
+    null
+   ],
+   "_": "+1 coin"
+  },
+  {
+   "t": [
+    7.9,
+    9.7
+   ],
+   "src": [
+    "03a",
+    2.0,
+    null
+   ],
+   "_": "Shop"
+  },
+  {
+   "t": [
+    9.7,
+    10.6
+   ],
+   "src": [
+    "04a",
+    3.0,
+    null
+   ],
+   "_": "Teelöffel"
+  },
+  {
+   "t": [
+    10.6,
+    11.4
+   ],
+   "src": [
+    "04c",
+    3.0,
+    null
+   ],
+   "_": "Schaufel"
+  },
+  {
+   "t": [
+    11.4,
+    12.4
+   ],
+   "src": [
+    "04d",
+    3.0,
+    null
+   ],
+   "_": "Sauger"
+  },
+  {
+   "t": [
+    12.4,
+    13.8
+   ],
+   "src": [
+    "05d",
+    3.0,
+    null
+   ],
+   "_": "Maschine"
+  },
+  {
+   "t": [
+    13.8,
+    17.6
+   ],
+   "src": [
+    "05c",
+    2.0,
+    null
+   ],
+   "_": "Deglau"
+  },
+  {
+   "t": [
+    17.6,
+    19.6
+   ],
+   "src": [
+    "04c",
+    7.0,
+    null
+   ],
+   "_": "tief"
+  },
+  {
+   "t": [
+    19.6,
+    20.6
+   ],
+   "src": [
+    "06a",
+    4.0,
+    null
+   ],
+   "_": "Münzen"
+  },
+  {
+   "t": [
+    20.6,
+    21.4
+   ],
+   "src": [
+    "06d",
+    4.0,
+    null
+   ],
+   "_": "Knochen"
+  },
+  {
+   "t": [
+    21.4,
+    23.0
+   ],
+   "src": [
+    "07c",
+    2.0,
+    null
+   ],
+   "_": "Stadt"
+  },
+  {
+   "t": [
+    23.0,
+    25.0
+   ],
+   "src": [
+    "07d",
+    2.0,
+    null
+   ],
+   "_": "Tempel"
+  },
+  {
+   "t": [
+    25.0,
+    27.0
+   ],
+   "src": [
+    "05e",
+    3.0,
+    null
+   ],
+   "_": "Wurm"
+  },
+  {
+   "t": [
+    27.0,
+    29.6
+   ],
+   "src": [
+    "sdd",
+    6.0,
+    null
+   ],
+   "_": "Outro"
+  },
+  {
+   "t": [
+    29.6,
+    31.2
+   ],
+   "src": [
+    "stc",
+    1,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    31.2,
+    32.8
+   ],
+   "src": [
+    "svg",
+    2,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    32.8,
+    34.4
+   ],
+   "src": [
+    "05a",
+    2,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    34.4,
+    36.0
+   ],
+   "src": [
+    "05b",
+    3,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    36.0,
+    37.6
+   ],
+   "src": [
+    "07b",
+    3,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    37.6,
+    39.2
+   ],
+   "src": [
+    "04b",
+    3,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    39.2,
+    40.8
+   ],
+   "src": [
+    "05d",
+    7,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    40.8,
+    42.4
+   ],
+   "src": [
+    "01b",
+    3,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    42.4,
+    44.0
+   ],
+   "src": [
+    "07e",
+    2,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    44.0,
+    45.6
+   ],
+   "src": [
+    "stc",
+    6,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    45.6,
+    47.2
+   ],
+   "src": [
+    "svg",
+    7,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    47.2,
+    48.8
+   ],
+   "src": [
+    "05a",
+    7,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    48.8,
+    50.4
+   ],
+   "src": [
+    "05c",
+    7,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    50.4,
+    52.0
+   ],
+   "src": [
+    "07c",
+    7,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    52.0,
+    53.6
+   ],
+   "src": [
+    "sdd",
+    9,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    53.6,
+    55.2
+   ],
+   "src": [
+    "04d",
+    8,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    55.2,
+    56.8
+   ],
+   "src": [
+    "05e",
+    7,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    56.8,
+    58.4
+   ],
+   "src": [
+    "02c",
+    3,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    58.4,
+    60.0
+   ],
+   "src": [
+    "07d",
+    7,
+    null
+   ],
+   "_": "Montage"
+  }
+ ],
+ "facecam": {
+  "src": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/facecam/cam_test.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0.125,
+   0.12,
+   0.75,
+   0.79
+  ]
+ }
+}
