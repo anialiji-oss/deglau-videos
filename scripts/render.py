@@ -205,7 +205,9 @@ def main(edit_path):
     n0 = 3 + len(big) + len(icons)        # Index der Voice-Eingabe
     ms = lambda t: max(0, int(round(t * 1000)))
     # Stimme glätten (Deglau 22.11.: Spitzen/Zischen beim Sprechen zu laut): Rumpeln weg, De-Esser, Kompressor, Limiter
-    vfx = ("highpass=f=70,deesser=i=0.5:m=0.5:f=0.5:s=o,acompressor=threshold=0.125:ratio=3:attack=4:release=90:makeup=2.2,"
+    vfx = ("highpass=f=70,"
+           "equalizer=f=200:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=4,equalizer=f=9000:t=h:w=0.7:g=2,"   # Klarheit „B“ (Deglau 30.11.)
+           "deesser=i=0.5:m=0.5:f=0.5:s=o,acompressor=threshold=0.125:ratio=3:attack=4:release=90:makeup=2.2,"
            "alimiter=limit=0.7:level=false," if E.get("voice_fx", True) else "")
     a = (f"[{n0}:a]{vfx}aformat=sample_rates=48000:channel_layouts=stereo[vo];"
          f"[{n0+1}:a]atrim=0:{FLASH},volume={VOL['bgm']},afade=out:st={FLASH-0.15}:d=0.15,aformat=sample_rates=48000:channel_layouts=stereo[bgm];"

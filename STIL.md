@@ -311,3 +311,7 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 
 ## Folgen-Button-Text (30.11.2026)
 - GTA-Videos: „FOLG MIR FÜR MEHR GTA 6“. Spiele-Videos (Steam/Indie): `python3 scripts/overlays.py cta DAUER out.mov "FOLG MIR FÜR NEUE GAMES"`.
+
+## Stimme klarer – „B“ (Deglau, 30.11.2026)
+- Voice-FX hat jetzt zusätzlich EQ: -2 dB bei 200 Hz, +4 dB bei 3,5 kHz, +2 dB Höhen ab 9 kHz (Deglau klang etwas dumpf). Standard in render.py.
+- Deglau spricht sehr schnell (~260–275 Wörter/min, andere Creator ~200–245): Scripts lieber etwas kürzer halten.
