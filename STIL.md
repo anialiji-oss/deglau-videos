@@ -322,3 +322,5 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - Ohne "offset" wird der Versatz Kamera ↔ Stimme automatisch über den Ton bestimmt (Kamera-Video mit Ton schicken!).
 - Logo dann klein oben rechts, Einblendungen (icons) automatisch nach unten verschoben, Untertitel bei 72 % Höhe.
 - Kamera-Videos <25 MB: Deglau hat dafür `facecam_klein.ps1` auf seinem PC.
+- (01.12.) Facecam NUR solange Deglau spricht (bis letztes Wort + 0,4 s, oder `"until": s`). Danach volles Gameplay (9:16) ohne Kamera, Logo wieder oben Mitte.
+- Deglau spricht am liebsten satzweise in einzelnen Kamera-Clips → beste Version je Satz nehmen, Versprecher raus, zu einem Clip zusammensetzen (Ton aus Kamera ist ok, CapCut-Mikro klingt etwas voller).
