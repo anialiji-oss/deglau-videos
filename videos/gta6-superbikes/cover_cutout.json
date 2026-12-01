@@ -1,0 +1,40 @@
+{
+ "background": {
+  "src": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/0_showcase_alvino-nacht-vice-city_lucidvibes.mp4",
+  "time": 4.0,
+  "blur": 3,
+  "dark": 0.0
+ },
+ "objects": [
+  {
+   "src": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/19_two-wheel-fury-alvino-reinfahren_randompicks.mp4",
+   "time": 8.0,
+   "x": 540,
+   "y": 1080,
+   "width": 1000,
+   "stroke": 14,
+   "bright": 1.2,
+   "rect": [
+    0.35,
+    0.15,
+    0.55,
+    0.85
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "SCHNELLSTES",
+   "color": "#FF3B8C",
+   "y": 330,
+   "size": 170
+  },
+  {
+   "text": "MOTORRAD",
+   "color": "#FFD000",
+   "y": 1600,
+   "size": 170
+  }
+ ],
+ "output": "titelbild.jpg"
+}
