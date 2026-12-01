@@ -1,0 +1,673 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/gta6-superbikes/gta6_superbikes_ohne_cam.mp4",
+ "sources": {
+  "sst": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/0_showcase_lila-alvino-stadt-tag_gamertweak.mp4",
+  "13": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/13_kds-sfb1000-kapitel4-scan_abseedy.mp4",
+  "16b": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/16b_ranking-2-emilios-lectro_playwithmuteeb.mp4",
+  "15": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/15_sfb-fahrt-rennen_acez.mp4",
+  "06": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/06_scan-burnished-alvino-tracker-none_goldenwombat.mp4",
+  "17": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/17_two-wheel-fury-aussen_randompicks.mp4",
+  "02": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/02_villa-tor-hof-garage_abseedy.mp4",
+  "12": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/12_sfb-registrieren-stats-7.1-8.1_tony.mp4",
+  "10": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/10_sfb-karte-thompson-ave_tony.mp4",
+  "snv": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/0_showcase_alvino-nacht-vice-city_lucidvibes.mp4",
+  "09": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/09_ranking-1-burnished-alvino_playwithmuteeb.mp4",
+  "07": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/07_nacht-garage-aufsteigen-name_mrzeus.mp4",
+  "01": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/01_karte-starfish-island-villa_abseedy.mp4",
+  "swh": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/0_showcase_lila-alvino-wheelie_phurzaah.mp4",
+  "18": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/18_two-wheel-fury-karte-southside_randompicks.mp4",
+  "14": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/14_sfb-garage-capri-scan_gamingtornedo.mp4",
+  "21": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/21_nitro-alvino-4500-dollar_acez.mp4",
+  "05": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/05_wachen-im-hof_100guides.mp4",
+  "19": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/19_two-wheel-fury-alvino-reinfahren_randompicks.mp4",
+  "03": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/03_garage-lila-bike-aufsteigen_abseedy.mp4",
+  "11": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/11_sfb-parkplatz-scan-2850-10500_tony.mp4",
+  "08": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/08_registrieren-stats-7.6-8.3_gamertweak.mp4",
+  "04": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/04_wache-am-tor-ausschalten_gamertweak.mp4",
+  "snf": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/0_showcase_lila-alvino-nachtfahrt_mrzeus.mp4",
+  "20": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/20_nitro-sfb-performance-boost_acez.mp4",
+  "sph": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/0_showcase_pinke-alvino-highway-tag_lucidvibes.mp4",
+  "16a": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/superbikes/16a_ranking-3-sfb1000_playwithmuteeb.mp4"
+ },
+ "_quellen": "Clips: Abseedy, Gamer Tweak, 100% Guides, Golden Wombat, Mr ZEUS OK, Tony StrongStyle, Gaming Tornedo, AcezProduction, RandomPicks, Phurzaah, Lucid Vibes – Links in quellen_uebersicht.txt",
+ "flash": 7.9,
+ "end": 60.0,
+ "title": {
+  "lines": [
+   "Schnellstes Motorrad",
+   "in GTA 6 🏍️"
+  ],
+  "emojis": [
+   "🎮",
+   "🔥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "ganzzeitig",
+   "ganze Zeit"
+  ],
+  [
+   "an",
+   "in"
+  ],
+  [
+   "volltuned",
+   "voll getunt"
+  ],
+  [
+   "nichtmals",
+   "nicht mal"
+  ],
+  [
+   "ein",
+   "einen"
+  ],
+  [
+   "9",
+   "9.100"
+  ],
+  [
+   "100",
+   ""
+  ],
+  [
+   "z",
+   "z.B."
+  ],
+  [
+   "B",
+   ""
+  ],
+  [
+   "getuned",
+   "getunt"
+  ]
+ ],
+ "caption_colors": {
+  "MOTORRÄDER": "#FF3B8C",
+  "BUGATTI": "#3FC5FF",
+  "STARFISH": "#FFD000",
+  "ISLAND": "#FFD000",
+  "WACHEN": "#FF3B3B",
+  "TRACKER": "#FF3B3B",
+  "NITRO": "#39FF14",
+  "SFB": "#3FC5FF",
+  "ALVINO": "#FF3B8C",
+  "BIKE": "#FF3B8C"
+ },
+ "bigwords": [],
+ "icons": [
+  {
+   "img": "assets/gta6_kachel.png",
+   "t": [
+    2.18,
+    3.2
+   ],
+   "spin": 0,
+   "size": 480,
+   "y": 470,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/pl_starfish.mov",
+   "t": [
+    9.8,
+    11.4
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/so.mov",
+   "t": [
+    8.1,
+    16.1
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 310,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/pl_tracker.mov",
+   "t": [
+    17.3,
+    18.6
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/pl_reg.mov",
+   "t": [
+    18.6,
+    20.2
+   ],
+   "spin": 0,
+   "size": 800,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/cta.mov",
+   "t": [
+    20.5,
+    25.7
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click",
+   "clicks": [
+    21.0
+   ]
+  },
+  {
+   "img": "assets/gta6_kachel.png",
+   "t": [
+    22.56,
+    23.6
+   ],
+   "spin": 0,
+   "size": 420,
+   "y": 330,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/st_platz2.mov",
+   "t": [
+    25.86,
+    27.4
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/pl_thompson.mov",
+   "t": [
+    28.3,
+    29.9
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/st_nitro.mov",
+   "t": [
+    31.2,
+    32.5
+   ],
+   "spin": 0,
+   "size": 600,
+   "y": 560,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/pl_twf.mov",
+   "t": [
+    32.0,
+    33.6
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/st_speed.mov",
+   "t": [
+    33.4,
+    34.9
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 560,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-superbikes/ov/liste.mov",
+   "t": [
+    35.3,
+    46.3
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 230,
+   "sfx": "mouse_click"
+  }
+ ],
+ "sfx": [],
+ "segments": [
+  {
+   "t": [
+    0,
+    2.0
+   ],
+   "src": [
+    "sst",
+    1.0,
+    null
+   ],
+   "_": "Hook Highway"
+  },
+  {
+   "t": [
+    2.0,
+    3.9
+   ],
+   "src": [
+    "snf",
+    1.0,
+    null
+   ],
+   "_": "Hook Nacht"
+  },
+  {
+   "t": [
+    3.9,
+    5.4
+   ],
+   "src": [
+    "15",
+    3.0,
+    null
+   ],
+   "_": "Hook SFB Rennen"
+  },
+  {
+   "t": [
+    5.4,
+    7.9
+   ],
+   "src": [
+    "swh",
+    3.0,
+    null
+   ],
+   "_": "Hook Wheelie"
+  },
+  {
+   "t": [
+    7.9,
+    9.6
+   ],
+   "src": [
+    "01",
+    4.0,
+    null
+   ],
+   "_": "Karte"
+  },
+  {
+   "t": [
+    9.6,
+    11.0
+   ],
+   "src": [
+    "01",
+    10.0,
+    null
+   ],
+   "_": "Starfish"
+  },
+  {
+   "t": [
+    11.0,
+    12.2
+   ],
+   "src": [
+    "02",
+    1.0,
+    null
+   ],
+   "_": "Villa"
+  },
+  {
+   "t": [
+    12.2,
+    13.4
+   ],
+   "src": [
+    "05",
+    3.0,
+    null
+   ],
+   "_": "Wachen"
+  },
+  {
+   "t": [
+    13.4,
+    14.6
+   ],
+   "src": [
+    "04",
+    4.0,
+    null
+   ],
+   "_": "Wache"
+  },
+  {
+   "t": [
+    14.6,
+    16.3
+   ],
+   "src": [
+    "03",
+    3.0,
+    null
+   ],
+   "_": "Garage"
+  },
+  {
+   "t": [
+    16.3,
+    18.0
+   ],
+   "src": [
+    "06",
+    3.0,
+    null
+   ],
+   "_": "Scan"
+  },
+  {
+   "t": [
+    18.0,
+    20.5
+   ],
+   "src": [
+    "08",
+    1.0,
+    null
+   ],
+   "_": "Registrieren"
+  },
+  {
+   "t": [
+    20.5,
+    23.2
+   ],
+   "src": [
+    "snv",
+    1.0,
+    null
+   ],
+   "_": "Deglau 1"
+  },
+  {
+   "t": [
+    23.2,
+    25.8
+   ],
+   "src": [
+    "sph",
+    2.0,
+    null
+   ],
+   "_": "Deglau 2"
+  },
+  {
+   "t": [
+    25.8,
+    27.4
+   ],
+   "src": [
+    "10",
+    3.0,
+    null
+   ],
+   "_": "Karte SFB"
+  },
+  {
+   "t": [
+    27.4,
+    30.1
+   ],
+   "src": [
+    "11",
+    3.0,
+    null
+   ],
+   "_": "Parkplatz SFB"
+  },
+  {
+   "t": [
+    30.1,
+    31.7
+   ],
+   "src": [
+    "20",
+    1.0,
+    null
+   ],
+   "_": "Tuning"
+  },
+  {
+   "t": [
+    31.7,
+    32.9
+   ],
+   "src": [
+    "18",
+    6.0,
+    null
+   ],
+   "_": "TWF Karte"
+  },
+  {
+   "t": [
+    32.9,
+    34.4
+   ],
+   "src": [
+    "20",
+    7.0,
+    null
+   ],
+   "_": "Nitro"
+  },
+  {
+   "t": [
+    34.4,
+    35.2
+   ],
+   "src": [
+    "15",
+    8.0,
+    null
+   ],
+   "_": "SFB fährt"
+  },
+  {
+   "t": [
+    35.2,
+    38.6
+   ],
+   "src": [
+    "07",
+    8.0,
+    null
+   ],
+   "_": "Outro Alvino"
+  },
+  {
+   "t": [
+    38.6,
+    40.13
+   ],
+   "src": [
+    "sst",
+    6,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    40.13,
+    41.66
+   ],
+   "src": [
+    "snf",
+    6,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    41.66,
+    43.19
+   ],
+   "src": [
+    "swh",
+    8,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    43.19,
+    44.71
+   ],
+   "src": [
+    "15",
+    5,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    44.71,
+    46.24
+   ],
+   "src": [
+    "snv",
+    6,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    46.24,
+    47.77
+   ],
+   "src": [
+    "sph",
+    6,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    47.77,
+    49.3
+   ],
+   "src": [
+    "03",
+    8,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    49.3,
+    50.83
+   ],
+   "src": [
+    "17",
+    2,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    50.83,
+    52.36
+   ],
+   "src": [
+    "snf",
+    9,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    52.36,
+    53.89
+   ],
+   "src": [
+    "sst",
+    8,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    53.89,
+    55.41
+   ],
+   "src": [
+    "19",
+    2,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    55.41,
+    56.94
+   ],
+   "src": [
+    "sph",
+    9,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    56.94,
+    58.47
+   ],
+   "src": [
+    "snv",
+    9,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    58.47,
+    60.0
+   ],
+   "src": [
+    "15",
+    10,
+    null
+   ],
+   "_": "Montage"
+  }
+ ]
+}
