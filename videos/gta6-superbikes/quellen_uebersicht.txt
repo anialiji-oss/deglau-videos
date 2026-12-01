@@ -1,0 +1,209 @@
+GTA 6 – DIE SCHNELLSTEN MOTORRÄDER + FUNDORTE
+Stand: 01.12.2026 – alle Clips 1080p mit Ton, 8–14 s, YouTube-Videos vom 20.11.–01.12.2026,
+keine Facecam, keine Streams, keine TikTok-Reuploads. (Hung Carbon RS liegt schon in gta6\baum-bike – nicht neu geladen.)
+
+======================================================================
+WICHTIGSTE KORREKTUR VORWEG
+======================================================================
+Das lila Bike auf Starfish Island heißt im Spiel NICHT "Alvino V1", sondern
+   PRINCIPE  BURNISHED ALVINO   (Standout-Version, Einblendung beim Aufsteigen + Scan-Menü)
+Erst NACH dem Registrieren heißt es "LUCIA'S ALVINO V1" (bzw. "JASON'S ...") – die Werte bleiben gleich.
+Die normale "Principe Alvino V1" ist ein anderes (schwächeres) Exemplar, das im Verkehr/auf Parkplätzen spawnt.
+
+Und: Die Burnished Alvino ist im Serienzustand SCHNELLER als die Nagasaki SFB 1000.
+Die Hung Carbon RS (6.7) gehört NICHT in die Top 3 (siehe Ranking unten).
+
+======================================================================
+GEPRÜFTE FAKTEN (an Spielbildern in voller Auflösung abgelesen)
+======================================================================
+
+A) PRINCIPE BURNISHED ALVINO (lila, Ducati-Panigale-Stil)
+   Ort:      Starfish Island (Vice Beach / Catalan Bay), große rosa Villa im maurischen Stil mit Holztor
+             (Karte Clip 01; gleiche Villa in allen Videos). Das Bike steht in der Garage links im Hof,
+             zwischen Golfcart, rotem Werkzeugwagen und einem kaputten weißen Auto.
+   Wachen:   JA. Bewaffnete Wachen im Hof/am Tor (Clip 04 Kampf am Tor, Clip 05 Wachen im Hof).
+             gamerhour.net: "take out the two guards guarding the mansion". Man kann auch schleichen:
+             GriMzvX springt links vom Eingang über die Mauer (kein Clip, große Untertitel).
+             Mr ZEUS läuft nachts einfach rein (Bild rot = Privatgelände), Abseedy tagsüber ohne Kampf.
+   Scan-Menü (Golden Wombat, Clip 06):
+             ACCESS LOCKED | SECURITY ALARMED | TRACKER NONE | SELL VALUE $2,450 | COST TO REGISTER $9,150
+             Seite 2: TYPE Superbike | ERA 2020s Current | SEATS 2 | BODY CONDITION Top | SPECIALIST Sports Bikes
+             -> "kein Tracker" aus dem TikTok STIMMT. Aber: Alarm ist an (ALARMED).
+   Registrieren: $9,150 (Gamer Tweak Clip 08; Phurzaah bei "PAY 'N' SPRAY – OCEAN BEACH" auch $9,150).
+             Danach Name "LUCIA'S ALVINO V1".
+   Werte (Gamer Tweak, Clip 08, vor UND nach dem Registrieren gleich):
+             SPEED 7.6 | ACCELERATION 8.3 | ASPHALT HANDLING 7.9 | OFF-ROAD 2.3 | STRENGTH 4.0 | Rating 118 / 804
+
+   Normale PRINCIPE ALVINO V1: spawnt zufällig im Verkehr/auf Parkplätzen (Nerpah: vor einem Ammu-Nation,
+             Scan zeigt "PRINCIPE ALVINO V1" – kein Clip, nur 2 s im Video). Werte laut PlayWithMuteeb-Grafik/gameta:
+             Speed 6.9 / Accel 7.9 (NICHT selbst im Spielmenü gesehen).
+
+B) NAGASAKI SFB 1000
+   Kaufen:   KEIN Händler gefunden. Two Wheel Fury verkauft nur Teile/Tuning. "Scooter Bros – SFB 1000 has been
+             delivered" (Clip 12 Ende) ist der Liefer-Dienst fürs EIGENE Fahrzeug übers Handy, kein Kauf.
+   Fundorte (3 Varianten):
+     1) Normal im Verkehr / auf Motorrad-Parkplätzen. Tony StrongStyle "Guaranteed Spawn": Parkplatz vor einem
+        Laden ("Copyshop") an der THOMPSON AVE, Vice Beach (Karte Clip 10, Parkplatz Clip 11). Spawnt nicht immer –
+        er lädt neu, bis sie da steht.
+        Scan (Clip 11): LOCKED | ALARMED | TRACKER NONE | SELL $2,850 | REGISTER $10,500
+     2) Garage einer Villa in CAPRI (Westküste, Straße "Coconut Cove Ct") – nachts, Sicherheitssystem entschärfen
+        ("Disarm Security System"), Gaming Tornedo (Clip 14).
+     3) KD'S SFB 1000 (Standout, Story): ab KAPITEL 4 nach der Mission "Photo/Shoot", Geschenk von Dre'Quan,
+        Kartenmarker (Abseedy, Clip 13 – Kapitel/Mission nur als Text des YouTubers).
+        Scan: UNLOCKED | DEACTIVATED | TRACKER NONE | SELL $7,350 | REGISTER $3,150
+   Registrieren: $10,500 bei Pay 'n' Spray – Ocean Beach (Clip 12, danach "LUCIA'S SFB 1000").
+   Werte (Clip 12 + Tony-Overlay): SPEED 7.1 | ACCELERATION 8.1 | ASPHALT 8.1 | OFF-ROAD 2.3 | STRENGTH 4.0 | Rating 121/796
+
+C) TWO WHEEL FURY MOTORSPORTS
+   Karte (Clip 18): South Vice-Dale County -> Viertel SOUTHSIDE, an der Straße "SW 10th St", direkt östlich vom
+             großen Park mit dem runden Platz (Bluegrass). Info-Box: "Mod shop offering a range of custom bike parts
+             and track-racing cosmetics." SPECIALTY: SPORTS BIKES.
+   Außen (Clip 17): schwarz-rote Halle mit "TWF MOTORSPORTS"-Logo, Rolltor.
+   NITRO: JA -> Menü PERFORMANCE / BOOST / "NITROUS BOOST" (2/2).
+             Alvino V1: NITROUS BOOST $4,500 (Acez, Clip 21). Nitro bringt +0.2 Speed / +0.2 Acceleration.
+             (BOZ HUB zeigt $5,000 an einer Dinka Enduro – Video hat Facecam, kein Clip.)
+   Voll getunt (Engine Stage 4, Turbo, Getriebe Level 3, Nitrous):
+             SFB 1000:  8.4 Speed / 9.1 Acceleration (Acez, Clip 20)
+             Alvino V1: 8.2 Speed / 8.9 Acceleration (Acez, Clip 21 – welches Alvino er vorher hatte, ist unklar)
+             Hung Carbon RS: 7.9 / 8.7 (aus gta6\baum-bike)
+
+D) RANKING (Serienwerte, SPEED / ACCELERATION)
+   1. Principe BURNISHED ALVINO   7.6 / 8.3   (im Spielmenü gesehen) – Starfish Island
+   2. Principe EMILIO'S LECTRO    7.4 / 8.1   (nur PlayWithMuteeb-Grafik, Quelle laut ihm GTABase) – Garage
+                                             Emilio's Auto Center, Rockridge, einbrechen
+   3. Nagasaki SFB 1000           7.1 / 8.1   (im Spielmenü gesehen) – Verkehr / Thompson Ave / KD's SFB in Kap. 4
+   4. Nagasaki SMOKESCREEN CARBON RS 7.0 / 8.0 (nur Grafik) – Container auf Baustelle Port Gellhorn, Key Cloner
+   5. Principe Alvino V1          6.9 / 7.9   (nur Grafik/gameta)
+   ...7. Hung Carbon RS           6.7 / 7.7   (im Spielmenü gesehen, gta6\baum-bike)
+   VOLL GETUNT dreht sich Platz 1/2 um: SFB 1000 8.4/9.1 schlägt das Alvino 8.2/8.9.
+
+E) "Schneller als die meisten Supersportwagen / frisst Bugattis"
+   Truffade Thrax (Bugatti) Serie: Speed 8.7 / Accel 8.6 (gta6\speed).
+   -> Höchstgeschwindigkeit: FALSCH. Kein Bike kommt an 8.7 ran, auch voll getunt nicht (max. 8.4).
+   -> Beschleunigung: Serien-Bikes nein (8.3 < 8.6), aber voll getunte SFB 1000 (9.1) und Alvino (8.9)
+      beschleunigen laut Menü stärker als ein SERIEN-Thrax. Einen echten Rennvergleich Bike vs. Thrax
+      gibt es in keinem Video.
+
+======================================================================
+WIDERSPRÜCHE (beide Versionen)
+======================================================================
+- "Schnellstes Motorrad": gameta.gg/viele Titel "SFB 1000 = schnellstes" | PlayWithMuteeb "SFB 1000 = fastest? It's not."
+  + Spielmenü: Burnished Alvino 7.6 > SFB 1000 7.1. -> Serie: Alvino vorn. Voll getunt: SFB vorn.
+- Name: TikTok/YouTube-Titel "Alvino V1" | im Spiel "PRINCIPE BURNISHED ALVINO" (nach Registrieren "... ALVINO V1").
+- Vorbild: Titel sagen Ducati Panigale V2, V4 oder Aprilia RSV4 – im Spiel nur "Principe".
+- Wachen: gamerhour "zwei Wachen ausschalten" / TikTok "zwei Typen" | Abseedy + Mr ZEUS kommen ohne Kampf rein,
+  GriMzvX über die Mauer. -> Wachen sind da, Kampf ist nicht Pflicht.
+- Tracker: Burnished Alvino NONE (stimmt) – aber SECURITY ALARMED, also nicht "einfach so" ohne Alarm.
+- Bugatti: GriMzvX "both faster than the Bugatti" | Menüwerte: Thrax Speed 8.7 > alle Bikes.
+- SFB-Fundort: "Guaranteed Spawn" (Tony) – im Video muss er trotzdem neu laden, bis sie steht.
+- Gameta-Seite zu "fastest motorcycles" ist inzwischen 404, gtabase-Unterseiten ebenfalls 404 (nicht mehr prüfbar).
+
+======================================================================
+CLIPS  (Ordner gta6\superbikes)
+======================================================================
+--- A) Burnished Alvino ---
+01_karte-starfish-island-villa_abseedy.mp4
+   Abseedy – https://www.youtube.com/watch?v=9VzpHDRIzTg&t=4s   0:04–0:18
+   Karte: Vice-Dale County -> Zoom auf Starfish Island -> Marker an der Villa.
+02_villa-tor-hof-garage_abseedy.mp4
+   Abseedy – https://www.youtube.com/watch?v=9VzpHDRIzTg&t=20s  0:20–0:34
+   Jason vor der rosa Villa, durchs Holztor, Hof mit Brunnen, Garagen.
+03_garage-lila-bike-aufsteigen_abseedy.mp4
+   Abseedy – https://www.youtube.com/watch?v=9VzpHDRIzTg&t=34s  0:34–0:48
+   Garage links, lila Bike, aufsteigen, Name "PRINCIPE BURNISHED ALVINO", rausfahren.
+04_wache-am-tor-ausschalten_gamertweak.mp4
+   Gamer Tweak – https://www.youtube.com/watch?v=zyGpWkFXsuU&t=42s  0:42–0:54
+   Lucia kämpft mit einer Wache am Tor, schießt, läuft in den Hof. Kleines GAMERTWEAK-Logo oben rechts.
+05_wachen-im-hof_100guides.mp4
+   100% Guides – https://www.youtube.com/watch?v=NylHbG3bDJU&t=14s  0:14–0:26
+   Durchs Tor, mehrere Wachen im Hof (Bild wird rot), Jason rennt zur Garage.
+06_scan-burnished-alvino-tracker-none_goldenwombat.mp4
+   Golden Wombat – https://www.youtube.com/watch?v=7UADw46EXb0&t=8s  0:08–0:20
+   Nacht, Garage, Scan-Menü (Tracker NONE, $2,450 / $9,150, Superbike, Sports Bikes), lila Bike nah.
+   GOLDENWOMBAT-Wasserzeichen + kleines Logo.
+07_nacht-garage-aufsteigen-name_mrzeus.mp4
+   Mr ZEUS OK – https://www.youtube.com/watch?v=e-3B_IdlXQU&t=12s  0:12–0:26
+   Nacht, Lucia geht zur Garage, lila Bike neben Golfcart, aufsteigen, Namenseinblendung.
+08_registrieren-stats-7.6-8.3_gamertweak.mp4
+   Gamer Tweak – https://www.youtube.com/watch?v=zyGpWkFXsuU&t=74s  1:14–1:26
+   Werkstatt-Menü: REGISTER $9,150, "REGISTER AND CHANGE NAME?", Stats 7.6/8.3, danach "LUCIA'S ALVINO V1".
+09_ranking-1-burnished-alvino_playwithmuteeb.mp4
+   PlayWithMuteeb – https://www.youtube.com/watch?v=zRMpvPVjgO0&t=132s  2:12–2:26
+   Grafik "#1 BURNISHED ALVINO" 7.6/8.3, Garage + Karte Starfish Island. Kanal-Grafik + Untertitel.
+
+--- B) SFB 1000 ---
+10_sfb-karte-thompson-ave_tony.mp4
+   Tony StrongStyle – https://www.youtube.com/watch?v=ZesjBeGIklw&t=44s  0:44–0:52
+   Kurz SFB in der Werkstatt, dann Karte Vice Beach mit Marker, Straße "Thompson Ave".
+11_sfb-parkplatz-scan-2850-10500_tony.mp4
+   Tony StrongStyle – https://www.youtube.com/watch?v=ZesjBeGIklw&t=103s  1:43–1:56
+   Motorrad-Parkplatz vor Laden, Scan "NAGASAKI SFB 1000" (Tracker NONE, $2,850 / $10,500), Lucia steigt auf.
+12_sfb-registrieren-stats-7.1-8.1_tony.mp4
+   Tony StrongStyle – https://www.youtube.com/watch?v=ZesjBeGIklw&t=127s  2:07–2:16
+   PAY 'N' SPRAY – OCEAN BEACH: Register $10,500, "LUCIA'S SFB 1000", Stats 7.1/8.1; Ende Handy "Scooter Bros".
+13_kds-sfb1000-kapitel4-scan_abseedy.mp4
+   Abseedy – https://www.youtube.com/watch?v=oUgq2ShA9IY&t=14s  0:14–0:28
+   Nacht, Hinterhof mit Paletten/Reifen: "KD'S SFB 1000", Scan (Unlocked, Tracker NONE, $7,350 / $3,150), Dre'Quan.
+14_sfb-garage-capri-scan_gamingtornedo.mp4
+   Gaming Tornedo – https://www.youtube.com/watch?v=l6-snA_D3UQ&t=62s  1:02–1:12
+   Dunkle Garage in Capri, Plane wird weggezogen, SFB 1000 + Scan-Menü (Seite 1 + 2).
+15_sfb-fahrt-rennen_acez.mp4
+   AcezProduction – https://www.youtube.com/watch?v=l15PToM3nnY&t=55s  0:55–1:09
+   Getunte SFB im Straßenrennen am Wasser entlang (Renn-HUD sichtbar).
+16a_ranking-3-sfb1000_playwithmuteeb.mp4
+   PlayWithMuteeb – https://www.youtube.com/watch?v=zRMpvPVjgO0&t=105s  1:45–1:58
+   Grafik "#3 SFB 1000" 7.1/8.1, "Spawns in traffic, KD's SFB 1000 = story reward (Dre'Quan's Gift)".
+16b_ranking-2-emilios-lectro_playwithmuteeb.mp4
+   PlayWithMuteeb – https://www.youtube.com/watch?v=zRMpvPVjgO0&t=121s  2:01–2:12
+   Grafik "#2 EMILIO'S LECTRO" 7.4/8.1, Karte Emilio's Auto Center Rockridge.
+
+--- C) Two Wheel Fury + Nitro ---
+17_two-wheel-fury-aussen_randompicks.mp4
+   RandomPicks – https://www.youtube.com/watch?v=1IrxJuLXICc  0:00–0:10
+   Jason auf lila Alvino fährt vor die Halle "TWF MOTORSPORTS".
+18_two-wheel-fury-karte-southside_randompicks.mp4
+   RandomPicks – https://www.youtube.com/watch?v=1IrxJuLXICc&t=12s  0:12–0:26
+   Karten-Zoom: Vice-Dale County -> South Vice-Dale County -> SW 10th St, Info-Box "TWO WHEEL FURY MOTORSPORTS ... SPORTS BIKES".
+19_two-wheel-fury-alvino-reinfahren_randompicks.mp4
+   RandomPicks – https://www.youtube.com/watch?v=1IrxJuLXICc&t=36s  0:36–0:50
+   Reinfahren, lila Alvino in der Werkstatt, "REPAIR FOR $115?", Tuning-Menü.
+20_nitro-sfb-performance-boost_acez.mp4
+   AcezProduction – https://www.youtube.com/watch?v=l15PToM3nnY&t=9s  0:09–0:20
+   Two Wheel Fury, rote SFB: Engine Stage 4 -> Induction -> Transmission -> BOOST "NITROUS BOOST 2/2 Applied", 8.4/9.1.
+21_nitro-alvino-4500-dollar_acez.mp4
+   AcezProduction – https://www.youtube.com/watch?v=7zWUlYsQQpU&t=49s  0:49–1:00
+   Silberne Alvino V1: Turbo $4,860, Getriebe, BOOST -> NITROUS BOOST $4,500, Werte 8.2/8.9.
+
+--- SHOWCASE ---
+0_showcase_lila-alvino-nachtfahrt_mrzeus.mp4
+   Mr ZEUS OK – https://www.youtube.com/watch?v=e-3B_IdlXQU&t=44s  0:44–0:58
+   Lila Burnished Alvino nachts aus Starfish Island raus über den Damm, Skyline Vice City. Kein Text.
+0_showcase_lila-alvino-stadt-tag_gamertweak.mp4
+   Gamer Tweak – https://www.youtube.com/watch?v=zyGpWkFXsuU&t=96s  1:36–1:48
+   Lila Alvino in voller Fahrt auf dem Highway Richtung Skyline, Tag. Kleines Logo oben rechts.
+0_showcase_lila-alvino-wheelie_phurzaah.mp4
+   Phurzaah – https://www.youtube.com/watch?v=W9eCLeWCGhA&t=38s  0:38–0:50
+   Lila Alvino aus der Villa, Wheelie auf der Straße von Starfish Island. ACHTUNG: Lucia im Bikini (von hinten).
+0_showcase_alvino-nacht-vice-city_lucidvibes.mp4
+   Lucid Vibes – https://www.youtube.com/watch?v=25N4Xj2YwAg&t=100s  1:40–1:54
+   Nachtfahrt durch Vice City (Neon, Straßenlichter) – PINKE getunte Alvino V1, nicht die lila.
+0_showcase_pinke-alvino-highway-tag_lucidvibes.mp4
+   Lucid Vibes – https://www.youtube.com/watch?v=25N4Xj2YwAg&t=38s  0:38–0:52
+   Pinke Alvino V1 auf dem Highway, Tag, ohne Text.
+
+NICHT GEFUNDEN
+- Kein Kauf-Händler für die SFB 1000 (kein Preis "kaufen").
+- Kein echtes Rennen Bike gegen Bugatti/Thrax mit Tacho.
+- Emilio's Lectro und Smokescreen Carbon RS nicht im Spielmenü gesehen (nur Kanal-Grafik).
+- Kein Wheelie-Clip mit der lila Alvino ohne Bikini; schöne lila Nachtfahrt nur bei Mr ZEUS (mit Minimap).
+
+======================================================================
+QUELLEN
+======================================================================
+Abseedy (22.11. 9VzpHDRIzTg "Race Bikes 1/11 - Burnished Alvino"; 28.11. oUgq2ShA9IY "KD's SFB 1000")
+Gamer Tweak (01.12. zyGpWkFXsuU) | 100% Guides (27.11. NylHbG3bDJU) | Golden Wombat (24.11. 7UADw46EXb0)
+Mr ZEUS OK (23.11. e-3B_IdlXQU) | PlayWithMuteeb (27.11. zRMpvPVjgO0 "Every Motorcycle Ranked")
+Tony StrongStyle (26.11. ZesjBeGIklw) | Gaming Tornedo (24.11. l6-snA_D3UQ) | AcezProduction (25.11. l15PToM3nnY, 26.11. 7zWUlYsQQpU)
+RandomPicks (26.11. 1IrxJuLXICc) | Phurzaah (24.11. W9eCLeWCGhA) | Lucid Vibes (20.11. 25N4Xj2YwAg)
+Nur Fakten: GriMzvX (Y_I-vq6viXI, Bugatti-Behauptung, große Untertitel), Nerpah (FAWedy3v9p8, normale Alvino V1 im Verkehr),
+Shiftr (vj7-dSG6U0o, SFB-Tuning, Logo), BOZ HUB (XDjhstk9V_U, Nitro $5,000, Facecam), gamerhour.net (Burnished Alvino, 2 Wachen).
