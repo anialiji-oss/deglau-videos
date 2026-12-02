@@ -1,0 +1,720 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/gta6-container-autos/gta6_container_autos.mp4",
+ "sources": {
+  "B03": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B03_cypher_schloss_aufschneiden_DPJ.mp4",
+  "A05": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A05_skyline_schloss_aufschneiden_MrZEUS.mp4",
+  "B3": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B_showcase3_cypher_folie_nah_RankZero.mp4",
+  "A03": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A03_skyline_planierraupe_dixi_MrZEUS.mp4",
+  "B1": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B_showcase1_cypher_abenddaemmerung_Ica5Ica.mp4",
+  "B06": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B06_cypher_name_einblendung_DPJ.mp4",
+  "B07": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B07_cypher_nitro_flammen_Ica5Ica.mp4",
+  "B01": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B01_cypher_karte_portgellhorn_TrophyTom.mp4",
+  "B2": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B_showcase2_cypher_fahrt_RankZero.mp4",
+  "A2": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A_showcase2_skyline_nacht_neon_MrZEUS.mp4",
+  "A09": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A09_skyline_stats_Chappie.mp4",
+  "A3": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A_showcase3_skyline_folie_nah_GamerGuru.mp4",
+  "A06": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A06_skyline_tuer_auf_auto_MrZEUS.mp4",
+  "A07": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A07_skyline_scan_GamerGuru.mp4",
+  "A04": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A04_skyline_planierraupe_schiebt_MrZEUS.mp4",
+  "A01": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A01_skyline_karte_capri_PerfectScore.mp4",
+  "A02": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A02_skyline_baustelle_weg_MrZEUS.mp4",
+  "B05": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B05_cypher_scan_GamerGuru.mp4",
+  "B02": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B02_cypher_weg_zum_container_RankZero.mp4",
+  "A11": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A11_skyline_alternative_GamerGuru.mp4",
+  "B04": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B04_cypher_tuer_auf_stats_DPJ.mp4",
+  "A10": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A10_skyline_registrieren_MrZEUS.mp4",
+  "B09": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B09_cypher_container_jason_TrophyTom.mp4",
+  "A1": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A_showcase1_skyline_sonnenuntergang_MrZEUS.mp4",
+  "B08": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B08_cypher_registrieren_RankZero.mp4",
+  "A08": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A08_skyline_name_einblendung_DPJ.mp4",
+  "Mdes": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/blackwidow/0_showcase_design-nahaufnahme_AIMSKE.mp4",
+  "Mtun": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/blackwidow/0_showcase_tunnel-volle-fahrt_Vedvyk.mp4",
+  "M05a": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/blackwidow/05a_schloss-aufschneiden_tuer-auf_auto_PerfectScore.mp4",
+  "Mnacht": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/blackwidow/0_showcase_nachtfahrt-rotes-licht_DominatorzCrew.mp4",
+  "M06b": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/blackwidow/06b_scan_tracker-none_sell-27980_register-29900_AIMSKE.mp4",
+  "M01b": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/blackwidow/01b_karte_black-widow-emerus-here_TacticalDisaster.mp4"
+ },
+ "_quellen": "Clips: Mr ZEUS OK, Perfect Score, Gamer Guru, DPJ, Chappie, Trophy Tom, Rank Zero Gaming, Ica5Ica + Black Widow: Vedvyk, Dominatorz Crew, AIMSKE, Tactical Disaster – Links in quellen_uebersicht.txt",
+ "flash": 5.0,
+ "end": 60.0,
+ "title": {
+  "lines": [
+   "3 Autos im",
+   "Container 📦"
+  ],
+  "emojis": [
+   "🎮",
+   "🔥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "getüter",
+   "getunter"
+  ],
+  [
+   "wegrennen",
+   "wegrammen"
+  ]
+ ],
+ "caption_colors": {
+  "MCLAREN": "#FFD000",
+  "CONTAINER": "#FFD000",
+  "TRENNSCHLEIFER": "#3FC5FF",
+  "SKYLINE": "#3FC5FF",
+  "BMW": "#FF3B8C",
+  "TRACKER": "#FF3B3B",
+  "NITRO": "#39FF14",
+  "DIXI": "#FF8A00",
+  "SCHNELLSTE": "#39FF14"
+ },
+ "bigwords": [],
+ "icons": [
+  {
+   "img": "videos/gta6-container-autos/ov/st_kap3.mov",
+   "t": [
+    7.6,
+    9.1
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 560,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/st_1.mov",
+   "t": [
+    8.6,
+    10.0
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 330,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/pl_capri.mov",
+   "t": [
+    10.4,
+    12.0
+   ],
+   "spin": 0,
+   "size": 800,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/pl_tnone.mov",
+   "t": [
+    15.3,
+    16.3
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/st_nitro1.mov",
+   "t": [
+    15.8,
+    16.8
+   ],
+   "spin": 0,
+   "size": 560,
+   "y": 560,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/pl_reg1.mov",
+   "t": [
+    16.9,
+    18.4
+   ],
+   "spin": 0,
+   "size": 800,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/cta.mov",
+   "t": [
+    18.7,
+    23.6
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click",
+   "clicks": [
+    19.2
+   ]
+  },
+  {
+   "img": "assets/gta6_kachel.png",
+   "t": [
+    20.58,
+    21.6
+   ],
+   "spin": 0,
+   "size": 420,
+   "y": 330,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/st_2.mov",
+   "t": [
+    23.84,
+    25.2
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 330,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/pl_gell.mov",
+   "t": [
+    25.8,
+    27.2
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/st_nitro1.mov",
+   "t": [
+    27.3,
+    28.3
+   ],
+   "spin": 0,
+   "size": 560,
+   "y": 560,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/st_tracker.mov",
+   "t": [
+    27.9,
+    29.1
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 760,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/st_3.mov",
+   "t": [
+    29.4,
+    30.8
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 330,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/pl_hafen.mov",
+   "t": [
+    30.9,
+    32.2
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/st_speed.mov",
+   "t": [
+    32.3,
+    33.5
+   ],
+   "spin": 0,
+   "size": 600,
+   "y": 560,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-container-autos/ov/liste.mov",
+   "t": [
+    33.5,
+    44.5
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 230,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/gta6_kachel.png",
+   "t": [
+    1.0,
+    2.0
+   ],
+   "spin": 0,
+   "size": 480,
+   "y": 470,
+   "sfx": "swoosh"
+  }
+ ],
+ "sfx": [],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.7
+   ],
+   "src": [
+    "A1",
+    1.0,
+    null
+   ],
+   "_": "Hook Skyline"
+  },
+  {
+   "t": [
+    1.7,
+    3.4
+   ],
+   "src": [
+    "B07",
+    2.0,
+    null
+   ],
+   "_": "Hook BMW Nitro"
+  },
+  {
+   "t": [
+    3.4,
+    5.0
+   ],
+   "src": [
+    "Mtun",
+    0.5,
+    null
+   ],
+   "_": "Hook McLaren"
+  },
+  {
+   "t": [
+    5.0,
+    6.5
+   ],
+   "src": [
+    "A05",
+    3.0,
+    null
+   ],
+   "_": "Trennschleifer"
+  },
+  {
+   "t": [
+    6.5,
+    8.5
+   ],
+   "src": [
+    "A05",
+    7.0,
+    null
+   ],
+   "_": "Funken"
+  },
+  {
+   "t": [
+    8.5,
+    10.3
+   ],
+   "src": [
+    "A06",
+    3.0,
+    null
+   ],
+   "_": "Skyline Container"
+  },
+  {
+   "t": [
+    10.3,
+    11.4
+   ],
+   "src": [
+    "A01",
+    5.0,
+    null
+   ],
+   "_": "Karte Capri"
+  },
+  {
+   "t": [
+    11.4,
+    12.7
+   ],
+   "src": [
+    "A03",
+    3.0,
+    null
+   ],
+   "_": "Planierraupe"
+  },
+  {
+   "t": [
+    12.7,
+    14.5
+   ],
+   "src": [
+    "A11",
+    4.0,
+    null
+   ],
+   "_": "rammen",
+   "rect": [
+    0,
+    0.27,
+    1,
+    0.73
+   ]
+  },
+  {
+   "t": [
+    14.5,
+    16.6
+   ],
+   "src": [
+    "A07",
+    4.0,
+    null
+   ],
+   "_": "Scan",
+   "rect": [
+    0,
+    0.27,
+    1,
+    0.73
+   ]
+  },
+  {
+   "t": [
+    16.6,
+    18.6
+   ],
+   "src": [
+    "A10",
+    2.0,
+    null
+   ],
+   "_": "Registrieren",
+   "fit": 1.35
+  },
+  {
+   "t": [
+    18.6,
+    21.2
+   ],
+   "src": [
+    "A2",
+    2.0,
+    null
+   ],
+   "_": "Deglau 1"
+  },
+  {
+   "t": [
+    21.2,
+    23.8
+   ],
+   "src": [
+    "B1",
+    2.0,
+    null
+   ],
+   "_": "Deglau 2"
+  },
+  {
+   "t": [
+    23.8,
+    25.2
+   ],
+   "src": [
+    "B04",
+    2.0,
+    null
+   ],
+   "_": "BMW Container"
+  },
+  {
+   "t": [
+    25.2,
+    26.5
+   ],
+   "src": [
+    "B01",
+    6.0,
+    null
+   ],
+   "_": "Karte Gellhorn",
+   "rect": [
+    0,
+    0.22,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    26.5,
+    27.8
+   ],
+   "src": [
+    "B07",
+    5.0,
+    null
+   ],
+   "_": "Nitro"
+  },
+  {
+   "t": [
+    27.8,
+    29.1
+   ],
+   "src": [
+    "B05",
+    3.0,
+    null
+   ],
+   "_": "Tracker",
+   "rect": [
+    0,
+    0.27,
+    1,
+    0.73
+   ]
+  },
+  {
+   "t": [
+    29.1,
+    30.8
+   ],
+   "src": [
+    "Mdes",
+    2.0,
+    null
+   ],
+   "_": "McLaren"
+  },
+  {
+   "t": [
+    30.8,
+    32.2
+   ],
+   "src": [
+    "M01b",
+    2.0,
+    null
+   ],
+   "_": "Hafen Karte"
+  },
+  {
+   "t": [
+    32.2,
+    33.4
+   ],
+   "src": [
+    "Mtun",
+    6.0,
+    null
+   ],
+   "_": "schnellste"
+  },
+  {
+   "t": [
+    33.4,
+    36.3
+   ],
+   "src": [
+    "M05a",
+    9.0,
+    null
+   ],
+   "_": "Outro Container"
+  },
+  {
+   "t": [
+    36.3,
+    37.99
+   ],
+   "src": [
+    "A1",
+    6,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    37.99,
+    39.69
+   ],
+   "src": [
+    "B1",
+    6,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    39.69,
+    41.38
+   ],
+   "src": [
+    "Mnacht",
+    2,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    41.38,
+    43.07
+   ],
+   "src": [
+    "A2",
+    6,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    43.07,
+    44.76
+   ],
+   "src": [
+    "B2",
+    3,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    44.76,
+    46.46
+   ],
+   "src": [
+    "Mtun",
+    9,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    46.46,
+    48.15
+   ],
+   "src": [
+    "A3",
+    3,
+    null
+   ],
+   "_": "Montage",
+   "rect": [
+    0,
+    0.27,
+    1,
+    0.73
+   ]
+  },
+  {
+   "t": [
+    48.15,
+    49.84
+   ],
+   "src": [
+    "B3",
+    3,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    49.84,
+    51.54
+   ],
+   "src": [
+    "Mdes",
+    8,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    51.54,
+    53.23
+   ],
+   "src": [
+    "A08",
+    4,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    53.23,
+    54.92
+   ],
+   "src": [
+    "B07",
+    7,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    54.92,
+    56.61
+   ],
+   "src": [
+    "Mnacht",
+    8,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    56.61,
+    58.31
+   ],
+   "src": [
+    "A1",
+    10,
+    null
+   ],
+   "_": "Montage"
+  },
+  {
+   "t": [
+    58.31,
+    60.0
+   ],
+   "src": [
+    "B2",
+    8,
+    null
+   ],
+   "_": "Montage"
+  }
+ ]
+}

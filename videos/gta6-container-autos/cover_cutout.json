@@ -1,0 +1,66 @@
+{
+ "background": {
+  "src": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A_showcase1_skyline_sonnenuntergang_MrZEUS.mp4",
+  "time": 3.0,
+  "blur": 3,
+  "dark": 0.0
+ },
+ "objects": [
+  {
+   "src": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/A_showcase1_skyline_sonnenuntergang_MrZEUS.mp4",
+   "time": 8.0,
+   "x": 280,
+   "y": 900,
+   "width": 560,
+   "stroke": 12,
+   "bright": 1.3,
+   "rot": -4,
+   "rect": [
+    0.33,
+    0.38,
+    0.4,
+    0.52
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/container/B_showcase3_cypher_folie_nah_RankZero.mp4",
+   "time": 3.0,
+   "x": 800,
+   "y": 930,
+   "width": 560,
+   "stroke": 12,
+   "bright": 1.1,
+   "rot": 4,
+   "rect": [
+    0.45,
+    0.35,
+    0.55,
+    0.55
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/-home-user-deglau-videos/9a03f581-ea83-5a1f-b271-e1fdeefd0144/scratchpad/blackwidow/0_showcase_design-nahaufnahme_AIMSKE.mp4",
+   "time": 3.0,
+   "x": 540,
+   "y": 1310,
+   "width": 700,
+   "stroke": 12,
+   "bright": 1.1
+  }
+ ],
+ "texts": [
+  {
+   "text": "3 AUTOS IM",
+   "color": "#FFD000",
+   "y": 330,
+   "size": 170
+  },
+  {
+   "text": "CONTAINER",
+   "color": "#FF3B8C",
+   "y": 1660,
+   "size": 170
+  }
+ ],
+ "output": "titelbild.jpg"
+}

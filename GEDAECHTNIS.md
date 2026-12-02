@@ -37,14 +37,11 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- **Container-Autos** (Download_47): Script fertig (`videos/gta6-container-autos/script.md`), Aufnahme da:
-  `voice.m4a` = „1202“ (CapCut, komplett, gutes Mikro) + 10 Kamera-Clips (satzweise, Dixi-Satz fehlt in der Cam).
-  Gameplay-Clips gingen beim Container-Neustart verloren → Deglau schickt `gta6\container-autos` (26 Clips) + 7 Black-Widow-Clips nochmal.
-  Plan: Version ohne Cam (1202) + Version mit Cam (Cam-Takes, Dixi-Satz aus 1202 mit Gameplay oben).
 - Facecam weiter testen: Licht (warmweiß vom linken Monitor), Script direkt unter die Kamera, mehr Mimik, aufrecht sitzen.
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 03.12.: Container-Autos fertig (ohne Cam mit 1202-Audio + mit Cam aus Einzel-Takes; Dixi-Satz aus 1202, oben Gameplay). Clips mussten nach Container-Neustart neu geschickt werden.
 - 02.12. abends: Aufnahme Container-Autos (1202 + Cam-Takes) – warten auf erneute Clips.
 - 02.12.: Obsidian eingerichtet (`Übersicht.md`, dieses Gedächtnis). Download_47 Container-Autos recherchiert.
 - 01.12.: Superbikes (Burnished Alvino #1, SFB 1000) – erstes Facecam-Video + Version ohne Cam.
