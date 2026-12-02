@@ -2,7 +2,7 @@
 
 Dieses Repo gehört Deglau (TikTok @deglaugaming). Ziel: Auf „Mach das Game X“ ein fertiges TikTok im Deglau-Stil bauen.
 
-**Vor jeder Arbeit lesen:** `STIL.md` (alle Regeln, die Deglau festgelegt hat) und `referenz/voiceover-beispiele.md` (echte Scripts als Vorlage für Ton und Aufbau).
+**Vor jeder Arbeit lesen:** `GEDAECHTNIS.md` (Stand, Ablauf GTA-Videos, offene Aufgaben), `STIL.md` (alle Regeln, die Deglau festgelegt hat) und `referenz/voiceover-beispiele.md` (echte Scripts als Vorlage für Ton und Aufbau).
 
 ## Ablauf bei „Mach das Game X“ (festgelegt von Deglau)
 Deglau spricht den Text **selbst** ein – kein Stimm-Klon (klingt nicht nach ihm).
@@ -38,3 +38,8 @@ ElevenLabs („mainaccount“, `assets/stimme.json`) nur noch als Notlösung, we
 
 ## Offen
 - Effekt „Wörter hinter der Figur“ technisch einrichten (Segmentierung)
+
+## Gedächtnis pflegen (Deglau, 02.12.2026)
+- Deglau will, dass ALLES gespeichert ist, damit ein neuer Chat weiterarbeiten kann (er liest das Projekt in Obsidian).
+- Nach jeder erledigten Aufgabe: `GEDAECHTNIS.md` (Offen + Verlauf) aktualisieren, neue Regeln in `STIL.md`,
+  `python3 scripts/uebersicht.py` ausführen, committen und pushen.

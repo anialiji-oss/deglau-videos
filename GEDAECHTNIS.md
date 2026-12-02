@@ -1,0 +1,51 @@
+# 🧠 Gedächtnis – Stand der Zusammenarbeit Deglau × Claude
+
+> **Für jeden neuen Chat:** Diese Datei zuerst lesen (dazu `CLAUDE.md` und `STIL.md`).
+> Nach jeder erledigten Aufgabe hier unten „Offen“ und „Verlauf“ aktualisieren und `python3 scripts/uebersicht.py` laufen lassen.
+> Deglau liest das Projekt in **Obsidian** (Ordner `C:\Users\anial\Deglau-Notizen`, holt Updates mit `git pull`).
+
+## Wer, was, wo
+- **Deglau** (TikTok @deglaugaming), deutschsprachig, macht GTA-6-Tipps/Easter-Egg-Videos + Spielvorstellungen (Steam/Indie).
+- Plattformen: TikTok, YouTube Shorts, Instagram Reels.
+- Projekt/Gedächtnis: GitHub `anialiji-oss/deglau-videos` (Branch `main`). Commits als „Deglau“ <ani.aliji@gmail.com>.
+- Deglaus PC: Clips unter `C:\Users\anial\Deglau-clips\` (Themen-Ordner z. B. `gta6\fuchs`, `spiele\every-last-grain`),
+  Kamera-Videos verkleinern: `powershell -ExecutionPolicy Bypass -File .\facecam_klein.ps1` → Ordner `facecam`.
+  Auf dem PC läuft ein eigener „PowerShell-Claude“ (`cd C:\Users\anial\Deglau-clips` → `claude`), der Clips mit yt-dlp lädt.
+- Upload-Limit im Chat: ~30 MB pro Datei.
+
+## Ablauf GTA-Video (Standard)
+1. Deglau schickt ein Referenz-TikTok (Download_XX.mp4) oder Thema → Claude: ansehen, transkribieren, Websuche, Fakten prüfen.
+2. Claude schickt Hook-Idee + **Auftrag für PowerShell-Claude** (Ordner, Hintergrund, Suchbegriffe, Clip-Liste inkl. 2–3 Showcases,
+   `uebersicht.txt` mit GEPRÜFTEN Fakten + Widersprüchen, `quellen.txt`). Nur YouTube ab Release, 1080p, keine Facecam/Streams/Reuploads.
+3. Deglau schickt Clips + `uebersicht.txt` → Claude schreibt Script in Deglaus Worten (nie TikTok kopieren), nennt was im TikTok falsch ist.
+4. Deglau nimmt auf (CapCut-Audio; optional Kamera, oft satzweise in Einzelclips) → Claude schneidet:
+   Video **immer 1 Minute** bei GTA, Titelbild (`cover_cutout.py`) + `titelbild_insta.jpg`, `posts.md`, Beschreibungen **auch in den Chat**.
+5. Bei Spielen (Steam): Trailer per Steam-API, Länge = ~1 s nach letztem Wort, außer Deglau sagt „1 Minute“ (dann beide Versionen anbieten).
+
+## Wichtigste Vorlieben (Kurzfassung – Details in STIL.md)
+- Fakten müssen stimmen; was im TikTok falsch ist, ehrlich sagen und im Script weglassen/umformulieren.
+- Einblendungen: Info-Boxen mit Haken, Ortsschilder, Stempel, Geld-Zähler (+$100 → echter Betrag), Folgen-Button, GTA-Kachel mit Swoosh,
+  Mausklick-Sound bei Boxen. **Am Ende immer Schritt-Liste** („Screenshot machen!“).
+- Kein Reinzoomen/Shake/Abdunkeln vor dem Blitz. Stimme mit EQ „B“ (klarer). Deglau spricht schnell → Scripts eher kurz.
+- Beschreibungen: keine Gameplay-Credits, allgemeine Hashtags (#gaming #whattoplay #newgames #indiegame #steam …; bei GTA #gta6 #gtavi).
+  Kein „Casino“ o. ä. (TikTok-Richtlinien).
+- Titelbild: Objekt freigestellt mit weißem Rand groß in der Mitte, Text oben/unten, keine anstößigen Motive (z. B. Bikini) wählen.
+- Facecam (seit 01.12.): oben 1080x640, nur solange Deglau spricht, danach volles Gameplay. Deglau postet aber evtl. erst ohne Cam →
+  immer auch `…_ohne_cam.mp4` anbieten.
+- Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
+
+## Offen
+- **Container-Autos** (Download_47): Auftrag an PowerShell-Claude geschickt (Ordner `gta6\container-autos`) – Skyline GTR (Baustelle Capri,
+  Dixi-Klo + Planierraupe) + BMW M3 CS (Port Gellhorn). Black-Widow-Clips liegen schon vor (`videos/gta6-blackwidow`). Warten auf Clips.
+- Facecam weiter testen: Licht (warmweiß vom linken Monitor), Script direkt unter die Kamera, mehr Mimik, aufrecht sitzen.
+- Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
+
+## Verlauf (neueste oben)
+- 02.12.: Obsidian eingerichtet (`Übersicht.md`, dieses Gedächtnis). Download_47 Container-Autos recherchiert.
+- 01.12.: Superbikes (Burnished Alvino #1, SFB 1000) – erstes Facecam-Video + Version ohne Cam.
+- 30.11.: Every Last Grain (1 Min). Instagram-Analyse: Deglau spricht ~270 Wörter/min (andere ~200–245); Stimme EQ „B“ als Standard.
+- 28.11.: 100,000 Tickets (normal + 1 Min, „Casino“ entfernt). Hashtag-Regel.
+- 27.11.: Black Widow Emerus, Ratface/Batman, Earbuds.
+- 26.11.: Geisterschiff/CS:GO-Messer, Burned Man, Fuchs.
+- 24.–25.11.: Portal ins alte Vice City, Baum-Bike, Speed (Ferrari vs. Bugatti), Instagram-Titelbild-Regel.
+- Früher: viele GTA-6-Videos (siehe `Übersicht.md`) und Steam-Spielvorstellungen.
