@@ -12,6 +12,8 @@
   Kamera-Videos verkleinern: `powershell -ExecutionPolicy Bypass -File .\facecam_klein.ps1` → Ordner `facecam`.
   Auf dem PC läuft ein eigener „PowerShell-Claude“ (`cd C:\Users\anial\Deglau-clips` → `claude`), der Clips mit yt-dlp lädt.
 - Upload-Limit im Chat: ~30 MB pro Datei.
+- ACHTUNG: Clips im Scratchpad gehen bei einem Neustart des Cloud-Containers verloren (passiert 02.12.). Fertige Schnittpläne/Scripts sind im Repo sicher; Clips ggf. neu anfordern (liegen auf Deglaus PC).
+- Neuer Container: `pip install faster-whisper "rembg[cpu]" scipy` nötig.
 
 ## Ablauf GTA-Video (Standard)
 1. Deglau schickt ein Referenz-TikTok (Download_XX.mp4) oder Thema → Claude: ansehen, transkribieren, Websuche, Fakten prüfen.
@@ -35,12 +37,15 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- **Container-Autos** (Download_47): Auftrag an PowerShell-Claude geschickt (Ordner `gta6\container-autos`) – Skyline GTR (Baustelle Capri,
-  Dixi-Klo + Planierraupe) + BMW M3 CS (Port Gellhorn). Black-Widow-Clips liegen schon vor (`videos/gta6-blackwidow`). Warten auf Clips.
+- **Container-Autos** (Download_47): Script fertig (`videos/gta6-container-autos/script.md`), Aufnahme da:
+  `voice.m4a` = „1202“ (CapCut, komplett, gutes Mikro) + 10 Kamera-Clips (satzweise, Dixi-Satz fehlt in der Cam).
+  Gameplay-Clips gingen beim Container-Neustart verloren → Deglau schickt `gta6\container-autos` (26 Clips) + 7 Black-Widow-Clips nochmal.
+  Plan: Version ohne Cam (1202) + Version mit Cam (Cam-Takes, Dixi-Satz aus 1202 mit Gameplay oben).
 - Facecam weiter testen: Licht (warmweiß vom linken Monitor), Script direkt unter die Kamera, mehr Mimik, aufrecht sitzen.
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 02.12. abends: Aufnahme Container-Autos (1202 + Cam-Takes) – warten auf erneute Clips.
 - 02.12.: Obsidian eingerichtet (`Übersicht.md`, dieses Gedächtnis). Download_47 Container-Autos recherchiert.
 - 01.12.: Superbikes (Burnished Alvino #1, SFB 1000) – erstes Facecam-Video + Version ohne Cam.
 - 30.11.: Every Last Grain (1 Min). Instagram-Analyse: Deglau spricht ~270 Wörter/min (andere ~200–245); Stimme EQ „B“ als Standard.
