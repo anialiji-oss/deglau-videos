@@ -324,3 +324,4 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - Kamera-Videos <25 MB: Deglau hat dafür `facecam_klein.ps1` auf seinem PC.
 - (01.12.) Facecam NUR solange Deglau spricht (bis letztes Wort + 0,4 s, oder `"until": s`). Danach volles Gameplay (9:16) ohne Kamera, Logo wieder oben Mitte.
 - Deglau spricht am liebsten satzweise in einzelnen Kamera-Clips → beste Version je Satz nehmen, Versprecher raus, zu einem Clip zusammensetzen (Ton aus Kamera ist ok, CapCut-Mikro klingt etwas voller).
+- (03.12.) Kamera-Takes zusammensetzen: jedes Stück auf ganze Frames (n/30 s) schneiden, Ton pro Stück mit fester Lautstärke (volume, KEIN loudnorm) + apad, als einzelne Dateien bauen und dann per concat-Demuxer verbinden – sonst läuft der Ton vor (bis 0,1 s) und die Lippen passen am Ende nicht.
