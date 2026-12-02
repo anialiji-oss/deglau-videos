@@ -325,3 +325,11 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - (01.12.) Facecam NUR solange Deglau spricht (bis letztes Wort + 0,4 s, oder `"until": s`). Danach volles Gameplay (9:16) ohne Kamera, Logo wieder oben Mitte.
 - Deglau spricht am liebsten satzweise in einzelnen Kamera-Clips → beste Version je Satz nehmen, Versprecher raus, zu einem Clip zusammensetzen (Ton aus Kamera ist ok, CapCut-Mikro klingt etwas voller).
 - (03.12.) Kamera-Takes zusammensetzen: jedes Stück auf ganze Frames (n/30 s) schneiden, Ton pro Stück mit fester Lautstärke (volume, KEIN loudnorm) + apad, als einzelne Dateien bauen und dann per concat-Demuxer verbinden – sonst läuft der Ton vor (bis 0,1 s) und die Lippen passen am Ende nicht.
+
+## Ab jetzt: immer Facecam + großer Text-Hook (Deglau, 03.12.2026)
+- **Jedes Video mit Facecam** oben (`"facecam"` in edit.json), nur solange Deglau spricht; danach volles Gameplay.
+  Aufnahme ideal: Kamera + CapCut GLEICHZEITIG (Klatschen am Anfang) → CapCut-Ton unter das Kamerabild legen (Auto-Sync über `cam_offset`).
+  Wenn nur Kamera-Takes kommen: beste Takes je Satz, frame-genau zusammensetzen (siehe Regel 03.12. oben), Kamera-Ton nehmen.
+- **Großer Text-Hook** in Sekunde 0 bis zum Blitz: 3–5 Wörter, 2–3 Zeilen (gelb / weiß / pink), schräg (-3°), mit Leuchten,
+  im Gameplay-Bereich UNTER der Facecam (y ca. 760–1250), Untertitel währenddessen tiefer. Beispiel: videos/gta6-container-autos/hook_test.jpg.
+- Nur EINE Version rendern (1 Minute für TikTok). Für Instagram kürzt Deglau selbst (Ende ~1 s nach letztem Wort) und lädt in 9:16 („Original“) hoch.
