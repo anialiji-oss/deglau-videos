@@ -1,0 +1,99 @@
+GTA 6 – GETUNTE AUTOS IN SCOOP-CONTAINERN (Cut-Off Tool)
+Stand: 02.12.2026 – alle Clips 1080p mit Ton, 11–16 s, keine Facecam, keine Streams, nur YouTube-Videos ab 19.11.2026
+(Black Widow Emerus im Hafen NICHT geladen – hast du schon.)
+
+======================================================================
+GEPRÜFTE FAKTEN (an Spielbildern in voller Auflösung abgelesen)
+======================================================================
+
+ALLGEMEIN
+- Die Container sind gelbe/orange "SCOOP"-Container. Aufmachen geht nur mit dem CUT-OFF TOOL (Trennschleifer).
+- Das Cut-Off Tool gibt es in KAPITEL 3, Mission "Meet the Heders" (Einblendungen bei Gamer Guru und Trophy Tom: "during Chapter 3 of the Main Story").
+- Beide Autos zählen zur Sammlung "Stock Car x/7" (Hinweis rechts oben beim Cypher: "Stock Car 2/7").
+
+----------------------------------------------------------------------
+A) SKYLINE GT-R  ->  im Spiel: "ANNIS PIXEL ELEGY"
+----------------------------------------------------------------------
+- Name: Fahrzeug-Widget und Scan zeigen "ANNIS / PIXEL ELEGY". DPJ blendet "ANNIS | Pixel Elegy (GTR)" ein.
+  NICHT "Elegy RH8" und NICHT "Skyline". Optik: R32/R33/R34-Mix (Kanäle streiten, Aorio sagt R34, Jackson sagt R33).
+  Nach dem Registrieren heißt es "Jason's '90 Elegy" (Meldung: "'90 Elegy + 7th Avenue Garage purchased" bei Mr ZEUS).
+- Folie: türkis/weiß mit pinkem "antrax"-Schriftzug, "KEMUKAWA" auf der Frontscheibe, Pixel-Tarnmuster. Passt zu "türkis/weiß/pink".
+- Ort: BAUSTELLE IN CAPRI (Karte: "Capri", South Kelly County; Straße "Vela Rota Dr" am Strand).
+  Container ganz hinten auf der Baustelle am Strand, gelber SCOOP-Container, davor DIXI-KLOS (blau und grün).
+- Scan: Access UNLOCKED, Security DEACTIVATED, Tracker NONE, Sell Value $10,000, Cost to Register $4,250.
+  -> Kein Tracker, kein Alarm. Registrieren ist billig ($4,250).
+- Stats (Werkstatt-Menü, 2 Videos gleich): Speed 7.3 / Acceleration 8.5 / Asphalt Handling 7.2 / Off-Road 2.3 / Strength 3.0, Rating 150/776.
+- Nitro: JA. Im Fahrzeug-Widget unter dem Namen ist das Doppel-Pfeil-Symbol (= NITROUS BOOST eingebaut), auch im Stats-Panel neben dem Namen.
+  Einen Text "Hold ... to activate Nitrous" hat kein Video gezeigt.
+- Neben dem Auto: "You have unlocked a livery for purchase at Vice Vinyl" (Gamer Guru).
+
+WIDERSPRUCH Dixi-Klo:
+- Version 1 (TikTok + Mr ZEUS, Clip A03/A04): mit der PLANIERRAUPE (Bulldozer von derselben Baustelle) das Dixi-Klo wegschieben.
+- Version 2 (Gamer Guru, Clip A11): einfach mit einem AUTO gegen das Dixi-Klo fahren, es kippt weg.
+  -> Beides geht. Die Planierraupe ist also NICHT Pflicht.
+
+----------------------------------------------------------------------
+B) BMW M3 CS  ->  im Spiel: "ÜBERMACHT BURNING CYPHER"
+----------------------------------------------------------------------
+- Name: "ÜBERMACHT | Burning Cypher" (Einblendung beim Einsteigen, DPJ) und im Widget "UBERMACHT / BURNING CYPHER".
+  ACHTUNG: Das ist im Spiel KEIN M3, sondern der "Cypher" (= BMW M2-Vorbild). Mehrere Kanäle nennen ihn "BMW M2". Startnummer 19.
+  Nach dem Registrieren heißt er "Jason's Cypher" (der Unique-Name geht dabei verloren – Spiel fragt "Register and change name?").
+  Nicht verwechseln: graue "Lexa's Cypher"/"Randy's Cypher" und "Pop Art Cypher" sind andere Autos.
+- Folie: bunte Patchwork-/Camo-Racing-Folie, gelber Mittelstreifen, roter Kreis auf dem Dach, "TERADA TIRES", goldene Felgen.
+- Ort: PORT GELLHORN, Kelly County (Trophy Tom: "KELLY COUNTY > PORT GELLHORN"). Container hinter einem Maschendrahtzaun
+  an einem LKW-/Containerhof, Nähe "Vitreous"-Halle.
+- Scan: Access UNLOCKED, Security DEACTIVATED, Tracker STANDARD, Sell Value $6,250, Cost to Register $23,000.
+  -> Hat einen (Standard-)Tracker! Registrieren ist teuer ($23,000, auch so bei Watkins Auto Parts gesehen).
+- Stats (DPJ, Motorhaube offen im Container): Speed 8.0 / Acceleration 8.3 / Asphalt Handling 5.2 / Off-Road 2.4 / Strength 3.0, Rating 124/707.
+- Nitro: JA. Doppel-Pfeil-Symbol im Fahrzeug-Widget (Gamer Guru), blaue Flammen aus dem Auspuff beim Boosten (Ica5Ica, Clip B07, Video-Titel "with Nitro").
+  "Hold ... to activate Nitrous" wurde nicht eingeblendet.
+
+WIDERSPRÜCHE Cypher:
+- TikTok "BMW M3 CS" vs. Spiel "Übermacht Burning Cypher" (Vorbild eher M2).
+- Kein Tracker? FALSCH – Scan zeigt Tracker STANDARD (Skyline hat NONE).
+
+VERGLEICH:  Pixel Elegy 7.3 / 8.5  |  Burning Cypher 8.0 / 8.3  -> Cypher schneller (Speed), Elegy beschleunigt minimal besser.
+
+======================================================================
+CLIPS
+======================================================================
+Datei | Kanal | Link | Von–Bis | Was man sieht
+
+--- A) Annis Pixel Elegy (Skyline), Capri ---
+A01_skyline_karte_capri_PerfectScore.mp4 | Perfect Score | https://www.youtube.com/watch?v=YYN9w9RZWnY&t=2 | 0:02–0:14 | 2 s Fahrt, dann Karte: Zoom auf Capri, "Destination" an der Baustelle am Strand
+A02_skyline_baustelle_weg_MrZEUS.mp4 | Mr ZEUS OK | https://www.youtube.com/watch?v=I5T1fwWkgf8&t=18 | 0:18–0:32 | Jason läuft durchs Tor über die Baustelle nach hinten
+A03_skyline_planierraupe_dixi_MrZEUS.mp4 | Mr ZEUS OK | https://www.youtube.com/watch?v=I5T1fwWkgf8&t=46 | 0:46–1:00 | zur Planierraupe, einsteigen ("Industrial Vehicles"), losfahren
+A04_skyline_planierraupe_schiebt_MrZEUS.mp4 | Mr ZEUS OK | https://www.youtube.com/watch?v=I5T1fwWkgf8&t=60 | 1:00–1:14 | Planierraupe schiebt am Container mit den Dixi-Klos
+A05_skyline_schloss_aufschneiden_MrZEUS.mp4 | Mr ZEUS OK | https://www.youtube.com/watch?v=I5T1fwWkgf8&t=77 | 1:17–1:30 | zum gelben SCOOP-Container, Schloss mit Trennschleifer aufschneiden (Funken)
+A06_skyline_tuer_auf_auto_MrZEUS.mp4 | Mr ZEUS OK | https://www.youtube.com/watch?v=I5T1fwWkgf8&t=89 | 1:29–1:41 | Tür auf, Skyline im Container, Heck-Nahaufnahme, rausfahren
+A07_skyline_scan_GamerGuru.mp4 | Gamer Guru | https://www.youtube.com/watch?v=V9nuVI_-9ng&t=38 | 0:38–0:52 | Tür auf, Scan (Tracker NONE, $10,000 / $4,250), Widget "Annis Pixel Elegy" – mit Kanal-Textbox oben links + Wasserzeichen
+A08_skyline_name_einblendung_DPJ.mp4 | DPJ | https://www.youtube.com/watch?v=-yc3MdLMPRU&t=171 | 2:51–3:03 | erste ~1,5 s anderes Auto (rote Penumbra), dann Fahrt mit Einblendung "ANNIS | Pixel Elegy (GTR)"; kleines DPJ-Logo unten links
+A09_skyline_stats_Chappie.mp4 | Chappie | https://www.youtube.com/watch?v=IxFppNJqkdU&t=12 | 0:12–0:24 | Fahrt, Werkstatt-Menü mit Stats 7.3/8.5, Register $4,250, Karte, Dixi-Klos am Container
+A10_skyline_registrieren_MrZEUS.mp4 | Mr ZEUS OK | https://www.youtube.com/watch?v=I5T1fwWkgf8&t=109 | 1:49–2:01 | Pay 'n' Spray Grassrivers: Register $4,250 mit Stats, "purchased"
+A11_skyline_alternative_GamerGuru.mp4| Gamer Guru | https://www.youtube.com/watch?v=V9nuVI_-9ng&t=20 | 0:20–0:36 | ALTERNATIVE: weißes Auto rammt das Dixi-Klo weg, Lucia an der Containertür – mit Kanal-Textbox
+A_showcase1_skyline_sonnenuntergang_MrZEUS.mp4 | Mr ZEUS OK | https://www.youtube.com/watch?v=I5T1fwWkgf8&t=132 | 2:12–2:26 | Parkhaus-Dach bei Sonnenuntergang, Skyline mit Unterboden-Neon, Skyline-Silhouette
+A_showcase2_skyline_nacht_neon_MrZEUS.mp4 | Mr ZEUS OK | https://www.youtube.com/watch?v=I5T1fwWkgf8&t=178 | 2:58–3:12 | Drift im dunklen Parkhaus mit blauem Neon
+A_showcase3_skyline_folie_nah_GamerGuru.mp4 | Gamer Guru | https://www.youtube.com/watch?v=V9nuVI_-9ng&t=46 | 0:46–0:58 | Nahaufnahme Heck/Folie im Container, rausfahren auf die Baustelle – mit Kanal-Textbox
+
+--- B) Übermacht Burning Cypher (BMW), Port Gellhorn ---
+B01_cypher_karte_portgellhorn_TrophyTom.mp4 | Trophy Tom | https://www.youtube.com/watch?v=O0cX4p-gZYc&t=2 | 0:02–0:14 | Karte: Zoom nach Kelly County / Port Gellhorn, Einblendung "ÜBERMACHT BURNING CYPHER / KELLY COUNTY > PORT GELLHORN"
+B02_cypher_weg_zum_container_RankZero.mp4 | Rank Zero Gaming | https://www.youtube.com/watch?v=0QEBS4ixx28&t=6 | 0:06–0:18 | LKW-Hof, durch den Maschendrahtzaun zum SCOOP-Container
+B03_cypher_schloss_aufschneiden_DPJ.mp4 | DPJ | https://www.youtube.com/watch?v=-yc3MdLMPRU&t=790 | 13:10–13:21 | Lucia schneidet das Schloss mit dem Trennschleifer auf (Funken)
+B04_cypher_tuer_auf_stats_DPJ.mp4 | DPJ | https://www.youtube.com/watch?v=-yc3MdLMPRU&t=799 | 13:19–13:31 | Tür auf, Cypher im Container, Motorhaube auf -> Stats 8.0/8.3, einsteigen
+B05_cypher_scan_GamerGuru.mp4 | Gamer Guru | https://www.youtube.com/watch?v=nBFECIRrq8U&t=36 | 0:36–0:48 | Tür auf, Scan (Tracker STANDARD, $6,250 / $23,000), Widget mit Nitro-Symbol, rausfahren – Kanal-Textbox
+B06_cypher_name_einblendung_DPJ.mp4 | DPJ | https://www.youtube.com/watch?v=-yc3MdLMPRU&t=741 | 12:21–12:33 | an der Tankstelle aussteigen, Einblendung "ÜBERMACHT | Burning Cypher"
+B07_cypher_nitro_flammen_Ica5Ica.mp4 | Ica5Ica | https://www.youtube.com/watch?v=vArmxh2wvSw&t=103 | 1:43–1:54 | Fahrt in der Dämmerung, Nitro-Boost mit blauen Auspuffflammen + Bildschirm-Effekt
+B08_cypher_registrieren_RankZero.mp4 | Rank Zero Gaming | https://www.youtube.com/watch?v=0QEBS4ixx28&t=175 | 2:55–3:09 | Watkins Auto Parts: Register $23,000, "Register and change name?"
+B09_cypher_container_jason_TrophyTom.mp4 | Trophy Tom | https://www.youtube.com/watch?v=O0cX4p-gZYc&t=30 | 0:30–0:44 | zweite Version mit Jason: Schloss schneiden, Tür auf, einsteigen – mit Kanal-Einblendung oben
+B_showcase1_cypher_abenddaemmerung_Ica5Ica.mp4 | Ica5Ica | https://www.youtube.com/watch?v=vArmxh2wvSw&t=120 | 2:00–2:14 | Fahrt bei Abenddämmerung, Drift an der Kreuzung
+B_showcase2_cypher_fahrt_RankZero.mp4 | Rank Zero Gaming | https://www.youtube.com/watch?v=0QEBS4ixx28&t=122 | 2:02–2:14 | Drift aus dem Containerhof, Folie von der Seite
+B_showcase3_cypher_folie_nah_RankZero.mp4 | Rank Zero Gaming | https://www.youtube.com/watch?v=0QEBS4ixx28&t=195 | 3:15–3:27 | in der Werkstatt um das Auto herum, Folie nah
+
+======================================================================
+NICHT GEFUNDEN / HINWEISE
+======================================================================
+- Text "Hold ... to activate Nitrous" bei keinem der beiden Autos gesehen. Nitro ist über das Boost-Symbol im Widget + Flammen (Cypher) belegt.
+- Beim Skyline gibt es keine echte Nachtfahrt auf der Straße – nur Parkhaus bei Sonnenuntergang/Nacht mit Neon (Mr ZEUS, Neon wurde nachgerüstet).
+- Cypher-Clips von Ica5Ica sind etwas dunkel (bewölkte Dämmerung).
+- Gamer Guru, Trophy Tom und Perfect Score haben Kanal-Texte bzw. Wasserzeichen im Bild; DPJ hat ein kleines Logo unten links.
+- Aussortiert: JustBOZ (Facecam), WGG4zqncT28 (Facecam), ReddGaming (grauer anderer Cypher).
