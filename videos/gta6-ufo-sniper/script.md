@@ -1,13 +1,13 @@
 # GTA 6 – UFO-Sniper (3 geheime Sniper) · Script (Entwurf)
 
 **Titel-Box:** „UFO klaut Sniper 🛸🎯“
-**Großer Text-Hook (Sek. 0 bis Blitz, unter der Cam):** `UFO KLAUT` (gelb) / `SNIPER` (weiß) / `3 GRATIS!` (pink)
+**Großer Text-Hook (Sek. 0 bis Blitz, unter der Cam):** `3 LEGENDÄRE` (gelb) / `SNIPER` (weiß) / `GRATIS!` (pink)
 **Einblendungen:** Ortsschild WASHINGTON BEACH · Stempel „NUR NACHTS“ · Gebäude-Schilder CRIMSON PALMS / AICHI / WASH HAUS ·
 Waffen-Karten mit Namen + Werten · Platz-Nummern 1–3 · CTA · **Schritt-Liste am Ende**
 
 ## Text zum Einsprechen (~40 s – ruhig sprechen)
 **[Hook – danach Blitz + Beat]**
-In GTA 6 verschwindet ein Sniper spurlos von einem Dach – und wenn ihr nachts zu diesem Parkhaus fahrt, seht ihr, wer ihn geholt hat.
+Macht dieses geheime UFO-Easter-Egg in GTA 6 und ihr bekommt nebenbei drei legendäre Sniper – eine davon sogar mit Schalldämpfer!
 
 Fahrt nachts aufs oberste Deck vom Parkhaus neben den Aichi Condominiums in Washington Beach.
 

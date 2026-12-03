@@ -338,3 +338,7 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 ## Antwort auf neues Referenz-TikTok (Deglau, 03.12.2026)
 - Zusammen mit Hook-Idee + Auftrag IMMER die genauen PowerShell-Schritte mitschicken (jeder Befehl in eigenem Kopier-Block):
   1. PowerShell öffnen  2. `cd C:\Users\anial\Deglau-clips`  3. `claude`  4. Auftrag einfügen.
+
+## Hooks (Deglau, 03.12.2026)
+- Hooks müssen mehr catchen / mehr Clickbait: BELOHNUNG zuerst ("So bekommt ihr die beste Sniper im Spiel", "Macht dieses Easter Egg und bekommt nebenbei eine legendäre Sniper").
+  Mysteriöse Story-Hooks ("Sniper verschwindet spurlos") sind zu schwach. Trotzdem nichts klar Falsches behaupten ("vielleicht"/"eine der" wenn unsicher).
