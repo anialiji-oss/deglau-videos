@@ -1,0 +1,604 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/gta6-ufo-sniper/gta6_ufo_sniper.mp4",
+ "sources": {
+  "06a": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/06a_aichi_eingang_aufzug_jackstar.mp4",
+  "04g": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/04g_ffsr_waffenrad_schalldaempfer_werte_playtheory.mp4",
+  "04a": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/04a_crimson_palms_eingang_goldauto_jackstar.mp4",
+  "08": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/08_goldauto_pegassi_gold_rush_tempesta_scan_pixelecho.mp4",
+  "06b": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/06b_aichi_treppe_leiter_jackstar.mp4",
+  "04e": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/04e_handyvideo_weisser_blitz_xgarbett.mp4",
+  "04c": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/04c_crimson_palms_dach_treppe_jackstar.mp4",
+  "04b": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/04b_crimson_palms_lobby_aufzug_jackstar.mp4",
+  "07b": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/07b_washhaus_dach_leiche_sm69_jackstar.mp4",
+  "03a": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/03a_schuss_ufo_jackstar.mp4",
+  "03c": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/03c_schuss_ufo_tricksterious.mp4",
+  "04d": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/04d_crimson_dach_ffsr_foto_kreideumriss_jackstar.mp4",
+  "03d": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/03d_ufo_ueber_rotem_turm_robbinrams.mp4",
+  "09b": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/09b_showcase_sm69_zoom_caspahz.mp4",
+  "04h": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/04h_waffenmenue_alle3_beschreibung_werte_postmode.mp4",
+  "02a": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/02a_parkdeck_cabrio_telefoniert_postmode.mp4",
+  "07a": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/07a_washhaus_lobby_aufzug_jackstar.mp4",
+  "01": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/01_karte_wegpunkt_parkhaus_postmode.mp4",
+  "02b": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/02b_parkdeck_cabrio_lucia_jackstar.mp4",
+  "09c": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/09c_showcase_zoom_postmode.mp4",
+  "07c": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/07c_sm69_leiche_zweite_perspektive_tarakharro.mp4",
+  "03b": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/03b_schuss_ufo_jason_lootward.mp4",
+  "09a": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/09a_showcase_zoom_jackstar.mp4",
+  "06c": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/06c_aichi_leiche_iheartvc_matte_smso1_jackstar.mp4",
+  "04f": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/04f_ffsr_aufheben_foto_xgarbett.mp4",
+  "05": "/home/user/deglau-videos/videos/gta6-ufo-sniper/clips/05_helipad_heli_crimson_dach_playtheory.mp4"
+ },
+ "_quellen": "Clips: JackStar Gaming, Postmode, Lootward, Tricksterious, RobbinRams, xGarbett, PlayTheory, TarakhArro, Caspahz – Links in quellen_uebersicht.txt",
+ "flash": 6.38,
+ "end": 60.0,
+ "title": {
+  "lines": [
+   "Geheime UFO-",
+   "Sniper"
+  ],
+  "emojis": [
+   "🎮",
+   "🔥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "zweiter",
+   "zwei Dächer"
+  ],
+  [
+   "der",
+   ""
+  ],
+  [
+   "durch",
+   ""
+  ]
+ ],
+ "caption_colors": {
+  "UFO": "#39FF14",
+  "SNIPER": "#FF3B8C",
+  "LEGENDÄRE": "#FFD000",
+  "LEGENDÄREN": "#FFD000",
+  "NACHTS": "#3FC5FF",
+  "CABRIO": "#3FC5FF",
+  "ERSCHOSSEN": "#FF3B3B",
+  "ROTEN": "#FF3B3B",
+  "CRIMSON": "#FF3B3B",
+  "PALMS": "#FF3B3B",
+  "KREIDE": "#FFD000",
+  "AICHI": "#FFD000",
+  "WASH": "#FFD000",
+  "HAUS": "#FFD000",
+  "TOTE": "#FF3B3B",
+  "GEWEHREN": "#FF3B8C"
+ },
+ "bigwords": [],
+ "sfx": [],
+ "icons": [
+  {
+   "img": "videos/gta6-ufo-sniper/ov/hook.png",
+   "t": [
+    0.0,
+    6.38
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 300
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/st_nacht.mov",
+   "t": [
+    6.45,
+    7.85
+   ],
+   "spin": 0,
+   "size": 600,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/pl_wb.mov",
+   "t": [
+    8.0,
+    9.6
+   ],
+   "spin": 0,
+   "size": 800,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/st_ufo.mov",
+   "t": [
+    17.6,
+    18.9
+   ],
+   "spin": 0,
+   "size": 560,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "assets/gta6_kachel.png",
+   "t": [
+    19.95,
+    20.9
+   ],
+   "spin": 0,
+   "size": 420,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/cta.mov",
+   "t": [
+    21.0,
+    23.45
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/pl_crimson.mov",
+   "t": [
+    24.6,
+    26.2
+   ],
+   "spin": 0,
+   "size": 800,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/s1.mov",
+   "t": [
+    34.6,
+    36.6
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 150,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/st_schall.mov",
+   "t": [
+    36.7,
+    38.3
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/pl_aichi.mov",
+   "t": [
+    39.4,
+    40.25
+   ],
+   "spin": 0,
+   "size": 800,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/pl_wash.mov",
+   "t": [
+    40.25,
+    41.4
+   ],
+   "spin": 0,
+   "size": 800,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/s2.mov",
+   "t": [
+    41.4,
+    42.6
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 150,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/s3.mov",
+   "t": [
+    42.6,
+    43.9
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 150,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-ufo-sniper/ov/liste.mov",
+   "t": [
+    48.3,
+    59.9
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 230,
+   "sfx": "mouse_click"
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0.0,
+    1.6
+   ],
+   "src": [
+    "03b",
+    21.3,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    1.6,
+    3.1
+   ],
+   "src": [
+    "04f",
+    6.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    3.1,
+    4.6
+   ],
+   "src": [
+    "04g",
+    3.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    4.6,
+    6.38
+   ],
+   "src": [
+    "09a",
+    0.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    6.38,
+    7.75
+   ],
+   "src": [
+    "01",
+    0.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    7.75,
+    9.15
+   ],
+   "src": [
+    "02b",
+    0.5,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    9.15,
+    11.4
+   ],
+   "src": [
+    "02a",
+    15.5,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    11.4,
+    13.65
+   ],
+   "src": [
+    "02a",
+    23.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    13.65,
+    18.05
+   ],
+   "src": [
+    "03b",
+    18.23,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    18.05,
+    20.9
+   ],
+   "src": [
+    "09c",
+    0.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    20.9,
+    23.4
+   ],
+   "src": [
+    "05",
+    6.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    23.4,
+    25.6
+   ],
+   "src": [
+    "04a",
+    13.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    25.6,
+    27.35
+   ],
+   "src": [
+    "04b",
+    12.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    27.35,
+    29.25
+   ],
+   "src": [
+    "04c",
+    2.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    29.25,
+    31.6
+   ],
+   "src": [
+    "04d",
+    11.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    31.6,
+    34.3
+   ],
+   "src": [
+    "04e",
+    13.4,
+    null
+   ]
+  },
+  {
+   "t": [
+    34.3,
+    36.5
+   ],
+   "src": [
+    "04f",
+    3.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    36.5,
+    38.7
+   ],
+   "src": [
+    "04g",
+    12.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    38.7,
+    40.15
+   ],
+   "src": [
+    "06c",
+    0.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    40.15,
+    40.9
+   ],
+   "src": [
+    "07a",
+    6.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    40.9,
+    41.9
+   ],
+   "src": [
+    "06c",
+    22.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    41.9,
+    43.0
+   ],
+   "src": [
+    "09b",
+    0.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    43.0,
+    44.2
+   ],
+   "src": [
+    "04h",
+    18.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    44.2,
+    46.3
+   ],
+   "src": [
+    "09a",
+    6.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    46.3,
+    48.1
+   ],
+   "src": [
+    "05",
+    14.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    48.1,
+    51.5
+   ],
+   "src": [
+    "03d",
+    9.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    51.5,
+    55.0
+   ],
+   "src": [
+    "09a",
+    20.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    55.0,
+    57.5
+   ],
+   "src": [
+    "06b",
+    30.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    57.5,
+    60.0
+   ],
+   "src": [
+    "03b",
+    22.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ }
+}

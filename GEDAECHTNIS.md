@@ -44,7 +44,7 @@
 
 ## Verlauf (neueste oben)
 - 03.12.: Neue Regel: bei jedem Referenz-TikTok auch die PowerShell-Befehle mitschicken.
-- 03.12.: UFO-Sniper Clips + uebersicht da, Script-Entwurf geschickt – warten auf Aufnahme.
+- 03.12.: UFO-Sniper fertig (1203 + 9 Cam-Takes, erstes Video mit großem Text-Hook `scripts/hook_text.py`). Satz „Und er hat recht… UFO“ hatte keinen Cam-Take → oben Gameplay (03c) als zweite Perspektive.
 - 03.12.: Download_48 UFO-Sniper recherchiert (`videos/gta6-ufo-sniper/recherche.md`), Auftrag an PowerShell-Claude – warten auf Clips.
 - 03.12.: Container-Autos fertig (ohne Cam mit 1202-Audio + mit Cam aus Einzel-Takes; Dixi-Satz aus 1202, oben Gameplay). Clips mussten nach Container-Neustart neu geschickt werden.
 - 02.12. abends: Aufnahme Container-Autos (1202 + Cam-Takes) – warten auf erneute Clips.

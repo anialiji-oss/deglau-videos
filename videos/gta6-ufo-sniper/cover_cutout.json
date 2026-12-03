@@ -1,0 +1,23 @@
+{
+ "background": {
+  "src": "clips/03d_ufo_ueber_rotem_turm_robbinrams.mp4",
+  "time": 11.2,
+  "blur": 0,
+  "dark": 0.05,
+  "cx": 0.58
+ },
+ "objects": [],
+ "texts": [
+  {
+   "text": "3 GEHEIME SNIPER",
+   "color": "#FFD000",
+   "y": 520
+  },
+  {
+   "text": "UFO EASTER EGG",
+   "color": "#39FF14",
+   "y": 1640
+  }
+ ],
+ "output": "titelbild.jpg"
+}

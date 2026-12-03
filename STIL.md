@@ -342,3 +342,7 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 ## Hooks (Deglau, 03.12.2026)
 - Hooks müssen mehr catchen / mehr Clickbait: BELOHNUNG zuerst ("So bekommt ihr die beste Sniper im Spiel", "Macht dieses Easter Egg und bekommt nebenbei eine legendäre Sniper").
   Mysteriöse Story-Hooks ("Sniper verschwindet spurlos") sind zu schwach. Trotzdem nichts klar Falsches behaupten ("vielleicht"/"eine der" wenn unsicher).
+
+## Großer Text-Hook – technisch (03.12.2026)
+- `python3 scripts/hook_text.py ov/hook.png "3 LEGENDÄRE:#FFD000" "SNIPER:#FFFFFF" "GRATIS!:#FF3B8C"` → als Icon `{"t":[0,FLASH],"spin":0,"size":900,"y":300}` (mit Facecam; sonst y höher wählen). Darf die Untertitel nicht überdecken.
+- Fehlt für einen Satz ein Cam-Take: im Cam-Streifen eine zweite Gameplay-Perspektive zeigen (cam_full_src selbst zusammensetzen, `crop [0,0,1,1]`, `grade false`).
