@@ -1,0 +1,4 @@
+{"background": {"src": "trailer.mp4", "time": 8.5, "blur": 10, "dark": 0.35, "rect": [0,0,1,0.78]},
+ "objects": [{"src": "trailer.mp4", "time": 72.8, "x": 560, "y": 1080, "width": 760, "stroke": 16, "rot": -3, "rect": [0.5, 0.15, 0.4, 0.65]}],
+ "texts": [{"text": "EIGENE SCHMIEDE", "color": "#FFD000", "y": 360}, {"text": "MIT FREUNDEN", "color": "#FF3B8C", "y": 1660}],
+ "output": "titelbild.jpg"}

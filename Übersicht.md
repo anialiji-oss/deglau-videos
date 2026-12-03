@@ -11,7 +11,7 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 ## Alle Videos (40, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
-| **fantasy-blacksmith-simulator** | Fantasy Blacksmith Simulator · Script (Entwurf, 03.12.2026) | – | [[videos/fantasy-blacksmith-simulator/script.md|script]] |
+| **fantasy-blacksmith-simulator** | Fantasy Blacksmith Simulator · Script (Entwurf, 03.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/fantasy-blacksmith-simulator/script.md|script]] · [[videos/fantasy-blacksmith-simulator/posts.md|posts]] |
 | **gta6-ufo-sniper** | GTA 6 – UFO-Sniper (3 geheime Sniper) · Script (Entwurf) | Titelbild, Beschreibungen, Schnittplan | [[videos/gta6-ufo-sniper/script.md|script]] · [[videos/gta6-ufo-sniper/posts.md|posts]] · [[videos/gta6-ufo-sniper/quellen_uebersicht.txt|quellen_uebersicht]] |
 | **gta6-container-autos** | GTA 6 – 3 getunte Autos in Containern · Script (Entwurf) | Titelbild, Beschreibungen, Schnittplan | [[videos/gta6-container-autos/script.md|script]] · [[videos/gta6-container-autos/posts.md|posts]] · [[videos/gta6-container-autos/quellen_uebersicht.txt|quellen_uebersicht]] |
 | **sonar** | S.O.N.A.R. – Submarine Operators Not Actually Ready – Script (Entwurf 1) | Titelbild, Beschreibungen, Schnittplan | [[videos/sonar/script.md|script]] · [[videos/sonar/posts.md|posts]] |
