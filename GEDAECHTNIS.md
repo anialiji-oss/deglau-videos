@@ -17,7 +17,7 @@
 
 ## Ablauf GTA-Video (Standard)
 1. Deglau schickt ein Referenz-TikTok (Download_XX.mp4) oder Thema → Claude: ansehen, transkribieren, Websuche, Fakten prüfen.
-2. Claude schickt Hook-Idee + **Auftrag für PowerShell-Claude** (Ordner, Hintergrund, Suchbegriffe, Clip-Liste inkl. 2–3 Showcases,
+2. Claude schickt Hook-Idee + **PowerShell-Befehle (cd …, claude)** + **Auftrag für PowerShell-Claude** (Ordner, Hintergrund, Suchbegriffe, Clip-Liste inkl. 2–3 Showcases,
    `uebersicht.txt` mit GEPRÜFTEN Fakten + Widersprüchen, `quellen.txt`). Nur YouTube ab Release, 1080p, keine Facecam/Streams/Reuploads.
 3. Deglau schickt Clips + `uebersicht.txt` → Claude schreibt Script in Deglaus Worten (nie TikTok kopieren), nennt was im TikTok falsch ist.
 4. Deglau nimmt auf (CapCut-Audio; optional Kamera, oft satzweise in Einzelclips) → Claude schneidet:
@@ -43,6 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 03.12.: Neue Regel: bei jedem Referenz-TikTok auch die PowerShell-Befehle mitschicken.
 - 03.12.: Download_48 UFO-Sniper recherchiert (`videos/gta6-ufo-sniper/recherche.md`), Auftrag an PowerShell-Claude – warten auf Clips.
 - 03.12.: Container-Autos fertig (ohne Cam mit 1202-Audio + mit Cam aus Einzel-Takes; Dixi-Satz aus 1202, oben Gameplay). Clips mussten nach Container-Neustart neu geschickt werden.
 - 02.12. abends: Aufnahme Container-Autos (1202 + Cam-Takes) – warten auf erneute Clips.

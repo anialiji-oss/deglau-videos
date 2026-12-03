@@ -333,3 +333,8 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - **Großer Text-Hook** in Sekunde 0 bis zum Blitz: 3–5 Wörter, 2–3 Zeilen (gelb / weiß / pink), schräg (-3°), mit Leuchten,
   im Gameplay-Bereich UNTER der Facecam (y ca. 760–1250), Untertitel währenddessen tiefer. Beispiel: videos/gta6-container-autos/hook_test.jpg.
 - Nur EINE Version rendern (1 Minute für TikTok). Für Instagram kürzt Deglau selbst (Ende ~1 s nach letztem Wort) und lädt in 9:16 („Original“) hoch.
+
+
+## Antwort auf neues Referenz-TikTok (Deglau, 03.12.2026)
+- Zusammen mit Hook-Idee + Auftrag IMMER die genauen PowerShell-Schritte mitschicken (jeder Befehl in eigenem Kopier-Block):
+  1. PowerShell öffnen  2. `cd C:\Users\anial\Deglau-clips`  3. `claude`  4. Auftrag einfügen.
