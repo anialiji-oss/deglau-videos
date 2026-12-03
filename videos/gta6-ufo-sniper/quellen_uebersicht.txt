@@ -1,0 +1,132 @@
+GTA 6 – UFO SNIPER EASTER EGG (3 geheime Sniper, Washington Beach)
+Stand: 03.12.2026 – alle Fakten unten selbst in den Clips geprüft (Vollbild-Ausschnitte),
+außer wo "NICHT GEPRÜFT" steht.
+
+==================================================================
+1) UHRZEIT – ab wann?
+==================================================================
+Es gibt KEINE feste Uhrzeit, es muss nur NACHT sein. In den Videos abgelesen (Uhr oben links auf der Karte):
+  - 20:56 Uhr  -> Postmode: direkt danach sitzt der Typ im Cabrio (Clip 01/02a)
+  - 3:17 Uhr   -> 100% Guides: fährt hin, Event läuft
+  - 6:34 Uhr   -> CovertMF: Karte mitten im Event, es ist noch dunkel
+Früheste gesehene Zeit: 20:56. Die Guides sagen "nach Mitternacht" oder "nach 2 Uhr" – das ist zu streng.
+Der Typ telefoniert eine Weile, der Schuss fällt also nicht sofort: kurz warten und zuhören.
+
+==================================================================
+2) STARTORT
+==================================================================
+Oberstes Deck des Parkhauses neben den AICHI CONDOMINIUMS, Northside Ave, Washington Beach.
+(Auf dem Deck steht eine "5" an der Säule.) In den Clips fahren alle über die Rampen hoch.
+Einen Clip "zu Fuß die Treppe hoch" habe ich nicht gefunden.
+Typ im weißen Tanktop telefoniert im blauen Cabrio. Im Spiel heißt das Auto "WILLARD '90 LASSO".
+Was er sagt (Untertitel): "Bro, they're onto me! They're fucking onto me, watching me! ..."
+  -> "Whoa, whoa, whoa, you tryin' to set me up?" -> "Who you with, huh? ... The feds? ... I will fucking kill you!"
+Dann der Schuss vom ROTEN Hochhaus (rote LED-Linie). 2–3 Sekunden später erscheint ein hell leuchtendes
+UFO direkt über der Spitze des roten Turms und verschwindet wieder (Clips 03a–03d).
+Kofferraum: Kokain-Ziegel + Bargeld (JackStar zeigt das Prompt "COCAINE"). Die Gesamtsumme habe ich
+NICHT nachgezählt, holdtoreset schreibt "ca. $4.000".
+
+==================================================================
+3) WO LIEGT WELCHE SNIPER? (Gebäude + Weg)
+==================================================================
+Die Beschreibungen im Spielmenü (Progress > Weapons > Variants, Clip 04h):
+
+A) INTERNAL AFFAIRS FF-SR  (mit Schalldämpfer)  -> CRIMSON PALMS CONDOMINIUMS (der rote Turm)
+   Ingame: "Sniper rifle used for assassinations by Internal Affairs. Found on the roof of some
+            high-rise condos in Washington Beach."
+   Weg: Haupteingang (Schild CRIMSON PALMS CONDOMINIUMS) -> Lobby -> Aufzug ganz nach oben
+        -> Servicetür/Treppenhaus (Schild "HELIPAD") -> rot beleuchtete Stahltreppen aufs Dach
+        -> an der Brüstung (Lamellen-Geländer).
+   Dort: Gewehr auf dem Boden, KREIDE-UMRISS auf einer Matte (KEINE Leiche!), Foto, Handy mit Video.
+   Ganz oben auf dem Dach: Helipad MIT Helikopter (PlayTheory, Clip 05).
+   Werte (Variant Stats): Damage 8.0 / Accuracy 8.5 / Handling 2.9 / Range 7.8
+   Schalldämpfer ist drauf: Das Waffenrad zeigt "UNEQUIP SUPPRESSOR" (Clip 04g).
+
+B) IAA SMS-01  -> AICHI CONDOMINIUMS (Schild "AICHI" vorm Eingang)
+   Ingame: "Sniper rifle used for assassinations by the IAA. Found on the roof of a high-rise condo
+            building in Washington Beach."
+   Weg: Eingang -> Lobby -> Aufzug -> Treppenhaus hoch -> Tür nach draußen aufs Dach -> LEITER
+        hoch zum höchsten Teil.
+   Dort: toter Sniper (Blut) auf lila Matte "I ♥ VC" (= I Heart Vice City), Foto + Kinderzeichnung
+         eines Snipers.
+   Werte: Damage 6.8 / Accuracy 8.8 / Handling 2.8 / Range 8.9
+
+C) FIB SM-69  -> "WASH HAUS" (Minimap-Name in der Lobby, bei JackStar UND TarakhArro)
+   Ingame: "Sniper rifle used for assassinations by the FIB. Discovered on the roof of a luxury
+            hotel in Washington Beach."
+   Weg: Eingang (Glastür) -> Lobby mit Rezeption -> goldener Aufzug -> oben durch die Tür
+        -> offene Dachebene -> an die Ecke mit dem Geländer.
+   Dort: toter Sniper (Blut), schwarze Tasche, Foto.
+   Werte: Damage 6.8 / Accuracy 8.6 / Handling 2.2 / Range 8.8
+
+==================================================================
+4) ENTFÜHRT ODER ERSCHOSSEN? – Was zeigt das Handy-Video?
+==================================================================
+- NUR der FF-SR-Sniper (Crimson Palms) wurde "entführt": Dort liegt KEINE Leiche, nur ein Kreide-Umriss,
+  das Gewehr und das Handy.
+- Handy-Video (Clip 04e): Ein Sniper liegt mit Gewehr an genau dieser rot beleuchteten Stelle
+  -> der Bildschirm wird komplett WEISS (Blitz) -> danach ist der Platz LEER -> das Video startet von vorn.
+  Ein UFO ist im Handy-Video selbst nicht zu sehen, nur das weiße Licht.
+- IAA SMS-01 (Aichi) und FIB SM-69 (Wash Haus): beide TOT mit Blut, also erschossen, NICHT entführt.
+- Wer wen erschossen hat, zeigt das Spiel nicht direkt. Auf jedem Dach liegt ein Foto (Kette).
+  xGarbett blendet ein: "This FIB sniper killed the guy in the car parking lot" – NICHT GEPRÜFT.
+
+==================================================================
+5) GOLDENES AUTO
+==================================================================
+- Am Crimson-Palms-Eingang (Vorfahrt "Passenger pick-up & drop-off only") steht nachts ein GOLDENER
+  Sportwagen im Lambo-Stil (Clip 04a, ab ca. Sek. 12). Einen Namen dafür zeigt kein Clip.
+- Ein anderer Clip (PixelEcho, Clip 08) zeigt den Scan eines goldenen Lambo-Sportwagens unter einem
+  Vordach am Meer:
+     PEGASSI GOLD RUSH TEMPESTA – Access: KEY CLONER / Security: ALARMED / Tracker: ADVANCED /
+     Sell Value: $16,300 / Cost to Register: $38,750
+  ACHTUNG: Ob das derselbe Ort und dasselbe Auto ist wie am Crimson Palms, ist im Clip NICHT klar
+  -> nur als "wahrscheinlich" verwenden.
+- Mitnehmbar? Zum Losfahren braucht man den KEY CLONER (sonst geht das Auto nicht auf). Ein
+  chinesisches Video schleppt ihn deshalb mit einem Abschleppwagen ab. Registrieren kostet $38.750
+  (Wert vom Scan-Panel). Ob er sich am Ende behalten lässt, habe ich NICHT GEPRÜFT.
+
+==================================================================
+6) WIDERSPRÜCHE ZWISCHEN DEN QUELLEN
+==================================================================
+- FF-SR-Ort: holdtoreset + gamesfuze sagen "Crimson Palms" = RICHTIG (Schild im Clip).
+  gtabase/leonidahub sagen "höchster Turm mit Helipad" -> passt auch, denn auf Crimson Palms ist ein Helipad.
+- SM-69-Ort: leonidahub/gamesfuze sagen "Wolkenkratzer zwischen zwei Krankenhäusern in Vice Beach".
+  holdtoreset sagt "Wash Haus", und die Clips zeigen Wash Haus. Die Ingame-Beschreibung sagt
+  "luxury hotel in WASHINGTON Beach", nicht Vice Beach.
+- Uhrzeit: Die Guides nennen "nach Mitternacht" (intoindiegames), "21–3 Uhr" (leonidahub), "nach 2 Uhr"
+  (andere) oder "unbekannt" (gamesfuze). Die Clips zeigen, dass es von 20:56 bis 6:34 klappt.
+- Entführung: Lootward-Titel "UFO entführt FIB-Sniper" ist FALSCH. Entführt wurde der Internal-Affairs-
+  Sniper (FF-SR), der FIB-Sniper liegt tot da. leonidahub sagt "der letzte Sniper verschwindet",
+  holdtoreset sagt "auf jedem Dach eine Leiche": beides stimmt nicht ganz. Richtig ist: 2 Leichen +
+  1 Kreide-Umriss.
+- Kreide-Umriss: leonidahub legt ihn auf das "letzte Dach". Im Clip liegt er bei der FF-SR (Crimson Palms).
+- Schalldämpfer: holdtoreset sagt "SMS-01 schallgedämpft", gamesfuze sagt "nur FF-SR". In den Clips ist nur
+  bei der FF-SR "UNEQUIP SUPPRESSOR" zu sehen. Beim SMS-01/SM-69 habe ich den Schalldämpfer NICHT GEPRÜFT.
+- FF-SR-Werte: gtabase nennt 8.0 / 9.3 / 2.0 / 8.7, im Spielmenü steht 8.0 / 8.5 / 2.9 / 7.8.
+- Handy-Video: intoindiegames erwähnt keinen weißen Blitz, im Clip ist er klar zu sehen.
+- Goldenes Auto: holdtoreset sagt "gold Lamborghini" (in GTA heißen Lambos "Pegassi"). Der einzige echte
+  Spielname, der in einem Clip zu sehen ist, ist "Pegassi Gold Rush Tempesta", aber nicht sicher am Crimson Palms.
+- Nur holdtoreset behauptet, dass man "nicht alle 3 Gewehre auf einmal tragen kann". Das ist in den
+  Clips NICHT GEPRÜFT.
+- Story-Voraussetzung: Die Guides sagen "unbekannt", leonidahub sagt "mit Lucia in Kapitel 3 geklappt".
+  Das ist in den Clips NICHT GEPRÜFT. Es klappt mit Jason UND Lucia (beide in den Clips zu sehen).
+
+==================================================================
+CLIPS (alle 1080p mit Ton, ohne Facecam)
+==================================================================
+01  Karte/Wegpunkt Parkhaus (Uhr 20:56)
+02a/02b  Parkdeck, Typ im blauen Cabrio telefoniert/schreit (2 Perspektiven)
+03a–03d  Schuss + UFO über dem roten Turm (4 Perspektiven: Lucia, Jason, Lucia, Jason weit)
+04a  Crimson Palms Eingang (goldenes Auto rechts in der Vorfahrt)
+04b  Lobby + Aufzug   04c  Treppe aufs rote Dach (Schild HELIPAD)
+04d  FF-SR, Foto, Kreide-Umriss   04e  Handy-Video mit weißem Blitz   04f  FF-SR aufheben + Foto
+04g  Waffenrad "Internal Affairs FF-SR" mit Werten + Unequip Suppressor
+04h  Waffenmenü: alle 3 Beschreibungen + Werte
+05   Helipad mit Heli auf dem Crimson-Palms-Dach
+06a–06c  IAA SMS-01: Aichi-Eingang, Aufzug, Treppe, Leiter, Leiche, "I ♥ VC"-Matte, Zeichnung
+07a–07c  FIB SM-69: Wash-Haus-Lobby, Aufzug, Dach, Leiche, Foto (2 Perspektiven)
+08   Pegassi Gold Rush Tempesta Scan (Ort unsicher)
+09a–09c  Showcase: Zielfernrohr/Zoom
+Hinweis: Bei 07c (TarakhArro) ist oben rechts ein kleines Kanal-Wasserzeichen zu sehen.
+Echte Schuss-Showcases (Treffer mit Schalldämpfer-Sound) habe ich nicht gefunden, die 09er zeigen nur Zoom/Zielen.
