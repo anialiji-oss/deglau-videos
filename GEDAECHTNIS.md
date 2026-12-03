@@ -43,6 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 03.12.: Download_48 UFO-Sniper recherchiert (`videos/gta6-ufo-sniper/recherche.md`), Auftrag an PowerShell-Claude – warten auf Clips.
 - 03.12.: Container-Autos fertig (ohne Cam mit 1202-Audio + mit Cam aus Einzel-Takes; Dixi-Satz aus 1202, oben Gameplay). Clips mussten nach Container-Neustart neu geschickt werden.
 - 02.12. abends: Aufnahme Container-Autos (1202 + Cam-Takes) – warten auf erneute Clips.
 - 02.12.: Obsidian eingerichtet (`Übersicht.md`, dieses Gedächtnis). Download_47 Container-Autos recherchiert.

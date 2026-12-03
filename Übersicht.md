@@ -8,9 +8,10 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 - [[CLAUDE]] – Ablauf „Mach das Game X“
 - [[referenz/voiceover-beispiele|Voiceover-Beispiele]] – Ton und Aufbau
 
-## Alle Videos (38, neueste oben)
+## Alle Videos (39, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
+| **gta6-ufo-sniper** |  | – |  |
 | **gta6-container-autos** | GTA 6 – 3 getunte Autos in Containern · Script (Entwurf) | Titelbild, Beschreibungen, Schnittplan | [[videos/gta6-container-autos/script.md|script]] · [[videos/gta6-container-autos/posts.md|posts]] · [[videos/gta6-container-autos/quellen_uebersicht.txt|quellen_uebersicht]] |
 | **sonar** | S.O.N.A.R. – Submarine Operators Not Actually Ready – Script (Entwurf 1) | Titelbild, Beschreibungen, Schnittplan | [[videos/sonar/script.md|script]] · [[videos/sonar/posts.md|posts]] |
 | **rocket-scrapyard** | Rocket Scrapyard – Script (Entwurf 1) | Titelbild, Beschreibungen, Schnittplan | [[videos/rocket-scrapyard/script.md|script]] · [[videos/rocket-scrapyard/posts.md|posts]] |
