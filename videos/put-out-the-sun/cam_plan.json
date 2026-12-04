@@ -1,0 +1,65 @@
+[
+ {
+  "s": 0.0,
+  "e": 6.54,
+  "take": "videos/put-out-the-sun/cam/facecam_2026-12-04_16-34-37.mp4",
+  "off": 19.6,
+  "r": 0.98
+ },
+ {
+  "s": 6.54,
+  "e": 10.81,
+  "take": "videos/put-out-the-sun/cam/facecam_2026-12-04_16-50-46.mp4",
+  "off": -1.55,
+  "r": 0.96
+ },
+ {
+  "s": 10.81,
+  "e": 13.7,
+  "take": "videos/put-out-the-sun/cam/facecam_2026-12-04_16-51-20.mp4",
+  "off": 3.43,
+  "r": 0.97
+ },
+ {
+  "s": 13.7,
+  "e": 17.79,
+  "take": "videos/put-out-the-sun/cam/facecam_2026-12-04_16-51-49.mp4",
+  "off": -9.77,
+  "r": 0.98
+ },
+ {
+  "s": 17.79,
+  "e": 22.09,
+  "take": "videos/put-out-the-sun/cam/facecam_2026-12-04_16-52-35.mp4",
+  "off": -15.84,
+  "r": 0.96
+ },
+ {
+  "s": 22.09,
+  "e": 26.4,
+  "take": "videos/put-out-the-sun/cam/facecam_2026-12-04_16-53-16.mp4",
+  "off": -20.94,
+  "r": 0.98
+ },
+ {
+  "s": 26.4,
+  "e": 31.35,
+  "take": "videos/put-out-the-sun/cam/facecam_2026-12-04_16-53-51.mp4",
+  "off": -23.23,
+  "r": 0.98
+ },
+ {
+  "s": 31.35,
+  "e": 36.79,
+  "take": "videos/put-out-the-sun/cam/facecam_2026-12-04_16-54-18.mp4",
+  "off": -25.26,
+  "r": 0.94
+ },
+ {
+  "s": 36.79,
+  "e": 41.18,
+  "take": "videos/put-out-the-sun/cam/facecam_2026-12-04_16-54-41.mp4",
+  "off": -34.89,
+  "r": 0.97
+ }
+]

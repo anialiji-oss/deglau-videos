@@ -1,0 +1,4 @@
+{"background": {"src": "trailer.mp4", "time": 35.0, "blur": 6, "dark": 0.2},
+ "objects": [{"src": "trailer.mp4", "time": 13.0, "x": 540, "y": 1180, "width": 900, "stroke": 16, "rot": -3, "rect": [0.3, 0.45, 0.4, 0.55]}],
+ "texts": [{"text": "DIE SONNE LÖSCHEN", "color": "#FFD000", "y": 360}, {"text": "MIT FREUNDEN", "color": "#3FC5FF", "y": 1680}],
+ "output": "titelbild.jpg"}

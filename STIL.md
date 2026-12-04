@@ -346,3 +346,7 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 ## Großer Text-Hook – technisch (03.12.2026)
 - `python3 scripts/hook_text.py ov/hook.png "3 LEGENDÄRE:#FFD000" "SNIPER:#FFFFFF" "GRATIS!:#FF3B8C"` → als Icon `{"t":[0,FLASH],"spin":0,"size":900,"y":300}` (mit Facecam; sonst y höher wählen). Darf die Untertitel nicht überdecken.
 - Fehlt für einen Satz ein Cam-Take: im Cam-Streifen eine zweite Gameplay-Perspektive zeigen (cam_full_src selbst zusammensetzen, `crop [0,0,1,1]`, `grade false`).
+
+## Facecam-Übergänge (Deglau 04.12.2026)
+- Bei jedem Kamera-Wechsel kein harter Schnitt, sondern **Zoom-Schnitt**: abwechselnd normal / 12 % näher + kurzer Zoom-Ruck (+7 %, 6 Frames). KEIN Überblenden (Doppel-Gesicht, Lippen passen nicht).
+- Werkzeug: `python3 scripts/cam_takes.py videos/<thema>` (voice.m4a + words.json + cam/*.mp4) → cam_full_src.mp4 + cam_plan.json, meldet Sätze ohne Take.

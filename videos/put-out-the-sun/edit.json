@@ -1,0 +1,407 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/put-out-the-sun/put_out_the_sun.mp4",
+ "sources": {
+  "T": "/home/user/deglau-videos/videos/put-out-the-sun/trailer.mp4"
+ },
+ "_quellen": "Offizieller Steam-Trailer (GamePlay, App 5575420)",
+ "flash": 6.45,
+ "end": 41.4,
+ "title": {
+  "lines": [
+   "Die Sonne",
+   "löschen"
+  ],
+  "emojis": [
+   "☀️",
+   "💦"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "tritt",
+   "trefft"
+  ],
+  [
+   "jedenzeit",
+   "jeden Tag"
+  ],
+  [
+   "-Eis",
+   "Eis-"
+  ],
+  [
+   "-Asteroiden",
+   "Asteroiden"
+  ],
+  [
+   "The",
+   "Out"
+  ],
+  [
+   "Sun",
+   "The"
+  ],
+  [
+   "Out",
+   "Sun"
+  ]
+ ],
+ "caption_colors": {
+  "SONNE": "#FFD000",
+  "WASSERPISTOLE": "#3FC5FF",
+  "WASSER": "#3FC5FF",
+  "SCHWARZ": "#FF8A00",
+  "WASSERKANONE": "#3FC5FF",
+  "WASSERAUTO": "#3FC5FF",
+  "EIS": "#3FC5FF",
+  "ASTEROIDEN": "#3FC5FF",
+  "FÖRDERBÄNDER": "#FFD000",
+  "GESCHÜTZE": "#FF3B8C",
+  "STEAM": "#3FC5FF",
+  "DEMO": "#39FF14",
+  "FREUNDEN": "#FF3B8C",
+  "FREUNDE": "#FF3B8C"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   36.3
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/put-out-the-sun/ov/hook.png",
+   "t": [
+    0,
+    6.45
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 300
+  },
+  {
+   "img": "videos/put-out-the-sun/ov/st_schwarz.mov",
+   "t": [
+    12.4,
+    13.75
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/put-out-the-sun/ov/cta.mov",
+   "t": [
+    16.0,
+    17.8
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/put-out-the-sun/ov/st_auto.mov",
+   "t": [
+    20.9,
+    22.1
+   ],
+   "spin": 0,
+   "size": 620,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/put-out-the-sun/ov/st_eis.mov",
+   "t": [
+    24.9,
+    26.3
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/put-out-the-sun/spiel_kachel.png",
+   "t": [
+    31.6,
+    33.1
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/put-out-the-sun/ov/st_spieler.mov",
+   "t": [
+    33.2,
+    34.6
+   ],
+   "spin": 0,
+   "size": 600,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/put-out-the-sun/ov/st_demo.mov",
+   "t": [
+    35.0,
+    36.2
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    36.25,
+    36.85
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.9
+   ],
+   "src": [
+    "T",
+    34.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    1.9,
+    3.5
+   ],
+   "src": [
+    "T",
+    57.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    3.5,
+    4.8
+   ],
+   "src": [
+    "T",
+    22.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    4.8,
+    6.45
+   ],
+   "src": [
+    "T",
+    19.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    6.45,
+    7.9
+   ],
+   "src": [
+    "T",
+    1.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    7.9,
+    9.1
+   ],
+   "src": [
+    "T",
+    6.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    9.1,
+    10.85
+   ],
+   "src": [
+    "T",
+    20.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    10.85,
+    13.75
+   ],
+   "src": [
+    "T",
+    23.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    13.75,
+    15.8
+   ],
+   "src": [
+    "T",
+    28.8,
+    null
+   ]
+  },
+  {
+   "t": [
+    15.8,
+    17.8
+   ],
+   "src": [
+    "T",
+    30.8,
+    null
+   ]
+  },
+  {
+   "t": [
+    17.8,
+    19.9
+   ],
+   "src": [
+    "T",
+    56.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    19.9,
+    22.1
+   ],
+   "src": [
+    "T",
+    12.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    22.1,
+    24.6
+   ],
+   "src": [
+    "T",
+    14.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    24.6,
+    26.4
+   ],
+   "src": [
+    "T",
+    62.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    26.4,
+    28.5
+   ],
+   "src": [
+    "T",
+    42.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    28.5,
+    30.0
+   ],
+   "src": [
+    "T",
+    47.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    30.0,
+    31.4
+   ],
+   "src": [
+    "T",
+    68.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    31.4,
+    34.5
+   ],
+   "src": [
+    "T",
+    72.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    34.5,
+    36.8
+   ],
+   "src": [
+    "T",
+    59.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    36.8,
+    41.4
+   ],
+   "src": [
+    "T",
+    36.0,
+    null
+   ]
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ }
+}

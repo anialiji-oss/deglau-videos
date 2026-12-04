@@ -11,7 +11,7 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 ## Alle Videos (41, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
-| **put-out-the-sun** | Put Out The Sun · Script (Entwurf, 04.12.2026) | – | [[videos/put-out-the-sun/script.md|script]] |
+| **put-out-the-sun** | Put Out The Sun · Script (Entwurf, 04.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/put-out-the-sun/script.md|script]] · [[videos/put-out-the-sun/posts.md|posts]] |
 | **fantasy-blacksmith-simulator** | Fantasy Blacksmith Simulator · Script (Entwurf, 03.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/fantasy-blacksmith-simulator/script.md|script]] · [[videos/fantasy-blacksmith-simulator/posts.md|posts]] |
 | **gta6-ufo-sniper** | GTA 6 – UFO-Sniper (3 geheime Sniper) · Script (Entwurf) | Titelbild, Beschreibungen, Schnittplan | [[videos/gta6-ufo-sniper/script.md|script]] · [[videos/gta6-ufo-sniper/posts.md|posts]] · [[videos/gta6-ufo-sniper/quellen_uebersicht.txt|quellen_uebersicht]] |
 | **gta6-container-autos** | GTA 6 – 3 getunte Autos in Containern · Script (Entwurf) | Titelbild, Beschreibungen, Schnittplan | [[videos/gta6-container-autos/script.md|script]] · [[videos/gta6-container-autos/posts.md|posts]] · [[videos/gta6-container-autos/quellen_uebersicht.txt|quellen_uebersicht]] |
