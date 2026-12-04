@@ -43,6 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 04.12.: Download_49 = Steam-Spiel „Put Out The Sun“ → Script-Entwurf (videos/put-out-the-sun), warten auf Aufnahme.
 - 03.12.: Fantasy Blacksmith Simulator fertig (1203_11 + 8 Cam-Takes, normal lang 43 s, Facecam + Text-Hook, Steam-Trailer).
 - 03.12.: Neue Regel: bei jedem Referenz-TikTok auch die PowerShell-Befehle mitschicken.
 - 03.12.: UFO-Sniper fertig (1203 + 9 Cam-Takes, erstes Video mit großem Text-Hook `scripts/hook_text.py`). Satz „Und er hat recht… UFO“ hatte keinen Cam-Take → oben Gameplay (03c) als zweite Perspektive.
