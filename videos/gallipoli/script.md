@@ -8,7 +8,7 @@
 
 ## Text zum Einsprechen (~30 s) – Version 2 (Deglau: Hook übers neue Update/DLC)
 **[Hook – danach Blitz + Beat]**
-Dieses Weltkriegs-Spiel hat gerade ein komplett kostenloses Update bekommen – mit einer riesigen neuen Wüstenkarte und neuen Waffen!
+Dieses Weltkriegs-Spiel hat gerade ein komplett kostenloses Update bekommen – mit einer neuen Wüstenkarte und neuen Waffen!
 
 Die neue Karte heißt Ali Al Muntar: Ihr kämpft euch durch Kakteen, Lehmhäuser und Schützengräben – und manchmal rollt sogar ein Panzer auf euch zu.
 
