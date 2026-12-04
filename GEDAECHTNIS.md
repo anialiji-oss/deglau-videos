@@ -43,7 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
-- 04.12.: Gallipoli – Script-Entwurf (neueste Trailer: Ali Al Muntar + Launch), warten auf Aufnahme.
+- 04.12.: Gallipoli fertig (1204_1 + 7 Cam-Takes, 33,5 s, Update-Hook „Riesiges Update – neue Map“, Titelbild cover_v2 mit Panzer).
 - 04.12.: Neuer Titelbild-Stil (cover_v2.py, ohne Gesicht). Put Out The Sun auf 1 Minute verlängert (Gameplay-Montage ab 41,4 s).
 - 04.12.: Put Out The Sun fertig (1204 + 9 Cam-Takes, 41 s). NEU: `scripts/cam_takes.py` legt Cam-Takes automatisch an + Zoom-Schnitt bei jedem Kamera-Wechsel (Deglaus Wunsch).
 - 03.12.: Fantasy Blacksmith Simulator fertig (1203_11 + 8 Cam-Takes, normal lang 43 s, Facecam + Text-Hook, Steam-Trailer).

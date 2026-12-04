@@ -1,0 +1,44 @@
+[
+ {
+  "s": 0.0,
+  "e": 5.96,
+  "take": "videos/gallipoli/cam/facecam_2026-12-04_18-53-09.mp4",
+  "off": 20.16,
+  "r": 0.96
+ },
+ {
+  "s": 5.96,
+  "e": 11.1,
+  "take": "videos/gallipoli/cam/facecam_2026-12-04_18-53-43.mp4",
+  "off": 2.84,
+  "r": 0.96
+ },
+ {
+  "s": 11.1,
+  "e": 15.51,
+  "take": "videos/gallipoli/cam/facecam_2026-12-04_18-54-04.mp4",
+  "off": -9.04,
+  "r": 0.98
+ },
+ {
+  "s": 15.51,
+  "e": 21.91,
+  "take": "videos/gallipoli/cam/facecam_2026-12-04_18-55-08.mp4",
+  "off": 5.1,
+  "r": 0.96
+ },
+ {
+  "s": 21.91,
+  "e": 26.56,
+  "take": "videos/gallipoli/cam/facecam_2026-12-04_18-55-54.mp4",
+  "off": -7.08,
+  "r": 0.97
+ },
+ {
+  "s": 26.56,
+  "e": 33.300000000000004,
+  "take": "videos/gallipoli/cam/facecam_2026-12-04_18-56-28.mp4",
+  "off": -13.01,
+  "r": 0.96
+ }
+]
