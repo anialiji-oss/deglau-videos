@@ -1,0 +1,1 @@
+{"background": {"src": "trailer.mp4", "time": 22.6, "cx": 0.5}, "face": {"src": "cam/facecam_2026-12-04_16-34-37.mp4", "time": 19.6, "x": 780, "y": 1540, "width": 680}, "lines": [["SONNE", "#FFFFFF"], ["AUSMACHEN?!", "#FF3B3B"]], "text_y": 470, "output": "titelbild_v2b.jpg", "circle": {"x": 430, "y": 1060, "r": 200}, "arrow": {"from": [250, 760], "to": [360, 880]}}
