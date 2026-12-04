@@ -1,3 +1,1 @@
-{"background": {"src": "trailer_ali.mp4", "time": 11.2, "cx": 0.55},
- "lines": [["RIESIGES", "#FFFFFF"], ["UPDATE?!", "#FFD000"]],
- "text_y": 500, "output": "titelbild.jpg"}
+{"background": {"src": "trailer_ali.mp4", "time": 11.2, "cx": 0.55}, "lines": [["BESTER", "#FFFFFF"], ["WELTKRIEGS-SHOOTER", "#FFFFFF"], ["HAT RIESIGES", "#FFD000"], ["UPDATE!", "#FFD000"]], "text_y": 620, "output": "titelbild.jpg"}
