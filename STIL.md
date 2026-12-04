@@ -350,3 +350,8 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 ## Facecam-Übergänge (Deglau 04.12.2026)
 - Bei jedem Kamera-Wechsel kein harter Schnitt, sondern **Zoom-Schnitt**: abwechselnd normal / 12 % näher + kurzer Zoom-Ruck (+7 %, 6 Frames). KEIN Überblenden (Doppel-Gesicht, Lippen passen nicht).
 - Werkzeug: `python3 scripts/cam_takes.py videos/<thema>` (voice.m4a + words.json + cam/*.mp4) → cam_full_src.mp4 + cam_plan.json, meldet Sätze ohne Take.
+
+## Titelbild NEU (Deglau 04.12.2026)
+- Alter Stil (verschwommen, kleiner Text oben+unten, Logo Mitte) zu unübersichtlich. Jetzt `python3 scripts/cover_v2.py cover_v2.json`:
+  scharfes knalliges Spielbild (ohne HUD/Texte, per rect wegschneiden) + RIESIGER Text 2 Zeilen als Frage (z. B. „DIE SONNE / LÖSCHEN?!“, Zeile 2 gelb), Logo klein oben rechts.
+- Deglau muss NICHT im Bild sein (kein Gesicht). Roter Kreis/Pfeil optional.
