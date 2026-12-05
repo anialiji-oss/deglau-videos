@@ -11,7 +11,7 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 ## Alle Videos (44, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
-| **gta6-dolce-vita** |  | – |  |
+| **gta6-dolce-vita** | GTA 6 – Grotti Dolce Vita RSX („Italien-Ferrari“) · Script (Entwurf, 05.12.2026) | – | [[videos/gta6-dolce-vita/script.md|script]] · [[videos/gta6-dolce-vita/quellen_uebersicht.txt|quellen_uebersicht]] |
 | **life-origins** | Life Origins · Script (Entwurf, 05.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/life-origins/script.md|script]] · [[videos/life-origins/posts.md|posts]] |
 | **gallipoli** | Gallipoli · Script (Entwurf, 04.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/gallipoli/script.md|script]] · [[videos/gallipoli/posts.md|posts]] |
 | **put-out-the-sun** | Put Out The Sun · Script (Entwurf, 04.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/put-out-the-sun/script.md|script]] · [[videos/put-out-the-sun/posts.md|posts]] |

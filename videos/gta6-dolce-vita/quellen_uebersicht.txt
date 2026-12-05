@@ -1,0 +1,104 @@
+GTA 6 – GROTTI DOLCE VITA RSX (Ferrari-SF90-Look, rot/schwarz mit grün-weiß-roten Italien-Streifen)
+Stand: 05.12.2026 – 26 Clips, 1080p mit Ton, 6–16 s, keine Facecam, keine Streams, nur YouTube-Videos ab 19.11.2026
+Alle Fakten unten wurden an Spielbildern in voller Auflösung abgelesen (Scan-Menüs, Karten, Pay-'n'-Spray-Menüs).
+
+======================================================================
+GEPRÜFTE FAKTEN
+======================================================================
+
+1) NAME / BESCHREIBUNG
+- Scan: "GROTTI / DOLCE VITA RSX". Progress-Menü (Standout, Ultra-Luxe 8/17 bei Horizon Gaming):
+  "Custom modded Grotti Itali RSX with a distinctly Italian design, found at a luxury villa on Rialto Islands."
+- Optik: rot, schwarze Haube/Dach, Italien-Streifen (grün-weiß-rot) mit "Grotti"-Schriftzug, weiße Doppelstreifen hinten.
+
+2) ORT
+- RIALTO ISLANDS östlich von Vice City (Inselgruppe aus Catalan Island, Vespucci Island, Casanova Island).
+  Wegpunkt liegt auf VESPUCCI ISLAND (mittlere, ovale Insel), Straße "NEPTUNE CIR" (Neptune Circle) – Straßenname unten links auf der Karte bei Justgam34lif3 und Horizon Gaming.
+- Villa: gelbe Mittelmeer-Villa mit rotem Ziegeldach, Bogen-Eingang, Einfahrt aus rotem Klinker, verschnörkeltes Metall-Gittertor + Gitterzaun (Figuren klettern drüber), Blumenbeete im Hof.
+- Das Auto steht IN DER GARAGE (Doppelgarage, Tor offen), links daneben ein Oldtimer-Cabrio ("ALBANY '77 MANANA", Locked, kein Tracker).
+  NICHT in der Einfahrt. Horizon Gaming blendet ein: "If it's not there, save and load until it shows up" -> spawnt nicht immer.
+
+3) ZUGRIFF / HOLEN
+- Scan in der Garage (Snide, Justgam34lif3, Horizon, KingAlexHD, SnakeTripleX – alle gleich):
+  ACCESS = KEY CLONER, SECURITY = ALARMED, TRACKER = STANDARD, COST TO REGISTER = $40,650.
+  SELL VALUE schwankt: $7,800 (Snide, Justgam), $9,800 (KingAlexHD), $16,600 mit Randy-Symbol (SnakeTripleX, spanisch).
+- Am Auto erscheinen zwei Optionen: "BREAK IN" oder "CLONE KEY" (TripoutSucks 04a). Snide nutzt den Key Cloner per Handy (04b).
+  -> ZUGRIFF ist NICHT offen. Ohne Key Cloner nur "Break In" (Scheibe einschlagen, Alarm geht los).
+- Nach dem Klauen zeigt der Scan: ACCESS UNLOCKED, SECURITY DEACTIVATED, TRACKER STANDARD, SELL VALUE $16,540 (Randy-Symbol) (TripoutSucks 03c).
+- Polizei: In keinem der geprüften Videos (Snide nachts, TripoutSucks abends, SnakeTripleX tags) erscheint ein Fahndungslevel beim Rausfahren mit Key Cloner.
+  "Break In" mit Alarm hat kein Video gezeigt – ob dann Polizei kommt, ist NICHT belegt.
+- Key Cloner: Einblendung "Keyless vehicles can now be stolen with the key cloner" im Auftrag "Search the area for the Zorrusso" (Randy-Mission, LaazrGaming).
+  Kapitel 3 laut Guides (games.gg, allthings.how) – die Kapitelnummer selbst stand in keinem Video im Bild.
+
+4) TRACKER STANDARD / PAY 'N' SPRAY / REGISTRIEREN
+- Karten-Tooltip "PAY 'N' SPRAY – STOCKYARD": "Interested in Grotti Itali RSX … Garage offering repairs and resprays to lower recognition.
+  They also buy and register vehicles with STANDARD trackers." SELL VALUE $16,540, REGISTRATION FEE $40,650 (05a).
+  -> Standard-Tracker heißt: Pay 'n' Spray darf das Auto kaufen und registrieren. (Advanced-Tracker-Autos wie Itali RSX / Status RSX gehen dort laut Guides erst später.)
+  Einen "Tracker entfernen"-Menüpunkt gibt es NICHT – Menü hat nur Repair / Respray / Register / Sell. Registrieren = Kennzeichen tauschen ("Swap plates and register this vehicle as yours").
+- Registrieren kostet $40,650 (Stockyard-Pay-'n'-Spray bei TripoutSucks UND Leonida Auto World/Randy bei Snide). Reparatur $200 bzw. $3,095 (je nach Schaden).
+- WICHTIG: Abfrage "REGISTER AND CHANGE NAME? This is a unique vehicle. Are you sure you want to register this vehicle and lose the unique name?"
+  -> Danach heißt es "JASON'S ITALI RSX" bzw. "LUCIA'S ITALI RSX". Optik/Streifen und Werte bleiben gleich.
+- Kapitel fürs Registrieren: in keinem Video sichtbar. Guides (GTA Boss): ab Kapitel 3.
+
+5) WERTE (Standout-Menü + Werkstatt, mehrere Videos gleich)
+- Speed 8.6 / Acceleration 8.7 / Asphalt Handling 7.0 / Off-Road Handling 3.8 / Strength 3.0, Rating 270 (Offroad) / 808 (Straße).
+
+6) EUROFORM AUTOMOTIVE (Tuning)
+- Karte: "EUROFORM AUTOMOTIVE – Specializes in your current vehicle. Mod shop offering a range of custom parts and high-end cosmetics. Specialty: LUXURY" (TripoutSucks).
+- Breezy fährt den registrierten Dolce Vita ("JASON'S ITALI RSX") hin: erst "Repair for $355? You'll need to repair your vehicle before making modifications."
+  Dann Cosmetics > Respray (Rot-Töne $350–$1,100) und Customizable Liveries > TWIN STRIPE (grün, blau, Muster) (06b/06c).
+- SnakeTripleX zeigt das Auto komplett WEISS/hellgrau lackiert (06d, 07d). Einen grauen Lack mit Italien-Streifen hat kein Video exakt gezeigt.
+- Stadtteil "Little Cuba" für Euroform stand in keinem Video – nicht bestätigt.
+
+7) UNTERSCHIED ZU ITALI RSX UND STATUS RSX (Scans abgelesen)
+- Dolce Vita RSX: Villa-Garage Rialto Islands | Key Cloner | Alarmed | Tracker STANDARD | Register $40,650 | 8.6/8.7
+- Itali RSX (Grundmodell, rot, Showroom "Status Auto Imports", Bayside, Randys Wunschliste): Key Cloner | Alarmed | Tracker ADVANCED | Sell $16,600 (Randy) (Trophy Tom, 09b)
+- Status RSX (Renn-Livery "ReVolt" #27, auf Abschleppwagen bei Gellhorn, Kelly County, "Stock Car"): Key Cloner | Alarmed | Tracker ADVANCED | Sell $7,675 | Register $40,650 (Gamer Guru, 09a)
+  Speed 8.7 (statt 8.6) nur laut Guides (meowdb, games.gg) – im Video nicht abgelesen.
+- Fazit: Alle drei sind dasselbe Grundauto (Ferrari-SF90-Vorbild). Der Dolce Vita ist das einzige mit nur STANDARD-Tracker -> am einfachsten zu behalten (Pay 'n' Spray registriert ihn).
+
+======================================================================
+WIDERSPRÜCHE ZWISCHEN DEN QUELLEN
+======================================================================
+- Zugriff: gta6gps sagt "durch die Seitentür rein", nennt keinen Key Cloner -> Videos zeigen KEY CLONER oder BREAK IN an der offenen Garage.
+- Tracker: gta6gps sagt ADVANCED ("nur Randy kauft ihn") -> alle Video-Scans zeigen STANDARD, Pay 'n' Spray Stockyard bietet Registrieren an.
+- Security: GTA Boss "Advanced" -> Scan zeigt ALARMED.
+- Ort: GTA Boss nennt zusätzlich "Peacock Estates" -> kein Video zeigt ihn dort; alle zeigen Rialto Islands/Vespucci Island (Neptune Cir).
+  Manche sagen "Vespucci Island", andere "Rialto Islands" – beides stimmt (Vespucci ist Teil der Rialto Islands).
+- Garage vs. Einfahrt: Garage (alle Videos). Man fährt danach durch die Einfahrt raus.
+- Sell Value: Guides $16,600; Scans zeigen $7,800 / $9,800 (in der Garage) und $16,540 / $16,600 (mit Randy-Symbol). Wert hängt offenbar von Käufer/Zustand ab.
+- Name: SnakeTripleX schreibt "Dolce Vista" (Tippfehler) – im Spiel "Dolce Vita". Nach Registrieren heißt er "Itali RSX".
+- Spawn: Horizon Gaming: "nicht immer da – speichern & neu laden".
+
+======================================================================
+CLIPS
+======================================================================
+Datei | Kanal | Link | Von–Bis | Was man sieht
+01a_karte_rialto_vespucci_island_KingAlexHD | KingAlexHD | https://www.youtube.com/watch?v=KNfiuya9xEc | 7:04–7:14 | Karte Vice City -> Rialto Islands rein-gezoomt (Catalan/Vespucci/Casanova), danach Garage + Scan ($9,800)
+01b_karte_neptune_circle_villa_tor_Justgam34lif3 | Justgam34lif3 | https://www.youtube.com/watch?v=JxM9t5aCyeE | 0:00–0:10 | Karte nah, "Neptune Cir", dann Villa-Tor, über Zaun klettern
+02a_ankunft_gruenes_tor_einfahrt_garage_TripoutSucks | Tripout Sucks | https://www.youtube.com/watch?v=_QSJZuDCPmc | 1:04–1:16 | Abendlicht: Tor, Einfahrt, Garage, Prompt BREAK IN / CLONE KEY
+02b_tor_klettern_garage_offen_SnakeTripleX | SnakeTripleX | https://www.youtube.com/watch?v=0lDwD496fFg | 0:06–0:20 | Tag: übers Gittertor, Einfahrt, offene Garage mit Auto
+02c_garage_nachts_auto_drin_Snide | Snide | https://www.youtube.com/watch?v=y5pwT3hiCps | 0:00–0:14 | Nacht: Straße, übers Tor, beleuchtete Garage
+03a_scan_keycloner_alarmed_standard_Snide | Snide | https://www.youtube.com/watch?v=y5pwT3hiCps | 0:20–0:31 | Scan gut lesbar: Key Cloner / Alarmed / Standard / $7,800 / $40,650
+03b_scan_garage_tag_Justgam34lif3 | Justgam34lif3 | https://www.youtube.com/watch?v=JxM9t5aCyeE | 0:12–0:23 | Scan bei Tag + Scan des '77 Manana daneben
+03c_scan_nach_diebstahl_unlocked_16540_TripoutSucks | Tripout Sucks | https://www.youtube.com/watch?v=_QSJZuDCPmc | 4:03–4:13 | Scan nach dem Klauen: Unlocked / Deactivated / Standard / $16,540
+04a_breakin_oder_clonekey_einsteigen_TripoutSucks | Tripout Sucks | https://www.youtube.com/watch?v=_QSJZuDCPmc | 1:16–1:30 | Prompt BREAK IN / CLONE KEY, Schlüssel klonen, Tasche in den Frunk
+04b_keycloner_handy_einsteigen_Snide | Snide | https://www.youtube.com/watch?v=y5pwT3hiCps | 0:36–0:50 | Key Cloner per Handy, Einsteigen
+04c_rausfahren_durchs_tor_keine_fahndung_Snide | Snide | https://www.youtube.com/watch?v=y5pwT3hiCps | 0:50–1:02 | Aus der Garage, durchs Tor, keine Sterne
+04d_rausfahren_tag_SnakeTripleX | SnakeTripleX | https://www.youtube.com/watch?v=0lDwD496fFg | 0:30–0:42 | Rausfahren bei Tag durch die Einfahrt
+05a_karte_paynspray_stockyard_40650_TripoutSucks | Tripout Sucks | https://www.youtube.com/watch?v=_QSJZuDCPmc | 4:22–4:34 | Karte: Pay 'n' Spray Stockyard Tooltip (Standard-Tracker, $16,540 / $40,650), dann Fahrt im Sonnenuntergang
+05b_paynspray_registrieren_namensverlust_TripoutSucks | Tripout Sucks | https://www.youtube.com/watch?v=_QSJZuDCPmc | 5:28–5:44 | Pay 'n' Spray Stockyard: Repair $200, Register $40,650, "Register and change name?", danach "Jason's Itali RSX"
+05c_randy_registrieren_40650_namensverlust_Snide | Snide | https://www.youtube.com/watch?v=y5pwT3hiCps | 3:38–3:52 | Leonida Auto World: Register $40,650 -> "Lucia's Itali RSX"
+06a_euroform_ankunft_Breezy | Breezy | https://www.youtube.com/watch?v=aYXhBEx1KLU | 0:00–0:12 | Ankunft Euroform Automotive, Showroom, "Repair for $355?"
+06b_euroform_umlackieren_Breezy | Breezy | https://www.youtube.com/watch?v=aYXhBEx1KLU | 1:00–1:14 | Cosmetics > Respray, verschiedene Rot-Töne
+06c_euroform_streifen_Breezy | Breezy | https://www.youtube.com/watch?v=aYXhBEx1KLU | 2:28–2:42 | Customizable Liveries > Twin Stripe (grün/blau/Muster)
+06d_weiss_umlackiert_SnakeTripleX | SnakeTripleX | https://www.youtube.com/watch?v=0lDwD496fFg | 0:44–0:56 | Komplett weiß lackierter Dolce Vita, Gellhorn Raceway
+07a_showcase_nachtfahrt_vicecity_Snide | Snide | https://www.youtube.com/watch?v=y5pwT3hiCps | 1:24–1:37 | Nachtfahrt Vice City, Skyline
+07b_showcase_sonnenuntergang_TripoutSucks | Tripout Sucks | https://www.youtube.com/watch?v=_QSJZuDCPmc | 3:46–4:00 | Fahrt im Sonnenuntergang (lila Himmel)
+07c_showcase_skyline_abend_TripoutSucks | Tripout Sucks | https://www.youtube.com/watch?v=_QSJZuDCPmc | 4:36–4:50 | Skyline / Brücke Rialto Islands, Abenddämmerung
+07d_showcase_highway_weiss_SnakeTripleX | SnakeTripleX | https://www.youtube.com/watch?v=0lDwD496fFg | 1:00–1:12 | Highway, weißer Dolce Vita, Motorsound
+08a_werte_standout_menue_8.6_8.7_HorizonGaming | Horizon Gaming | https://www.youtube.com/watch?v=B4yLNGI6n9c | 0:31–0:37 | Progress > Standout: Beschreibung + Werte 8.6/8.7/7.0/3.8/3.0 (Kanal-Logo links unten, keine Facecam)
+09a_vergleich_status_rsx_abschlepper_scan_GamerGuru | Gamer Guru | https://www.youtube.com/watch?v=xGgbglZMDO0 | 0:22–0:33 | Status RSX auf Abschleppwagen + Scan (Advanced Tracker) – mit Text-Overlay oben
+09b_vergleich_itali_rsx_showroom_scan_TrophyTom | Trophy Tom | https://www.youtube.com/watch?v=9xnnCaMfn8M | 0:26–0:38 | Itali RSX im Showroom + Scan (Advanced Tracker) – mit Text-Overlay oben links
+
+Hinweise: Werte (8.6/8.7) sind auch in 05b/05c im Werkstatt-Panel lesbar. Facecam: keine. Wasserzeichen: Gamer Guru, Trophy Tom (Ecke), Horizon Gaming (Controller-Logo).
