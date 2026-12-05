@@ -4,21 +4,23 @@
 **Einblendungen:** Ortsschild „NEPTUNE CIRCLE“, Info-Boxen mit Klick (Key Cloner, Tracker STANDARD, $40,650), Geld-Zähler $40,650, Stempel „BEHALTEN!“, Folgen-Button, GTA-Kachel mit Swoosh, Schritt-Liste am Ende.
 **Länge:** 1 Minute (GTA-Regel), kein großer Text-Hook.
 
-## Text zum Einsprechen (~40 s)
+## Text zum Einsprechen (~55 s, Deglau will mehr reden – Video 1 Minute)
 **[Hook – danach Blitz + Beat]**
 So bekommst du diesen italienischen Ferrari in GTA 6 – und er ist der einzige seiner Art, den du ganz einfach behalten kannst.
 
-Fahr auf die Rialto Islands zur Villa am Neptune Circle. Kletter über das Gittertor – und in der offenen Garage steht er schon. Falls nicht: einfach speichern und neu laden.
+Fahr auf die Rialto Islands, das sind die reichen Inseln östlich von Vice City. Auf Vespucci Island, am Neptune Circle, steht eine gelbe Villa mit rotem Dach. Kletter einfach über das Gittertor – und in der offenen Garage steht er schon, direkt neben einem alten Oldtimer. Falls er nicht da ist: einfach speichern und neu laden.
 
-Mit dem Schlüsselkloner von Randy bist du in Sekunden drin – kein Alarm, keine Polizei.
+Jetzt hast du zwei Möglichkeiten: Scheibe einschlagen – dann geht aber der Alarm los. Oder du nimmst den Schlüsselkloner, den du bei Randy freischaltest. Damit bist du in Sekunden drin und fährst ganz entspannt ohne Polizei raus.
 
 Ich bin Deglau und zeige euch jeden Tag neue Sachen zu GTA 6, also folgt mir doch gerne, um keine mehr zu verpassen.
 
-Das Krasse: Die anderen zwei Ferraris dieser Art haben einen Advanced-Peilsender – der hier nur einen Standard-Peilsender. Heißt: Du kannst ihn direkt beim Pay 'n' Spray für 40.650 Dollar registrieren.
+Und jetzt kommt das Krasse: Es gibt diesen Ferrari noch zwei weitere Male im Spiel – aber die haben beide einen Advanced-Peilsender. Der hier hat nur einen Standard-Peilsender. Heißt: Du kannst ihn ganz normal beim Pay 'n' Spray für 40.650 Dollar registrieren und er gehört dir.
 
-Aber Achtung: Danach verliert er seinen besonderen Namen und heißt nur noch Itali RSX – die Streifen bleiben aber drauf.
+Aber Achtung: Danach verliert er seinen besonderen Namen und heißt nur noch Itali RSX – die Italien-Streifen bleiben aber drauf.
 
-Und bei Euroform kannst du ihn noch umlackieren, zum Beispiel komplett in Weiß. Also hol ihn dir – und jetzt viel Spaß euch.
+Und schnell ist er auch: 8,6 bei Speed und 8,7 bei Beschleunigung. Bei Euroform kannst du ihn dann noch umlackieren und neue Streifen draufmachen – oder ihn komplett in Weiß fahren.
+
+Also hol ihn dir, bevor es jeder hat – und jetzt viel Spaß euch.
 
 ## Clips
 | Satz | Clip | Creator |
