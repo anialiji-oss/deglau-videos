@@ -330,7 +330,7 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - **Jedes Video mit Facecam** oben (`"facecam"` in edit.json), nur solange Deglau spricht; danach volles Gameplay.
   Aufnahme ideal: Kamera + CapCut GLEICHZEITIG (Klatschen am Anfang) → CapCut-Ton unter das Kamerabild legen (Auto-Sync über `cam_offset`).
   Wenn nur Kamera-Takes kommen: beste Takes je Satz, frame-genau zusammensetzen (siehe Regel 03.12. oben), Kamera-Ton nehmen.
-- **Großer Text-Hook** in Sekunde 0 bis zum Blitz: 3–5 Wörter, 2–3 Zeilen (gelb / weiß / pink), schräg (-3°), mit Leuchten,
+- ~~Großer Text-Hook~~ **ABGESCHAFFT (Deglau 05.12.2026, siehe unten)** – früher: in Sekunde 0 bis zum Blitz: 3–5 Wörter, 2–3 Zeilen (gelb / weiß / pink), schräg (-3°), mit Leuchten,
   im Gameplay-Bereich UNTER der Facecam (y ca. 760–1250), Untertitel währenddessen tiefer. Beispiel: videos/gta6-container-autos/hook_test.jpg.
 - Nur EINE Version rendern (1 Minute für TikTok). Für Instagram kürzt Deglau selbst (Ende ~1 s nach letztem Wort) und lädt in 9:16 („Original“) hoch.
 
@@ -343,7 +343,7 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - Hooks müssen mehr catchen / mehr Clickbait: BELOHNUNG zuerst ("So bekommt ihr die beste Sniper im Spiel", "Macht dieses Easter Egg und bekommt nebenbei eine legendäre Sniper").
   Mysteriöse Story-Hooks ("Sniper verschwindet spurlos") sind zu schwach. Trotzdem nichts klar Falsches behaupten ("vielleicht"/"eine der" wenn unsicher).
 
-## Großer Text-Hook – technisch (03.12.2026)
+## Großer Text-Hook – technisch (03.12.2026) – NICHT MEHR BENUTZEN (05.12.)
 - `python3 scripts/hook_text.py ov/hook.png "3 LEGENDÄRE:#FFD000" "SNIPER:#FFFFFF" "GRATIS!:#FF3B8C"` → als Icon `{"t":[0,FLASH],"spin":0,"size":900,"y":300}` (mit Facecam; sonst y höher wählen). Darf die Untertitel nicht überdecken.
 - Fehlt für einen Satz ein Cam-Take: im Cam-Streifen eine zweite Gameplay-Perspektive zeigen (cam_full_src selbst zusammensetzen, `crop [0,0,1,1]`, `grade false`).
 
@@ -355,3 +355,7 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - Alter Stil (verschwommen, kleiner Text oben+unten, Logo Mitte) zu unübersichtlich. Jetzt `python3 scripts/cover_v2.py cover_v2.json`:
   scharfes knalliges Spielbild (ohne HUD/Texte, per rect wegschneiden) + RIESIGER Text 2 Zeilen als Frage (z. B. „DIE SONNE / LÖSCHEN?!“, Zeile 2 gelb), Logo klein oben rechts.
 - Deglau muss NICHT im Bild sein (kein Gesicht). Roter Kreis/Pfeil optional.
+
+## KEIN großer Text-Hook mehr (Deglau 05.12.2026)
+- Am Anfang KEINEN großen Text-Hook (hook.png) mehr einblenden. Einfach normal wie immer: Gameplay läuft, Facecam, Untertitel, Titel-Box, Blitz + Beat.
+- Gilt für alle neuen Videos (Steam und GTA). `scripts/hook_text.py` bleibt nur fürs Archiv.

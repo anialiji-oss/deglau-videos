@@ -43,7 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
-- 05.12.: Life Origins – Script-Entwurf (Trailer: Official Trailer), warten auf Aufnahme.
+- 05.12.: Life Origins fertig (1205 + 7 Cam-Takes, 38 s, Titelbild T-Rex „Dinos hören deinen Voice-Chat?!“). NEU: kein großer Text-Hook mehr am Anfang (STIL.md).
 - 04.12.: Gallipoli fertig (1204_1 + 7 Cam-Takes, 33,5 s, Update-Hook „Riesiges Update – neue Map“, Titelbild cover_v2 mit Panzer: „Bester Weltkriegs-Shooter hat riesiges Update!“).
 - 04.12.: Neuer Titelbild-Stil (cover_v2.py, ohne Gesicht). Put Out The Sun auf 1 Minute verlängert (Gameplay-Montage ab 41,4 s).
 - 04.12.: Put Out The Sun fertig (1204 + 9 Cam-Takes, 41 s). NEU: `scripts/cam_takes.py` legt Cam-Takes automatisch an + Zoom-Schnitt bei jedem Kamera-Wechsel (Deglaus Wunsch).

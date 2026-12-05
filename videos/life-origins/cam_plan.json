@@ -1,0 +1,51 @@
+[
+ {
+  "s": 0.0,
+  "e": 5.35,
+  "take": "videos/life-origins/cam/facecam_2026-12-05_18-16-44.mp4",
+  "off": 33.48,
+  "r": 0.98
+ },
+ {
+  "s": 5.35,
+  "e": 9.73,
+  "take": "videos/life-origins/cam/facecam_2026-12-05_18-17-22.mp4",
+  "off": 4.76,
+  "r": 0.98
+ },
+ {
+  "s": 9.73,
+  "e": 16.08,
+  "take": "videos/life-origins/cam/facecam_2026-12-05_18-17-56.mp4",
+  "off": -0.5,
+  "r": 0.96
+ },
+ {
+  "s": 16.08,
+  "e": 22.44,
+  "take": "videos/life-origins/cam/facecam_2026-12-05_18-18-32.mp4",
+  "off": -10.84,
+  "r": 0.96
+ },
+ {
+  "s": 22.44,
+  "e": 26.6,
+  "take": "videos/life-origins/cam/facecam_2026-12-05_18-18-55.mp4",
+  "off": -21.93,
+  "r": 0.98
+ },
+ {
+  "s": 26.6,
+  "e": 31.03,
+  "take": "videos/life-origins/cam/facecam_2026-12-05_18-19-37.mp4",
+  "off": -20.06,
+  "r": 0.97
+ },
+ {
+  "s": 31.03,
+  "e": 37.800000000000004,
+  "take": "videos/life-origins/cam/facecam_2026-12-05_18-20-27.mp4",
+  "off": -22.34,
+  "r": 0.95
+ }
+]
