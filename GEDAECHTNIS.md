@@ -43,6 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 05.12.: Referenz Download_50 (Grotti Dolce Vita RSX, Ferrari mit Italien-Streifen) – Recherche + Auftrag an PowerShell-Claude, warten auf Clips. Ordner videos/gta6-dolce-vita.
 - 05.12.: Life Origins fertig (1205 + 7 Cam-Takes, 38 s, Titelbild T-Rex „Dinos hören deinen Voice-Chat?!“). NEU: kein großer Text-Hook mehr am Anfang (STIL.md).
 - 04.12.: Gallipoli fertig (1204_1 + 7 Cam-Takes, 33,5 s, Update-Hook „Riesiges Update – neue Map“, Titelbild cover_v2 mit Panzer: „Bester Weltkriegs-Shooter hat riesiges Update!“).
 - 04.12.: Neuer Titelbild-Stil (cover_v2.py, ohne Gesicht). Put Out The Sun auf 1 Minute verlängert (Gameplay-Montage ab 41,4 s).
