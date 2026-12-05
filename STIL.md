@@ -359,3 +359,7 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 ## KEIN großer Text-Hook mehr (Deglau 05.12.2026)
 - Am Anfang KEINEN großen Text-Hook (hook.png) mehr einblenden. Einfach normal wie immer: Gameplay läuft, Facecam, Untertitel, Titel-Box, Blitz + Beat.
 - Gilt für alle neuen Videos (Steam und GTA). `scripts/hook_text.py` bleibt nur fürs Archiv.
+
+## Keine fremden Logos/Wasserzeichen (Deglau 05.12.2026)
+- Kanal-Logos, Controller-Logos, Wasserzeichen oder Namen anderer Creator dürfen NIE im Bild sein (z. B. „HORIZON GAMING“-Controller unten links).
+  Beim Prüfen der Frames gezielt die Ecken ansehen; per `rect`/`cx` wegschneiden oder anderen Clip nehmen.
