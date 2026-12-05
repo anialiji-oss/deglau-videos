@@ -8,9 +8,10 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 - [[CLAUDE]] – Ablauf „Mach das Game X“
 - [[referenz/voiceover-beispiele|Voiceover-Beispiele]] – Ton und Aufbau
 
-## Alle Videos (42, neueste oben)
+## Alle Videos (43, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
+| **life-origins** | Life Origins · Script (Entwurf, 05.12.2026) | – | [[videos/life-origins/script.md|script]] |
 | **gallipoli** | Gallipoli · Script (Entwurf, 04.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/gallipoli/script.md|script]] · [[videos/gallipoli/posts.md|posts]] |
 | **put-out-the-sun** | Put Out The Sun · Script (Entwurf, 04.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/put-out-the-sun/script.md|script]] · [[videos/put-out-the-sun/posts.md|posts]] |
 | **fantasy-blacksmith-simulator** | Fantasy Blacksmith Simulator · Script (Entwurf, 03.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/fantasy-blacksmith-simulator/script.md|script]] · [[videos/fantasy-blacksmith-simulator/posts.md|posts]] |
