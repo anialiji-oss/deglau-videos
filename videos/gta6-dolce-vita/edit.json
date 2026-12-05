@@ -1,0 +1,791 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/gta6-dolce-vita/gta6_dolce_vita.mp4",
+ "sources": {
+  "04c": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/04c_rausfahren_durchs_tor_keine_fahndung_Snide.mp4",
+  "05a": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/05a_karte_paynspray_stockyard_40650_TripoutSucks.mp4",
+  "07b": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/07b_showcase_sonnenuntergang_TripoutSucks.mp4",
+  "02c": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/02c_garage_nachts_auto_drin_Snide.mp4",
+  "05c": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/05c_randy_registrieren_40650_namensverlust_Snide.mp4",
+  "06b": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/06b_euroform_umlackieren_Breezy.mp4",
+  "01a": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/01a_karte_rialto_vespucci_island_KingAlexHD.mp4",
+  "02b": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/02b_tor_klettern_garage_offen_SnakeTripleX.mp4",
+  "09a": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/09a_vergleich_status_rsx_abschlepper_scan_GamerGuru.mp4",
+  "05b": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/05b_paynspray_registrieren_namensverlust_TripoutSucks.mp4",
+  "04b": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/04b_keycloner_handy_einsteigen_Snide.mp4",
+  "06d": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/06d_weiss_umlackiert_SnakeTripleX.mp4",
+  "06c": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/06c_euroform_streifen_Breezy.mp4",
+  "01b": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/01b_karte_neptune_circle_villa_tor_Justgam34lif3.mp4",
+  "04d": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/04d_rausfahren_tag_SnakeTripleX.mp4",
+  "07c": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/07c_showcase_skyline_abend_TripoutSucks.mp4",
+  "04a": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/04a_breakin_oder_clonekey_einsteigen_TripoutSucks.mp4",
+  "07d": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/07d_showcase_highway_weiss_SnakeTripleX.mp4",
+  "07a": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/07a_showcase_nachtfahrt_vicecity_Snide.mp4",
+  "08a": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/08a_werte_standout_menue_8.6_8.7_HorizonGaming.mp4",
+  "02a": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/02a_ankunft_gruenes_tor_einfahrt_garage_TripoutSucks.mp4",
+  "03c": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/03c_scan_nach_diebstahl_unlocked_16540_TripoutSucks.mp4",
+  "06a": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/06a_euroform_ankunft_Breezy.mp4",
+  "03b": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/03b_scan_garage_tag_Justgam34lif3.mp4",
+  "03a": "/home/user/deglau-videos/videos/gta6-dolce-vita/clips/03a_scan_keycloner_alarmed_standard_Snide.mp4"
+ },
+ "_quellen": "Clips: KingAlexHD, Justgam34lif3, Tripout Sucks, SnakeTripleX, Snide, Breezy, Horizon Gaming, Gamer Guru, Trophy Tom – Links in quellen_uebersicht.txt",
+ "flash": 6.18,
+ "end": 80.5,
+ "title": {
+  "lines": [
+   "Italien-Ferrari",
+   "in GTA 6"
+  ],
+  "emojis": [
+   "🏎️",
+   "🔥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "Deckel",
+   "Deglau"
+  ],
+  [
+   "Abschnitt",
+   "Abstand"
+  ],
+  [
+   "000",
+   ""
+  ],
+  [
+   "so",
+   "sofort"
+  ],
+  [
+   "vor",
+   ""
+  ],
+  [
+   "Italien",
+   "Itali"
+  ],
+  [
+   "eure",
+   "Euroform"
+  ],
+  [
+   "Form",
+   ""
+  ],
+  [
+   "z",
+   "z.B."
+  ],
+  [
+   "B",
+   ""
+  ],
+  [
+   "zu",
+   "zu"
+  ],
+  [
+   "zu",
+   ""
+  ]
+ ],
+ "caption_colors": {
+  "FERRARI": "#FF3B3B",
+  "GTA": "#FFD000",
+  "6": "#FFD000",
+  "RIALTO": "#3FC5FF",
+  "VESPUCCI": "#3FC5FF",
+  "NEPTUNE": "#3FC5FF",
+  "CIRCLE": "#3FC5FF",
+  "GARAGE": "#FFD000",
+  "OLDTIMER": "#FFD000",
+  "ALARM": "#FF3B3B",
+  "SCHLÜSSELKLONER": "#39FF14",
+  "RANDY": "#FFD000",
+  "POLIZEI": "#FF3B3B",
+  "PEILSENDER": "#FFD000",
+  "40": "#39FF14",
+  "DOLLAR": "#39FF14",
+  "ACHTUNG": "#FF3B3B",
+  "NAMEN": "#FF3B3B",
+  "RSX": "#FF3B3B",
+  "STREIFEN": "#39FF14",
+  "SCHNELL": "#FF3B8C",
+  "EUROFORM": "#3FC5FF",
+  "WEISS.": "#FFFFFF"
+ },
+ "bigwords": [],
+ "sfx": [],
+ "icons": [
+  {
+   "img": "videos/gta6-dolce-vita/ov/pl_rialto.mov",
+   "t": [
+    6.8,
+    8.4
+   ],
+   "spin": 0,
+   "size": 800,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/pl_neptune.mov",
+   "t": [
+    10.8,
+    12.4
+   ],
+   "spin": 0,
+   "size": 800,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/panel.mov",
+   "t": [
+    26.6,
+    36.0
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 150,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/st_polizei.mov",
+   "t": [
+    36.1,
+    37.6
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "assets/gta6_kachel.png",
+   "t": [
+    38.95,
+    39.9
+   ],
+   "spin": 0,
+   "size": 420,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/cta.mov",
+   "t": [
+    40.0,
+    43.3
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/st_standard.mov",
+   "t": [
+    48.3,
+    49.9
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/cnt_40650.mov",
+   "t": [
+    51.9,
+    53.9
+   ],
+   "spin": 0,
+   "size": 600,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/st_name.mov",
+   "t": [
+    56.1,
+    57.5
+   ],
+   "spin": 0,
+   "size": 560,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/st_streifen.mov",
+   "t": [
+    60.4,
+    61.9
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/st_speed.mov",
+   "t": [
+    64.7,
+    66.1
+   ],
+   "spin": 0,
+   "size": 560,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/pl_euroform.mov",
+   "t": [
+    68.8,
+    70.4
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 620,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/st_weiss.mov",
+   "t": [
+    71.4,
+    72.7
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-dolce-vita/ov/liste.mov",
+   "t": [
+    72.8,
+    80.5
+   ],
+   "spin": 0,
+   "size": 900,
+   "y": 230,
+   "sfx": "mouse_click"
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.5
+   ],
+   "src": [
+    "07b",
+    1,
+    null
+   ]
+  },
+  {
+   "t": [
+    1.5,
+    3.0
+   ],
+   "src": [
+    "05b",
+    5,
+    null
+   ],
+   "cx": 0.42
+  },
+  {
+   "t": [
+    3.0,
+    4.4
+   ],
+   "src": [
+    "06b",
+    1,
+    null
+   ]
+  },
+  {
+   "t": [
+    4.4,
+    6.18
+   ],
+   "src": [
+    "07a",
+    2,
+    null
+   ]
+  },
+  {
+   "t": [
+    6.18,
+    7.6
+   ],
+   "src": [
+    "01a",
+    0.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    7.6,
+    9.76
+   ],
+   "src": [
+    "07c",
+    1,
+    null
+   ]
+  },
+  {
+   "t": [
+    9.76,
+    11.4
+   ],
+   "src": [
+    "01b",
+    1,
+    null
+   ]
+  },
+  {
+   "t": [
+    11.4,
+    13.55
+   ],
+   "src": [
+    "02b",
+    3.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    13.55,
+    15.4
+   ],
+   "src": [
+    "02b",
+    5.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    15.4,
+    16.8
+   ],
+   "src": [
+    "01b",
+    7.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    16.8,
+    18.3
+   ],
+   "src": [
+    "03b",
+    6.5,
+    null
+   ],
+   "cx": 0.42
+  },
+  {
+   "t": [
+    18.3,
+    20.33
+   ],
+   "src": [
+    "03a",
+    2.5,
+    null
+   ],
+   "cx": 0.42
+  },
+  {
+   "t": [
+    20.33,
+    22.4
+   ],
+   "src": [
+    "02c",
+    4,
+    null
+   ]
+  },
+  {
+   "t": [
+    22.4,
+    24.4
+   ],
+   "src": [
+    "08a",
+    0.3,
+    null
+   ],
+   "cx": 0.0
+  },
+  {
+   "t": [
+    24.4,
+    26.44
+   ],
+   "src": [
+    "02a",
+    7.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    26.44,
+    28.5
+   ],
+   "src": [
+    "04a",
+    0.5,
+    null
+   ],
+   "cx": 0.42
+  },
+  {
+   "t": [
+    28.5,
+    30.5
+   ],
+   "src": [
+    "04a",
+    4.5,
+    null
+   ],
+   "cx": 0.42
+  },
+  {
+   "t": [
+    30.5,
+    32.35
+   ],
+   "src": [
+    "03a",
+    6,
+    null
+   ],
+   "cx": 0.42
+  },
+  {
+   "t": [
+    32.35,
+    34.4
+   ],
+   "src": [
+    "04b",
+    2.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    34.4,
+    35.9
+   ],
+   "src": [
+    "04b",
+    7.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    35.9,
+    37.4
+   ],
+   "src": [
+    "04c",
+    1,
+    null
+   ]
+  },
+  {
+   "t": [
+    37.4,
+    38.91
+   ],
+   "src": [
+    "04c",
+    6,
+    null
+   ]
+  },
+  {
+   "t": [
+    38.91,
+    41.0
+   ],
+   "src": [
+    "07d",
+    1,
+    null
+   ]
+  },
+  {
+   "t": [
+    41.0,
+    43.31
+   ],
+   "src": [
+    "07a",
+    6.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    43.31,
+    45.6
+   ],
+   "src": [
+    "09a",
+    7.8,
+    null
+   ],
+   "rect": [
+    0,
+    0.2,
+    1,
+    0.8
+   ],
+   "cx": 0.55
+  },
+  {
+   "t": [
+    45.6,
+    48.0
+   ],
+   "src": [
+    "09a",
+    4.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.2,
+    1,
+    0.8
+   ],
+   "cx": 0.8
+  },
+  {
+   "t": [
+    48.0,
+    50.74
+   ],
+   "src": [
+    "03a",
+    4,
+    null
+   ],
+   "cx": 0.42
+  },
+  {
+   "t": [
+    50.74,
+    52.4
+   ],
+   "src": [
+    "05a",
+    4,
+    null
+   ]
+  },
+  {
+   "t": [
+    52.4,
+    54.32
+   ],
+   "src": [
+    "05b",
+    6,
+    null
+   ],
+   "cx": 0.42
+  },
+  {
+   "t": [
+    54.32,
+    57.0
+   ],
+   "src": [
+    "05c",
+    7.5,
+    null
+   ],
+   "cx": 0.1
+  },
+  {
+   "t": [
+    57.0,
+    59.94
+   ],
+   "src": [
+    "05b",
+    11,
+    null
+   ],
+   "cx": 0.42
+  },
+  {
+   "t": [
+    59.94,
+    61.8
+   ],
+   "src": [
+    "06a",
+    1,
+    null
+   ]
+  },
+  {
+   "t": [
+    61.8,
+    63.6
+   ],
+   "src": [
+    "07b",
+    6,
+    null
+   ]
+  },
+  {
+   "t": [
+    63.6,
+    65.5
+   ],
+   "src": [
+    "08a",
+    3,
+    null
+   ],
+   "cx": 0.9
+  },
+  {
+   "t": [
+    65.5,
+    67.13
+   ],
+   "src": [
+    "07d",
+    6,
+    null
+   ]
+  },
+  {
+   "t": [
+    67.13,
+    68.7
+   ],
+   "src": [
+    "06a",
+    6,
+    null
+   ]
+  },
+  {
+   "t": [
+    68.7,
+    70.4
+   ],
+   "src": [
+    "06b",
+    5,
+    null
+   ]
+  },
+  {
+   "t": [
+    70.4,
+    71.4
+   ],
+   "src": [
+    "06c",
+    3,
+    null
+   ]
+  },
+  {
+   "t": [
+    71.4,
+    72.55
+   ],
+   "src": [
+    "06d",
+    2,
+    null
+   ]
+  },
+  {
+   "t": [
+    72.55,
+    74.5
+   ],
+   "src": [
+    "06d",
+    7,
+    null
+   ]
+  },
+  {
+   "t": [
+    74.5,
+    76.5
+   ],
+   "src": [
+    "07c",
+    6,
+    null
+   ]
+  },
+  {
+   "t": [
+    76.5,
+    78.5
+   ],
+   "src": [
+    "07a",
+    9,
+    null
+   ]
+  },
+  {
+   "t": [
+    78.5,
+    80.5
+   ],
+   "src": [
+    "07b",
+    9,
+    null
+   ]
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ }
+}

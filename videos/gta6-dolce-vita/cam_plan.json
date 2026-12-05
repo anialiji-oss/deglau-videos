@@ -1,0 +1,100 @@
+[
+ {
+  "s": 0.0,
+  "e": 6.32,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-21-53.mp4",
+  "off": 8.05,
+  "r": 0.96
+ },
+ {
+  "s": 6.32,
+  "e": 9.76,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-22-33.mp4",
+  "off": 8.49,
+  "r": 0.95
+ },
+ {
+  "s": 9.76,
+  "e": 13.55,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-23-14.mp4",
+  "off": -1.98,
+  "r": 0.96
+ },
+ {
+  "s": 13.55,
+  "e": 20.33,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-23-56.mp4",
+  "off": 0.15,
+  "r": 0.96
+ },
+ {
+  "s": 20.33,
+  "e": 26.44,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-24-39.mp4",
+  "off": -7.71,
+  "r": 0.94
+ },
+ {
+  "s": 26.44,
+  "e": 32.35,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-25-20.mp4",
+  "off": -21.14,
+  "r": 0.94
+ },
+ {
+  "s": 32.35,
+  "e": 38.91,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-26-03.mp4",
+  "off": -15.96,
+  "r": 0.94
+ },
+ {
+  "s": 38.91,
+  "e": 43.31,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-26-35.mp4",
+  "off": -29.75,
+  "r": 0.93
+ },
+ {
+  "s": 43.31,
+  "e": 50.74,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-27-37.mp4",
+  "off": -8.93,
+  "r": 0.78
+ },
+ {
+  "s": 50.74,
+  "e": 54.32,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-29-28.mp4",
+  "off": -13.37,
+  "r": 0.92
+ },
+ {
+  "s": 54.32,
+  "e": 59.94,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-30-09.mp4",
+  "off": -44.51,
+  "r": 0.92
+ },
+ {
+  "s": 59.94,
+  "e": 67.13,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-30-45.mp4",
+  "off": -47.09,
+  "r": 0.89
+ },
+ {
+  "s": 67.13,
+  "e": 72.55,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-31-37.mp4",
+  "off": -43.13,
+  "r": 0.91
+ },
+ {
+  "s": 72.55,
+  "e": 80.1,
+  "take": "videos/gta6-dolce-vita/cam/facecam_2026-12-05_22-32-11.mp4",
+  "off": -63.76,
+  "r": 0.93
+ }
+]
