@@ -11,7 +11,7 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 ## Alle Videos (46, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
-| **zero-hour** | Zero Hour · Script (Entwurf, 06.12.2026) | – | [[videos/zero-hour/script.md|script]] |
+| **zero-hour** | Zero Hour · Script (Entwurf, 06.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/zero-hour/script.md|script]] · [[videos/zero-hour/posts.md|posts]] |
 | **gta6-schutzen** | GTA 6 – Benefactor Schutzen („Maybach“) · Script (Entwurf, 06.12.2026) | – | [[videos/gta6-schutzen/script.md|script]] · [[videos/gta6-schutzen/quellen_uebersicht.txt|quellen_uebersicht]] |
 | **gta6-dolce-vita** | GTA 6 – Grotti Dolce Vita RSX („Italien-Ferrari“) · Script (Entwurf, 05.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/gta6-dolce-vita/script.md|script]] · [[videos/gta6-dolce-vita/posts.md|posts]] · [[videos/gta6-dolce-vita/quellen_uebersicht.txt|quellen_uebersicht]] |
 | **life-origins** | Life Origins · Script (Entwurf, 05.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/life-origins/script.md|script]] · [[videos/life-origins/posts.md|posts]] |

@@ -1,0 +1,445 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/zero-hour/zero_hour.mp4",
+ "sources": {
+  "L": "/home/user/deglau-videos/videos/zero-hour/trailer_launch.mp4"
+ },
+ "_quellen": "Offizieller Steam-Trailer: Zero Hour launch Trailer (App 1359090)",
+ "flash": 5.5,
+ "end": 34.0,
+ "title": {
+  "lines": [
+   "SWAT-Shooter",
+   "unter 10 €"
+  ],
+  "emojis": [
+   "🚔",
+   "🔥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "wegspringen",
+   "wegsprengen"
+  ],
+  [
+   "in",
+   ""
+  ],
+  [
+   "Schäfen",
+   "entschärfen"
+  ]
+ ],
+ "caption_colors": {
+  "10": "#FFD000",
+  "EURO": "#FFD000",
+  "TAKTIK-SHOOTER": "#FF3B3B",
+  "STEAM": "#3FC5FF",
+  "POLIZEIHUND.": "#3FC5FF",
+  "POLIZEIHUND": "#3FC5FF",
+  "SPEZIALEINHEIT": "#39FF14",
+  "TÜREN": "#FF3B8C",
+  "BOMBEN": "#FF3B3B",
+  "GEISELN": "#FFD000",
+  "SCHUSS": "#FF3B3B",
+  "AUSRÜSTUNG": "#FF3B3B",
+  "WELPEN": "#FFD000",
+  "ZERO": "#FFD000",
+  "HOUR": "#FFD000"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   30.75
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/zero-hour/ov/st_10.mov",
+   "t": [
+    0.8,
+    2.2
+   ],
+   "spin": 0,
+   "size": 600,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/zero-hour/ov/st_hund.mov",
+   "t": [
+    4.2,
+    5.5
+   ],
+   "spin": 0,
+   "size": 600,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/zero-hour/ov/st_freunde.mov",
+   "t": [
+    6.3,
+    7.7
+   ],
+   "spin": 0,
+   "size": 600,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/zero-hour/ov/st_tuer.mov",
+   "t": [
+    9.2,
+    10.5
+   ],
+   "spin": 0,
+   "size": 720,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/zero-hour/ov/st_5v5.mov",
+   "t": [
+    11.4,
+    12.8
+   ],
+   "spin": 0,
+   "size": 480,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/zero-hour/ov/st_weg.mov",
+   "t": [
+    16.4,
+    17.7
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/zero-hour/ov/cta.mov",
+   "t": [
+    17.75,
+    20.75
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/zero-hour/ov/st_welpe.mov",
+   "t": [
+    23.6,
+    25.0
+   ],
+   "spin": 0,
+   "size": 460,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/zero-hour/spiel_kachel.png",
+   "t": [
+    28.6,
+    29.7
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/zero-hour/ov/st_10.mov",
+   "t": [
+    29.75,
+    30.7
+   ],
+   "spin": 0,
+   "size": 600,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    30.75,
+    31.35
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.4
+   ],
+   "src": [
+    "L",
+    15.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    1.4,
+    2.8
+   ],
+   "src": [
+    "L",
+    64.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    2.8,
+    4.2
+   ],
+   "src": [
+    "L",
+    16.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    4.2,
+    5.5
+   ],
+   "src": [
+    "L",
+    53.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    5.5,
+    7.2
+   ],
+   "src": [
+    "L",
+    39.5,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  },
+  {
+   "t": [
+    7.2,
+    8.6
+   ],
+   "src": [
+    "L",
+    42.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    8.6,
+    9.9
+   ],
+   "src": [
+    "L",
+    12.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    9.9,
+    11.3
+   ],
+   "src": [
+    "L",
+    67.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    11.3,
+    13.0
+   ],
+   "src": [
+    "L",
+    58.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    13.0,
+    14.6
+   ],
+   "src": [
+    "L",
+    61.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    14.6,
+    16.2
+   ],
+   "src": [
+    "L",
+    68.8,
+    null
+   ]
+  },
+  {
+   "t": [
+    16.2,
+    17.7
+   ],
+   "src": [
+    "L",
+    22.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    17.7,
+    19.7
+   ],
+   "src": [
+    "L",
+    27.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    19.7,
+    21.9
+   ],
+   "src": [
+    "L",
+    10.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    21.9,
+    23.5
+   ],
+   "src": [
+    "L",
+    52.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    23.5,
+    25.2
+   ],
+   "src": [
+    "L",
+    53.6,
+    null
+   ]
+  },
+  {
+   "t": [
+    25.2,
+    26.5
+   ],
+   "src": [
+    "L",
+    55.2,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  },
+  {
+   "t": [
+    26.5,
+    27.9
+   ],
+   "src": [
+    "L",
+    60.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  },
+  {
+   "t": [
+    27.9,
+    30.0
+   ],
+   "src": [
+    "L",
+    66.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    30.0,
+    31.6
+   ],
+   "src": [
+    "L",
+    70.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    31.6,
+    34.0
+   ],
+   "src": [
+    "L",
+    85.5,
+    null
+   ],
+   "fit": 1.35
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ }
+}
