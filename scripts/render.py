@@ -139,7 +139,8 @@ def main(edit_path):
         if FC and split_i is None and GH == H: split_i = i
         ss, se = sg["src"][1], sg["src"][2]
         speed = (se - ss) / out_d if se else 1.0
-        cx = sg.get("cx", 0.5); zoom = sg.get("zoom", 1.0)
+        # Auto-Videos (Deglau 06.12.): Auto groß + mittig -> "zoom" (z. B. 1.35) und "cy" (0 = oben, 1 = unten) pro Segment
+        cx = sg.get("cx", 0.5); zoom = sg.get("zoom", 1.0); cy = sg.get("cy", 0.5)
         wide = sg.get("wide", E.get("wide", 1.5))   # 1.0 = alter Vollbild-Zuschnitt
         # "rect": [x, y, w, h] als Anteile 0–1 – Ausschnitt VOR allem anderen (z. B. eingebrannte Trailer-Texte unten wegschneiden: [0,0,1,0.78])
         rx, ry, rw, rh = sg.get("rect", [0, 0, 1, 1])
@@ -153,7 +154,7 @@ def main(edit_path):
         elif wide > 1.0:  # Standard (Deglau: Stufe 1.5): breiterer Ausschnitt, unscharfer Rand oben/unten
             vf = (f"setpts=(PTS-STARTPTS)/{speed:.5f},{pre}split[a][b];"
                   f"[a]scale={W}:{GH}:force_original_aspect_ratio=increase,crop={W}:{GH},boxblur=25:2,eq=brightness=-0.08[bg];"
-                  f"[b]crop='min(iw,trunc(ih*9/16*{wide}/2)*2)':ih:(iw-ow)*{cx}:0,scale={W}:-2:flags=lanczos[fg];"
+                  f"[b]crop='min(iw,trunc(ih*9/16*{wide}/{zoom}/2)*2)':'trunc(ih/{zoom}/2)*2':(iw-ow)*{cx}:(ih-oh)*{cy},scale={W}:-2:flags=lanczos[fg];"
                   f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,fps={FPS},tpad=stop_mode=clone:stop_duration=2")
         else:
             vf = (f"setpts=(PTS-STARTPTS)/{speed:.5f},{pre}"

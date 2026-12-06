@@ -379,3 +379,9 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
   `liste liste.json out.mov` · `panel panel.json out.mov` (gleiche JSONs wie vorher). Kompositionen in remotion/src (Stamp, Place, Counter, Cta, InfoPanel, StepList),
   gleiche Leinwand-Größen wie die alten Overlays → `size`/`y` in edit.json bleiben gleich. Ausgabe-Namen auf `_r.mov` enden lassen (groß, nicht im Repo).
 - Eigenes Urteil erlaubt: wenn eine neue Animation besser passt, in Remotion bauen.
+
+## Auto-Videos: Auto IMMER groß + mittig (Deglau 06.12.2026)
+- „Wenn wir Autos vorstellen … das Auto immer im Vordergrund, mittig, direkt gezeigt“ (wie beim Vorbild-Creator). Nicht klein unten im Bild.
+- In edit.json pro Auto-Szene `"zoom"` + `"cy"` (+ `"cx"`) setzen (render.py kann das seit 06.12. auch im normalen Modus):
+  Verfolger-Kamera (Auto unten im Spielbild): `"zoom": 1.6, "cy": 1, "cx": 0.5` · Auto von der Seite/vorne: `"zoom": 1.2, "cy": 0.85`, cx auf das Auto.
+  Karten/Menüs ohne Zoom lassen. Danach Kontaktbogen prüfen: Auto mittig, nichts Wichtiges abgeschnitten.
