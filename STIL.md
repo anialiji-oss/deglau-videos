@@ -369,3 +369,8 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
   Mitten-Dröhnen raus (−4 dB bei 400 Hz, −1,5 dB bei 800 Hz) und ein sanftes Gate gegen den Nachhall zwischen den Wörtern.
   Abschalten pro Video mit `"voice_room": false`. Tipp an Deglau: näher ans Mikro, Decke/Kissen/Vorhang hinter dem Mikro hilft am meisten.
 - (06.12.) ElevenLabs Voice Isolator getestet → Deglau: NICHT benutzen. Nur der eigene Filter in render.py (voice_room). scripts/voice_isolate.py bleibt nur im Archiv.
+
+## Remotion (Test, Deglau 06.12.2026)
+- Remotion (Animationen aus Code, React) ist im Repo unter `remotion/` eingerichtet (Version 4.0.545, `npm install` im Ordner, node_modules nicht im Repo).
+- Rendern mit Alpha: `bash scripts/remotion_render.sh StepList videos/<thema>/ov/liste.json videos/<thema>/ov/liste_r.mov` → als Icon in edit.json wie die alten .mov. Dateien sind groß (~130 MB) → `*_r.mov` NICHT im Repo (gitignore), bei Bedarf neu rendern.
+- Erste Komposition: `StepList` (Schritt-Liste, gleiche liste.json wie overlays.py). Vergleich alt/neu: videos/gta6-dolce-vita/vergleich_remotion.mp4. Deglau entscheidet, ob Standard.
