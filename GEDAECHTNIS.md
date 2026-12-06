@@ -43,7 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
-- 06.12.: Referenz Download_51 (Benefactor Schutzen „Maybach“, pinke Version ohne Tracker + silberne) – Recherche + Auftrag, warten auf Clips. Ordner videos/gta6-schutzen.
+- 06.12.: GTA 6 Schutzen – 23 Clips + uebersicht da, Script-Entwurf (videos/gta6-schutzen/script.md), warten auf Aufnahme.
 - 05.12.: GTA 6 Dolce Vita RSX fertig (1205_1 + 15 Cam-Takes, Deglau sprach 79 s → Video 80,5 s statt 1 Min; Titelbild cover_v2 Heckansicht Skyline „Diesen Ferrari einfach behalten?!“). Clip 09b (knappes Outfit) bewusst nicht benutzt. Fix: Horizon-Gaming-Controller-Logo (Sek. 22–24) + Gamer-Guru-Wasserzeichen entfernt.
 - 05.12.: Life Origins fertig (1205 + 7 Cam-Takes, 38 s, Titelbild T-Rex „Dinos hören deinen Voice-Chat?!“). NEU: kein großer Text-Hook mehr am Anfang (STIL.md).
 - 04.12.: Gallipoli fertig (1204_1 + 7 Cam-Takes, 33,5 s, Update-Hook „Riesiges Update – neue Map“, Titelbild cover_v2 mit Panzer: „Bester Weltkriegs-Shooter hat riesiges Update!“).

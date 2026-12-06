@@ -1,0 +1,93 @@
+GTA 6 – BENEFACTOR SCHUTZEN (Mercedes-Maybach-6-Cabriolet-Look)
+Pinke Custom-Version "DWNPLY'S SCHUTZEN" + normale silberne/dunkelgraue Version vor Villen auf den Rialto Islands
+Stand: 06.12.2026 – 23 Clips, 1080p mit Ton, 6–26 s, keine Facecam, keine Streams, keine Kanal-Logos im Bild, nur YouTube-Videos vom 24.11.–04.12.2026
+Alle Fakten unten wurden an Spielbildern in voller Auflösung abgelesen (Scan-Menüs, Karten-Tooltips, Pay-'n'-Spray-Menüs), sofern nicht anders markiert.
+
+======================================================================
+CLIPS
+======================================================================
+01a_karte_paynspray_stockyard_pink_KarpoGaming      Karte: Wegpunkt + Tooltip "PAY 'N' SPRAY – STOCKYARD"
+01b_karte_stockyard_nacht_GPSOLVED                   Karte nachts, Zoom auf Stockyard (NE 14th St)
+02a_ankunft_gasse_typen_weit_weg_KarpoGaming         Ankunft in der Gasse hinter dem Pay 'n' Spray, pinkes Auto + zwei Typen ganz hinten (Schrift NICHT lesbar)
+02b_ankunft_gasse_nacht_GPSOLVED                      Nachts durch die Gasse, Auto noch weit weg; Untertitel "Hey! Hey you!"
+03a_scan_pink_vorher_unlocked_none_9500_DeprivedGaming  Scan VOR dem Klauen aus Entfernung (Schrift nicht lesbar): UNLOCKED / DEACTIVATED / NONE / $22,250 / $9,500
+03b_scan_pink_nach_registrieren_15900_GPSOLVED        Scan nach dem Registrieren: "JASON'S SCHUTZEN", ACCESS REGISTERED, SELL $15,900  (!) "BABY DICK" auf der Haube im Dunkeln lesbar
+04a_einsteigen_ohne_kampf_nacht_GPSOLVED              Einsteigen ohne Kampf, Typen reden nur ("We need to discuss something")  (!) bei 0:04–0:06 "BABY DICK" lesbar, "ASS" am Heck
+04b_wegfahren_tag_DeprivedGaming                       Wegfahren tagsüber, Hinweis "This vehicle could be lost unless you register it…"  (!) "ASS" am Heck, Leichen am Boden (sie hat die Typen erschossen)
+05a_karte_silber_rialto_neptune_cir_Konopatzki        Karte: Vespucci Island (mittlere Insel der Rialto Islands), Straße NEPTUNE CIR
+05b_karte_silber_neptune_cir_deutsch_Malinuri         dasselbe auf Deutsch, nachts, "Neptune Cir"
+05c_villa_tor_auto_einfahrt_Konopatzki                 weißes Gittertor öffnen, silberner Schutzen in der Einfahrt vor der Garage (Lucia, normale Kleidung)
+05d_villa_auto_vor_garage_RunnerUnknown                dieselbe Villa: Gittertor, Auto vor der Garage (Jason)
+05e_zweite_villa_regent_ct_mauer_klettern_SammyYammy  ZWEITE Villa: schwarzes Tor, Karte "Regent Ct", über die Mauer, Schutzen in der Einfahrt
+06a_scan_silber_keycloner_advanced_deutsch_Malinuri   Scan (deutsch): SCHLÜSSELKLONER / ALARMANLAGE AN / PEILSENDER VERBESSERT / 16.610 $ / 31.750 $
+06b_clonekey_hinweis_advanced_tracker_RunnerUnknown   Optionen "CLONE KEY / BREAK IN", danach Hinweis "Pay 'n' Sprays now offer services for vehicles with advanced trackers"
+06c_scan_silber_nach_klauen_deutsch_FeroPlayz         Scan nach dem Klauen (deutsch): OFFEN / ALARMANLAGE AUS / VERBESSERT / 16.610 $ / 31.750 $ (ab 0:06 liegt das Radio-Rad darüber)
+07a_registrieren_pink_9500_KarpoGaming                Pay 'n' Spray Stockyard: Register $9,500, "REGISTER AND CHANGE NAME? This is a unique vehicle…"  (!) "BABY DICK" groß lesbar
+07b_paynspray_tooltip_silber_31750_Konopatzki         Karte: "Interested in Benefactor Schutzen", Sell $15,100, Registration Fee $31,750
+07c_registrieren_silber_31750_RunnerUnknown           Pay 'n' Spray Stockyard: Register $31,750 -> "JASON'S SCHUTZEN", Werte 6.7/7.1
+08a_showcase_pink_nacht_GPSOLVED                       pink nachts, Cabrio offen, Innenbeleuchtung (Graffiti "ASS"/"DICKHEAD" am Ende sichtbar)
+08b_showcase_pink_tag_KarpoGaming                      pink tagsüber durch Stockyard (Heck "ASS")
+08c_showcase_silber_sonnenuntergang_Konopatzki        silber/dunkelgrau im Sonnenuntergang, Cabrio offen
+08d_showcase_silber_tag_RunnerUnknown                 silber/dunkelgrau, Seitenansicht, Cabrio offen
+
+HINWEIS GRAFFITI: Auf dem pinken Auto stehen "BABY DICK" (Haube), "DICKHEAD" (Seite), "ASS" (Heck) und "PUSSY" (andere Seite).
+Komplett ohne lesbare Wörter sind nur 01a, 01b, 02a, 02b, 03a. Bei Scan nachher, Einsteigen, Registrieren und Showcase ist immer
+irgendein Wort sichtbar (meist "ASS") – ein Video ohne das gab es nicht. Mit (!) markierte Clips ggf. zuschneiden/unscharf machen.
+Ausgelassen wegen Logo/Wasserzeichen/Facecam/Text: Gamer Guru, Perfect Score, 100% Guides, SimDEX (Untertitel), CONE 11 (/CONE11-Logo),
+Horizon Gaming (Controller-Logo), PAGESSE (Facecam). Diese dienten nur zum Ablesen.
+
+======================================================================
+GEPRÜFTE FAKTEN
+======================================================================
+
+1) PINKE VERSION "DWNPLY'S SCHUTZEN"
+- Ort: STOCKYARD, Gasse/Hinterhof HINTER dem Pay 'n' Spray (Graffiti-Wände, Container). Wegpunkt = Pay 'n' Spray – Stockyard.
+  Alle 8 geprüften Videos zeigen genau diesen Ort (Tag und Nacht). Vespucci Island hat für die PINKE Version KEIN Video gezeigt.
+- Scan VOR dem Klauen (Deprived Gaming, Gamer Guru, Perfect Score, gleich):
+  ACCESS UNLOCKED / SECURITY DEACTIVATED / TRACKER NONE / SELL VALUE $22,250 / COST TO REGISTER $9,500
+  -> Tracker wirklich NONE. Auto ist OFFEN -> KEIN Key Cloner nötig. (games.gg "Advanced security + Key Cloner" ist FALSCH.)
+- Die zwei Typen: stehen am Auto und waschen es (Eimer daneben). Man muss sie NICHT ausschalten:
+  Gamer Guru steigt einfach ein und fährt weg, die Typen greifen nicht an. GPSOLVED: Sie rufen nur
+  "Hey! Hey you!", "Come over. We have some legal matters to discuss.", "We need to discuss something", "Fine, I have other appointments…".
+  Karpo, Deprived, Perfect Score, 100% Guides erschießen bzw. verprügeln sie trotzdem (freiwillig). Deprived sagt beim Losfahren "Miss me?".
+- Nach dem Einsteigen: Hinweis "This vehicle could be lost unless you register it for a discounted price at a Pay 'n' Spray".
+- Registrieren beim Pay 'n' Spray Stockyard (direkt davor): $9,500. Menü Repair / Respray / Register / Sell, Verkaufen $22,250.
+  Abfrage "REGISTER AND CHANGE NAME? This is a unique vehicle. Are you sure you want to register this vehicle and lose the unique name?"
+  -> danach "JASON'S SCHUTZEN" / "LUCIA'S SCHUTZEN", Scan: ACCESS REGISTERED, SELL VALUE $15,900 (GPSOLVED). Graffiti bleibt drauf.
+  Umlackieren geht danach (100% Guides: Respray grün $100; Deprived/Karpo: Euroform-Tuning).
+- Verfügbarkeit: Mehrere YouTuber blenden ein "after you complete the 'Headliners' Main Story Mission (Chapter 4)" (Gamer Guru, 100% Guides).
+  Das ist YouTuber-Text, keine Spielanzeige. Karpo zeigt im Missions-Replay-Menü die Mission "HEADLINERS" (DWNPLY / Bae-Luxe / Roxy).
+  "Ride or Die" (games.gg, Bildunterschrift) und "Cooties" wurden in keinem Video bestätigt.
+
+2) SILBERNE / DUNKELGRAUE VERSION (normaler "BENEFACTOR SCHUTZEN")
+- Ort: RIALTO ISLANDS -> VESPUCCI ISLAND (mittlere ovale Insel), Straße NEPTUNE CIR. Villa mit weißem verschnörkeltem Gittertor,
+  Einfahrt mit Steinplatten, Auto steht in der Einfahrt vor der weißen Garage (Konopatzki, Runner Unknown, McDroppin, Malinuri, FeroPlayz, CONE 11).
+  Das Tor ist bei mehreren Videos offen/aufdrückbar; Sammy Yammy klettert über die Mauer.
+- ZWEITER Spawn: andere Villa an "REGENT CT" mit schwarzem Tor (Sammy Yammy, SimDEX) -> NICHT nur ein Ort.
+- Scan VORHER (SimDEX englisch, Malinuri deutsch): ACCESS KEY CLONER / SECURITY ALARMED / TRACKER ADVANCED / SELL $15,100 (engl.) bzw. 16.610 $ (dt.) / REGISTER $31,750.
+  -> Tracker ADVANCED bestätigt. Key Cloner nötig: am Auto erscheinen "CLONE KEY" oder "BREAK IN" (Runner Unknown, CONE 11).
+- Nach dem Klauen (FeroPlayz): OFFEN / ALARMANLAGE AUS / VERBESSERT (=Advanced) / 16.610 $ / 31.750 $.
+- Hinweis beim Klauen: "Pay 'n' Sprays now offer services for vehicles with advanced trackers" (Runner Unknown) – heißt: erst wenn man
+  den Advanced-Tracker-Service freigeschaltet hat, kann man ihn behalten. SimDEX sagt "reach Chapter 4 to unlock the service" (nur Sprecher, nicht im Bild).
+- Registrieren: Pay 'n' Spray Stockyard, $31,750 -> "JASON'S SCHUTZEN" (Runner Unknown). Karten-Tooltip: "Interested in Benefactor Schutzen", Sell $15,100, Fee $31,750.
+- Werte (Pay-'n'-Spray-Menü): Speed 6.7 / Acceleration 7.1 / Asphalt Handling 5.9 / Off-Road 3.6 / Strength 3.0, Rating 243/662.
+  (games.gg nennt 6.6 / 7.1 / 5.8 / 4.2 / 3.0 – nicht im Bild bestätigt.)
+- Wachmann: Bei CONE 11 und Malinuri läuft ein Mann in Schwarz in der Einfahrt herum. Bei CONE 11 greift er NICHT an. "Randys Leute" (altchar) im Bild nicht belegt.
+
+3) "EINES DER SELTENSTEN AUTOS?"
+- Pinke Version: ja, EINZIGARTIG – das Spiel selbst sagt "This is a unique vehicle" beim Registrieren. Ein fester Ort (Stockyard).
+- Silberne Version: NEIN, nicht selten. Mindestens zwei Villen (Neptune Cir, Regent Ct). Andere Schutzen-Farben tauchen auch woanders auf:
+  blau auf der Straße/Showroom (Deprived), weiß auf einem Schrottplatz (TraceSFL, italienisch). Collection-Text: "Luxury convertible coupe with sleek,
+  futuristic bodywork. Often has advanced security."
+- altchar "only instance of this car in free roam" ist damit widerlegt.
+
+======================================================================
+WIDERSPRÜCHE ZWISCHEN DEN QUELLEN
+======================================================================
+- games.gg (25.11.): Stockyard (richtig) + "Advanced security, requires a Key Cloner" (FALSCH für die pinke – Scan zeigt UNLOCKED/NONE).
+  Vermutlich mit der silbernen Version vermischt (die hat Key Cloner + Advanced).
+- altchar (02.12.): verlegt DWNPLYs Auto nach Vespucci Island + Advanced Tracker + "beat up the henchmen" (FALSCH/vermischt: Vespucci Island + Advanced = silberne
+  Version; die pinke steht in Stockyard, Typen muss man nicht verprügeln). Kapitel 3 bei altchar vs. Kapitel 4 bei Gamer Guru/100% Guides – beide nicht im Spiel abgelesen.
+  "Headliners" (Dre'Quan-Story) als Voraussetzung nennen altchar UND YouTuber -> wahrscheinlich richtig, aber nicht im Bild bestätigt.
+- Verkaufswert silber: $15,100 (englische Videos) vs. 16.610 $ (deutsche Videos) – schwankt.
+- Klasse: games.gg/Dexerto "Coupe", gta.wiki "Sports car".
