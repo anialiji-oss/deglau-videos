@@ -370,7 +370,12 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
   Abschalten pro Video mit `"voice_room": false`. Tipp an Deglau: näher ans Mikro, Decke/Kissen/Vorhang hinter dem Mikro hilft am meisten.
 - (06.12.) ElevenLabs Voice Isolator getestet → Deglau: NICHT benutzen. Nur der eigene Filter in render.py (voice_room). scripts/voice_isolate.py bleibt nur im Archiv.
 
-## Remotion (Test, Deglau 06.12.2026)
+## Remotion = STANDARD für Einblendungen (Deglau 06.12.2026: „sieht besser aus mit dem Rauspoppen – mach das für die nächsten Sachen auch“)
 - Remotion (Animationen aus Code, React) ist im Repo unter `remotion/` eingerichtet (Version 4.0.545, `npm install` im Ordner, node_modules nicht im Repo).
 - Rendern mit Alpha: `bash scripts/remotion_render.sh StepList videos/<thema>/ov/liste.json videos/<thema>/ov/liste_r.mov` → als Icon in edit.json wie die alten .mov. Dateien sind groß (~130 MB) → `*_r.mov` NICHT im Repo (gitignore), bei Bedarf neu rendern.
-- Erste Komposition: `StepList` (Schritt-Liste, gleiche liste.json wie overlays.py). Vergleich alt/neu: videos/gta6-dolce-vita/vergleich_remotion.mp4. Deglau entscheidet, ob Standard.
+- Erste Komposition: `StepList` (Schritt-Liste, gleiche liste.json wie overlays.py). Vergleich alt/neu: videos/gta6-dolce-vita/vergleich_remotion.mp4. Deglau fand Remotion besser → ab jetzt Standard.
+- **Alle Einblendungen mit `scripts/rov.py`** (statt overlays.py / info_panel.py, die bleiben nur als Notlösung):
+  `stamp "TEXT" "#39FF14" 1.4 out.mov` · `place "ORT" 1.6 out.mov` · `counter "$" 0 31750 2.0 out.mov` · `cta 3.0 out.mov ["Zeile 1"]` ·
+  `liste liste.json out.mov` · `panel panel.json out.mov` (gleiche JSONs wie vorher). Kompositionen in remotion/src (Stamp, Place, Counter, Cta, InfoPanel, StepList),
+  gleiche Leinwand-Größen wie die alten Overlays → `size`/`y` in edit.json bleiben gleich. Ausgabe-Namen auf `_r.mov` enden lassen (groß, nicht im Repo).
+- Eigenes Urteil erlaubt: wenn eine neue Animation besser passt, in Remotion bauen.

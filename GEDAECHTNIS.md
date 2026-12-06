@@ -43,7 +43,8 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
-- 06.12.: Remotion eingerichtet (remotion/, scripts/remotion_render.sh), Test Schritt-Liste alt vs. neu geschickt – warten auf Deglaus Urteil.
+- 06.12.: Remotion ist jetzt Standard für ALLE Einblendungen (Stempel, Ortsschild, Geld-Zähler, Folgen-Button, Info-Box, Schritt-Liste) → `scripts/rov.py`.
+- 06.12.: Remotion eingerichtet (remotion/, scripts/remotion_render.sh), Test Schritt-Liste alt vs. neu – Deglau: besser, ab jetzt so.
 - 06.12.: Stimme ohne Zimmer-Hall (render.py, gilt ab jetzt immer; Zero Hour neu gerendert).
 - 06.12.: ElevenLabs Voice Isolator getestet – Deglau will ihn NICHT. Zero Hour wieder mit eigenem Filter gerendert.
 - 06.12.: Zero Hour fertig (1206 + 6 Cam-Takes, 34 s, Launch-Trailer, Titelbild Hund „SWAT-Shooter mit Polizeihund?!“). GTA Schutzen als Nächstes (Script fertig, warten auf Aufnahme).
