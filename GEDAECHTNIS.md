@@ -44,7 +44,7 @@
 
 ## Verlauf (neueste oben)
 - 06.12.: Stimme ohne Zimmer-Hall (render.py, gilt ab jetzt immer; Zero Hour neu gerendert).
-- 06.12.: ElevenLabs Voice Isolator eingerichtet (scripts/voice_isolate.py), Test an Zero Hour, Vergleich 3 Versionen geschickt – warten auf Deglaus Urteil.
+- 06.12.: ElevenLabs Voice Isolator getestet – Deglau will ihn NICHT. Zero Hour wieder mit eigenem Filter gerendert.
 - 06.12.: Zero Hour fertig (1206 + 6 Cam-Takes, 34 s, Launch-Trailer, Titelbild Hund „SWAT-Shooter mit Polizeihund?!“). GTA Schutzen als Nächstes (Script fertig, warten auf Aufnahme).
 - 06.12.: GTA 6 Schutzen – 23 Clips + uebersicht da, Script-Entwurf (videos/gta6-schutzen/script.md), warten auf Aufnahme.
 - 05.12.: GTA 6 Dolce Vita RSX fertig (1205_1 + 15 Cam-Takes, Deglau sprach 79 s → Video 80,5 s statt 1 Min; Titelbild cover_v2 Heckansicht Skyline „Diesen Ferrari einfach behalten?!“). Clip 09b (knappes Outfit) bewusst nicht benutzt. Fix: Horizon-Gaming-Controller-Logo (Sek. 22–24) + Gamer-Guru-Wasserzeichen entfernt.

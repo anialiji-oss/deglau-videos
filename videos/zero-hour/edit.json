@@ -1,5 +1,5 @@
 {
- "voice": "voice_clean.m4a",
+ "voice": "voice.m4a",
  "words": "words.json",
  "output": "/home/user/deglau-videos/videos/zero-hour/zero_hour.mp4",
  "sources": {
@@ -441,6 +441,5 @@
    1
   ],
   "grade": false
- },
- "voice_room": false
+ }
 }
