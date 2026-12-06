@@ -368,3 +368,6 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - Deglau: Aufnahme klang „nach Zimmer, nicht clean“. render.py macht jetzt IMMER vor dem Klarheits-EQ „B“: leichte Rauschminderung (afftdn),
   Mitten-Dröhnen raus (−4 dB bei 400 Hz, −1,5 dB bei 800 Hz) und ein sanftes Gate gegen den Nachhall zwischen den Wörtern.
   Abschalten pro Video mit `"voice_room": false`. Tipp an Deglau: näher ans Mikro, Decke/Kissen/Vorhang hinter dem Mikro hilft am meisten.
+- (06.12.) NEU: ElevenLabs **Voice Isolator** (`python3 scripts/voice_isolate.py videos/<thema>` → voice_clean.m4a, gleiche Länge + Lautheit wie Original;
+  edit.json `"voice": "voice_clean.m4a", "voice_room": false`). Key liegt als Umgebungsvariable ELEVENLABS_API_KEY in der Cloud-Umgebung (nie ausgeben).
+  Kostet Credits. Erster Test: Zero Hour – Deglau entscheidet, ob das ab jetzt Standard wird.
