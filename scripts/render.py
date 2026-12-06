@@ -269,7 +269,11 @@ def main(edit_path):
     n0 = 3 + len(big) + len(icons)        # Index der Voice-Eingabe
     ms = lambda t: max(0, int(round(t * 1000)))
     # Stimme glätten (Deglau 22.11.: Spitzen/Zischen beim Sprechen zu laut): Rumpeln weg, De-Esser, Kompressor, Limiter
-    vfx = ("highpass=f=70,"
+    # Raum-Hall weniger (Deglau 06.12.: „hört sich nach Zimmer an, nicht clean“): Rauschen runter, Mitten-Dröhnen (300–500 Hz) raus,
+    # sanftes Gate drückt den Nachhall zwischen den Wörtern (max. ~10 dB, kein hartes Abschneiden). Abschalten: "voice_room": false
+    room = ("afftdn=nr=12:nf=-40:tn=1,equalizer=f=400:t=q:w=1.4:g=-4,equalizer=f=800:t=q:w=2:g=-1.5,"
+            "agate=threshold=0.03:ratio=2.5:range=0.3:attack=3:release=180:knee=4," if E.get("voice_room", True) else "")
+    vfx = (room + "highpass=f=70,"
            "equalizer=f=200:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=4,equalizer=f=9000:t=h:w=0.7:g=2,"   # Klarheit „B“ (Deglau 30.11.)
            "deesser=i=0.5:m=0.5:f=0.5:s=o,acompressor=threshold=0.125:ratio=3:attack=4:release=90:makeup=2.2,"
            "alimiter=limit=0.7:level=false," if E.get("voice_fx", True) else "")

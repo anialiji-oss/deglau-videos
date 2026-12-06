@@ -363,3 +363,8 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 ## Keine fremden Logos/Wasserzeichen (Deglau 05.12.2026)
 - Kanal-Logos, Controller-Logos, Wasserzeichen oder Namen anderer Creator dürfen NIE im Bild sein (z. B. „HORIZON GAMING“-Controller unten links).
   Beim Prüfen der Frames gezielt die Ecken ansehen; per `rect`/`cx` wegschneiden oder anderen Clip nehmen.
+
+## Stimme ohne Zimmer-Hall (Deglau 06.12.2026)
+- Deglau: Aufnahme klang „nach Zimmer, nicht clean“. render.py macht jetzt IMMER vor dem Klarheits-EQ „B“: leichte Rauschminderung (afftdn),
+  Mitten-Dröhnen raus (−4 dB bei 400 Hz, −1,5 dB bei 800 Hz) und ein sanftes Gate gegen den Nachhall zwischen den Wörtern.
+  Abschalten pro Video mit `"voice_room": false`. Tipp an Deglau: näher ans Mikro, Decke/Kissen/Vorhang hinter dem Mikro hilft am meisten.
