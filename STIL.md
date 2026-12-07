@@ -385,3 +385,6 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - In edit.json pro Auto-Szene `"zoom"` + `"cy"` (+ `"cx"`) setzen (render.py kann das seit 06.12. auch im normalen Modus):
   Verfolger-Kamera (Auto unten im Spielbild): `"zoom": 1.6, "cy": 1, "cx": 0.5` · Auto von der Seite/vorne: `"zoom": 1.2, "cy": 0.85`, cx auf das Auto.
   Karten/Menüs ohne Zoom lassen. Danach Kontaktbogen prüfen: Auto mittig, nichts Wichtiges abgeschnitten.
+- (07.12.) Wenn Deglau über ein Auto redet, muss es **direkt gezeigt** werden – im Clip-Auftrag immer Showcase-Clips, die zeigen,
+  was das Auto besonders macht (z. B. kugelsicher → Leute schießen drauf, Scheiben bleiben heil; schnell → Vollgas; Offroad → Gelände).
+  Diese Clips kommen in den Hook und immer dann ins Bild, wenn das Auto genannt wird.

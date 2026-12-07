@@ -8,9 +8,10 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 - [[CLAUDE]] – Ablauf „Mach das Game X“
 - [[referenz/voiceover-beispiele|Voiceover-Beispiele]] – Ton und Aufbau
 
-## Alle Videos (47, neueste oben)
+## Alle Videos (48, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
+| **gta6-kugelsicher** |  | – |  |
 | **life-origins-v2** | Life Origins · Script (Entwurf, 05.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/life-origins-v2/script.md|script]] · [[videos/life-origins-v2/posts.md|posts]] |
 | **life-origins** | Life Origins · Script (Entwurf, 05.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/life-origins/script.md|script]] · [[videos/life-origins/posts.md|posts]] |
 | **gta6-schutzen** | GTA 6 – Benefactor Schutzen („Maybach“) · Script (Entwurf, 06.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/gta6-schutzen/script.md|script]] · [[videos/gta6-schutzen/posts.md|posts]] · [[videos/gta6-schutzen/quellen_uebersicht.txt|quellen_uebersicht]] |
