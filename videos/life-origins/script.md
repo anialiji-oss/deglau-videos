@@ -59,3 +59,13 @@ Das Spiel heißt Life Origins und kommt bald auf Steam – setzt es auf die Wuns
 ## Bild-Plan
 Hook A: g2 Gebüsch + T-Rex, g4 18–22 T-Rex schnappt Freund · Insel/DNA: Trailer Landekapseln 0:08, DNA-Strahl 0:24 · Voice-Chat: g3 Flucht
 Deglau-Satz: g1 Gruppe Sonnenuntergang · Scannen: g1 4–10 Trike-Scan · Eier: g5 8–14 · Flugsaurier: g5 16–26 · Portal: Trailer · Ende: g4 Dinos
+
+## Version C (07.12., mit den neuen Clips g6–g10) – NEU EMPFEHLUNG
+In diesem Spiel schnappt sich ein riesiger Flugsaurier deinen Kumpel – und fliegt einfach mit ihm davon!
+Ihr landet zu viert auf einer Insel voller Dinos und müsst ihre DNA klauen, ohne gefressen zu werden.
+Ich bin Deglau und stelle euch jeden Tag neue Spiele vor, also folgt mir doch gerne, um keine mehr zu verpassen.
+Um die Dinos zu finden, scannt ihr ihre Fußspuren und sogar ihre Kacke – aber Vorsicht, sogar die Pflanzen fressen euch hier.
+Das Spiel heißt Life Origins und kommt bald auf Steam – setzt es auf die Wunschliste und viel Spaß euch!
+Titel-Box: „Flugsaurier klaut deinen Kumpel 🦖“
+Bild: Hook g7 0–18 (Quetzalcoatlus packt Yifei, fliegt weg) · Insel/DNA: Trailer Kapseln 0:08, DNA 0:24, g4 T-Rex · Deglau: g1/g10 Gruppe
+Fußspuren g9 2–8 · Kacke g8 4–10 · Pflanze g6 3–8 (Venusfliegenfalle) · Outro: g2/g4 Dinos, g5 Eier
