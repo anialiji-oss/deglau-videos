@@ -43,6 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 07.12.: Life Origins nochmal – Deglau schickte 5 Gameplay-Clips (videos/life-origins/gameplay, nicht im Repo), Script V2 A/B in script.md, warten auf Aufnahme.
 - 06.12.: Neue Regel: Bei Autos das Auto groß + mittig (zoom/cy in edit.json, STIL.md). Schutzen damit neu gerendert.
 - 06.12.: GTA 6 Schutzen fertig (1206_1, 51 s gesprochen → 60 s, 10 Cam-Takes, erstes Video komplett mit Remotion-Einblendungen, Titelbild „Diesen Maybach gibt es 2 mal?!“). Pinkes Auto nur in Szenen ohne lesbare Graffiti-Wörter (08b cx 0.3, 07a nur Menü rect [0,0,0.3,1]).
 - 06.12.: Remotion ist jetzt Standard für ALLE Einblendungen (Stempel, Ortsschild, Geld-Zähler, Folgen-Button, Info-Box, Schritt-Liste) → `scripts/rov.py`.

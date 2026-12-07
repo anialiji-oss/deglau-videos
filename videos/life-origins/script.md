@@ -36,3 +36,26 @@ Das Spiel heißt Life Origins und kommt bald auf Steam – also setzt es auf die
 ## Vorsicht
 - Noch kein Release-Datum/Preis → „kommt bald“, Wunschliste. Kein „gratis“, keine Demo.
 - „Ein Schrei = alle tot“ ist zugespitzt (Dinos hören den Voice-Chat und jagen teils nach Gehör – steht so auf Steam).
+
+---
+# V2 (07.12.2026) – neues Gameplay von Deglau (gameplay/g1–g5) + Trailer, KEIN großer Text-Hook, ~25–30 s
+
+**Titel-Box:** „Der T-Rex frisst deinen Kumpel 🦖“
+
+## Version A (Empfehlung)
+In diesem Spiel schleichst du mit deinen Freunden an einem T-Rex vorbei – und wenn einer zu laut ist, wird er direkt vor euren Augen gefressen!
+Ihr landet zu viert auf einer Dino-Insel und müsst DNA von lebenden Dinosauriern klauen – und die hören sogar euren Voice-Chat.
+Ich bin Deglau und stelle euch jeden Tag neue Spiele vor, also folgt mir doch gerne, um keine mehr zu verpassen.
+Ihr scannt jeden Dino, klaut Eier aus Nestern und rettet euch gegenseitig vor Flugsauriern.
+Am Ende müsst ihr alle lebend durchs Portal raus. Das Spiel heißt Life Origins – setzt es auf die Wunschliste und viel Spaß euch!
+
+## Version B
+Stell dir vor, du klaust mit deinen Freunden Dino-Eier aus einem Nest – und plötzlich greift euch ein Flugsaurier von oben an!
+In diesem Spiel landet ihr zu viert auf einer Insel voller Dinos, und die können euch sehen, riechen und sogar euren Voice-Chat hören.
+Ich bin Deglau und stelle euch jeden Tag neue Spiele vor, also folgt mir doch gerne, um keine mehr zu verpassen.
+Ihr versteckt euch im Gebüsch vor dem T-Rex, scannt die Dinos und klaut ihre DNA – aber wer erwischt wird, ist Futter.
+Das Spiel heißt Life Origins und kommt bald auf Steam – setzt es auf die Wunschliste und viel Spaß euch!
+
+## Bild-Plan
+Hook A: g2 Gebüsch + T-Rex, g4 18–22 T-Rex schnappt Freund · Insel/DNA: Trailer Landekapseln 0:08, DNA-Strahl 0:24 · Voice-Chat: g3 Flucht
+Deglau-Satz: g1 Gruppe Sonnenuntergang · Scannen: g1 4–10 Trike-Scan · Eier: g5 8–14 · Flugsaurier: g5 16–26 · Portal: Trailer · Ende: g4 Dinos
