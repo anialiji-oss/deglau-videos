@@ -37,12 +37,14 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
+- Ancestors: warte auf Deglaus Aufnahme, dann schneiden (Trailer neu laden: Steam 536270, explore/expand/evolve)
 - **Neu ab 03.12.:** jedes Video mit Facecam (siehe STIL.md). **Seit 05.12. KEIN großer Text-Hook mehr** – Anfang normal mit Gameplay. Nur eine Version rendern; Insta kürzt Deglau selbst.
 - **Instagram-Reichweite (03.12.):** Deglaus Reels wurden am PC ohne „Original“ hochgeladen → auf Instagram zugeschnitten (Logo/Titel/Facecam weg, kein Vollbild). Ab jetzt: Zuschneiden → „Original“ (9:16) oder am Handy hochladen. Beste alte Videos evtl. neu hochladen.
 - Facecam weiter testen: Licht (warmweiß vom linken Monitor), Script direkt unter die Kamera, mehr Mimik, aufrecht sitzen.
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 08.12.2026: Ancestors: The Humankind Odyssey – Recherche + Script (videos/ancestors/script.md), an Deglau geschickt, warte auf Aufnahme.
 - 08.12.: Privatjet – 31 Clips + uebersicht da, Script geschrieben (videos/gta6-privatjet/script.md), warten auf Aufnahme. TikTok-Fehler: Jet HAT Advanced-Tracker, kein Laster sondern Van.
 - 08.12.: Download_55 Privatjet (Andys Cellerica-Questreihe, Lucia, Kapitel 3) recherchiert (videos/gta6-privatjet/recherche.md), Auftrag an PowerShell-Claude – warten auf Clips. Kugelsicher (Download_53) wartet auch noch auf Clips.
 - 07.12.: Download_53 „einziges kugelsicheres Auto“ (Gauntlet Hellfire, Biker-Garage Ambrosia) recherchiert (videos/gta6-kugelsicher/recherche.md), Auftrag an PowerShell-Claude – warten auf Clips. Neue Regel: Auto immer direkt zeigen (Showcase, z. B. Beschuss).
