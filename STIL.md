@@ -388,3 +388,6 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - (07.12.) Wenn Deglau über ein Auto redet, muss es **direkt gezeigt** werden – im Clip-Auftrag immer Showcase-Clips, die zeigen,
   was das Auto besonders macht (z. B. kugelsicher → Leute schießen drauf, Scheiben bleiben heil; schnell → Vollgas; Offroad → Gelände).
   Diese Clips kommen in den Hook und immer dann ins Bild, wenn das Auto genannt wird.
+
+## Cam erst nach dem Hook (Deglau 08.12.)
+- Erste ~4–5 s (Hook bis Blitz) NUR Gameplay, danach Facecam einblenden: in edit.json `"facecam": {..., "start": <flash>}`. Gilt ab jetzt für Videos mit Cam.

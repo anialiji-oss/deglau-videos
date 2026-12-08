@@ -1,0 +1,381 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/ancestors/ancestors.mp4",
+ "sources": {
+  "explore": "/home/user/deglau-videos/videos/ancestors/trailer_explore.mp4",
+  "expand": "/home/user/deglau-videos/videos/ancestors/trailer_expand.mp4",
+  "evolve": "/home/user/deglau-videos/videos/ancestors/trailer_evolve.mp4"
+ },
+ "_quellen": "Offizielle Steam-Trailer Explore/Expand/Evolve (App 536270), Interview-Szenen nicht benutzt",
+ "flash": 4.85,
+ "end": 27.8,
+ "title": {
+  "lines": [
+   "Vom Affen",
+   "zum Menschen"
+  ],
+  "emojis": [
+   "🐒",
+   "🔥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "mal",
+   "mal"
+  ],
+  [
+   "aufgründen",
+   "gründen"
+  ],
+  [
+   "Der",
+   "Das"
+  ],
+  [
+   "Spieler",
+   "Spiel"
+  ],
+  [
+   "ist",
+   "heißt"
+  ],
+  [
+   "Ancestor",
+   "Ancestors:"
+  ],
+  [
+   "mal",
+   "markiert"
+  ],
+  [
+   "hier",
+   ""
+  ]
+ ],
+ "caption_colors": {
+  "AFFE": "#FFD000",
+  "MENSCHHEIT": "#FF3B8C",
+  "ESSEN": "#FF3B3B",
+  "WASSER": "#3FC5FF",
+  "SCHLAFEN": "#3FC5FF",
+  "STEINE": "#39FF14",
+  "STÖCKE": "#39FF14",
+  "FAMILIE": "#FF3B8C",
+  "BABYS": "#FF3B8C",
+  "ANCESTORS": "#FFD000",
+  "STEAM": "#3FC5FF",
+  "AFFENFREUNDE": "#FFD000",
+  "DEGLAU": "#FFD000"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   23.4
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/ancestors/ov/st_essen_r.mov",
+   "t": [
+    6.5,
+    7.9
+   ],
+   "spin": 0,
+   "size": 620,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/ancestors/ov/st_werkzeug_r.mov",
+   "t": [
+    11.4,
+    12.8
+   ],
+   "spin": 0,
+   "size": 620,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/ancestors/ov/st_familie_r.mov",
+   "t": [
+    14.5,
+    15.9
+   ],
+   "spin": 0,
+   "size": 560,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/ancestors/ov/cta_r.mov",
+   "t": [
+    16.3,
+    19.3
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/ancestors/spiel_kachel.png",
+   "t": [
+    21.0,
+    23.4
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    23.4,
+    24.0
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.5
+   ],
+   "src": [
+    "explore",
+    75.3,
+    null
+   ]
+  },
+  {
+   "t": [
+    1.5,
+    3.0
+   ],
+   "src": [
+    "explore",
+    69.0,
+    null
+   ],
+   "cx": 0.55
+  },
+  {
+   "t": [
+    3.0,
+    4.85
+   ],
+   "src": [
+    "evolve",
+    113,
+    null
+   ],
+   "cx": 0.55
+  },
+  {
+   "t": [
+    4.85,
+    6.3
+   ],
+   "src": [
+    "explore",
+    61,
+    null
+   ]
+  },
+  {
+   "t": [
+    6.3,
+    7.5
+   ],
+   "src": [
+    "explore",
+    128.0,
+    null
+   ],
+   "cx": 0.6
+  },
+  {
+   "t": [
+    7.5,
+    8.4
+   ],
+   "src": [
+    "explore",
+    141,
+    null
+   ]
+  },
+  {
+   "t": [
+    8.4,
+    9.4
+   ],
+   "src": [
+    "explore",
+    133.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    9.4,
+    10.5
+   ],
+   "src": [
+    "expand",
+    133,
+    null
+   ]
+  },
+  {
+   "t": [
+    10.5,
+    11.8
+   ],
+   "src": [
+    "evolve",
+    84,
+    null
+   ]
+  },
+  {
+   "t": [
+    11.8,
+    13.1
+   ],
+   "src": [
+    "evolve",
+    43.5,
+    null
+   ],
+   "cx": 0.45
+  },
+  {
+   "t": [
+    13.1,
+    14.5
+   ],
+   "src": [
+    "evolve",
+    93.0,
+    null
+   ],
+   "cx": 0.6
+  },
+  {
+   "t": [
+    14.5,
+    16.1
+   ],
+   "src": [
+    "evolve",
+    97,
+    null
+   ],
+   "cx": 0.5
+  },
+  {
+   "t": [
+    16.1,
+    18.0
+   ],
+   "src": [
+    "expand",
+    34.5,
+    null
+   ],
+   "cx": 0.45
+  },
+  {
+   "t": [
+    18.0,
+    20.4
+   ],
+   "src": [
+    "explore",
+    144,
+    null
+   ]
+  },
+  {
+   "t": [
+    20.4,
+    22.0
+   ],
+   "src": [
+    "evolve",
+    147.5,
+    null
+   ],
+   "cx": 0.6
+  },
+  {
+   "t": [
+    22.0,
+    23.6
+   ],
+   "src": [
+    "evolve",
+    153.5,
+    null
+   ],
+   "cx": 0.45
+  },
+  {
+   "t": [
+    23.6,
+    25.3
+   ],
+   "src": [
+    "explore",
+    63.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    25.3,
+    26.5
+   ],
+   "src": [
+    "expand",
+    36,
+    null
+   ],
+   "cx": 0.5
+  },
+  {
+   "t": [
+    26.5,
+    27.8
+   ],
+   "src": [
+    "evolve",
+    176.3,
+    null
+   ],
+   "cx": 0.4
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "start": 4.85,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ }
+}

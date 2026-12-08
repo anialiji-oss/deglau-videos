@@ -110,23 +110,27 @@ def main(edit_path):
 
     # Facecam nur solange Deglau redet (Deglau 01.12.): danach wieder volles Gameplay
     FC_END = round((FC.get("until") or (words[-1][1] + 0.4)) * FPS) / FPS if FC else 0.0
+    # Cam erst ab "start" (Deglau 08.12.: erste Sekunden nur Gameplay, dann Cam einblenden – z. B. "start": flash)
+    FC_START = round(FC.get("start", 0) * FPS) / FPS if FC else 0.0
+    def cam_on(t):   # auf Frames gerundet vergleichen (sonst kippt z. B. 4.85 -> 4.8667)
+        return bool(FC) and round(FC_START * FPS) <= round(t * FPS) < round(FC_END * FPS)
 
     # ---- 1) Segmente einzeln rendern (9:16, exakte Länge) ----
     seg_files = []
     segs = [dict(sg) for sg in E["segments"]]
-    if FC:   # Segment, das über FC_END läuft, in zwei Teile schneiden
+    for CUT in ([FC_START, FC_END] if FC else []):   # Segment, das über FC_START/FC_END läuft, in zwei Teile schneiden
         out = []
         for i, sg in enumerate(segs):
             t0, t1 = sg["t"]
             if i + 1 < len(segs): t1 = segs[i + 1]["t"][0]
-            if t0 < FC_END < t1 - 0.05 and not sg["src"][2]:
-                a = dict(sg); a["t"] = [t0, FC_END]
-                b = dict(sg); b["t"] = [FC_END, sg["t"][1]]; b["src"] = [sg["src"][0], sg["src"][1] + (FC_END - t0), None]
+            if t0 + 0.05 < CUT < t1 - 0.05 and not sg["src"][2]:
+                a = dict(sg); a["t"] = [t0, CUT]
+                b = dict(sg); b["t"] = [CUT, sg["t"][1]]; b["src"] = [sg["src"][0], sg["src"][1] + (CUT - t0), None]
                 out += [a, b]
             else:
                 out.append(sg)
         segs = out
-    split_i = None
+    split_i = None; pre_i = None
     for i, sg in enumerate(segs):
         t0, t1 = sg["t"]
         if i + 1 < len(segs):
@@ -135,8 +139,9 @@ def main(edit_path):
             t1 = max(t1, END)
         out_d = t1 - t0
         nfr = round(t1 * FPS) - round(t0 * FPS)
-        GH = (H - FH) if (FC and t0 < FC_END - 1e-6) else H     # Gameplay-Höhe dieses Segments
-        if FC and split_i is None and GH == H: split_i = i
+        GH = (H - FH) if cam_on(t0) else H     # Gameplay-Höhe dieses Segments
+        if FC and pre_i is None and round(t0 * FPS) >= round(FC_START * FPS): pre_i = i
+        if FC and split_i is None and round(t0 * FPS) >= round(FC_END * FPS): split_i = i
         ss, se = sg["src"][1], sg["src"][2]
         speed = (se - ss) / out_d if se else 1.0
         # Auto-Videos (Deglau 06.12.): Auto groß + mittig -> "zoom" (z. B. 1.35) und "cy" (0 = oben, 1 = unten) pro Segment
@@ -170,7 +175,8 @@ def main(edit_path):
         run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", out])
         return out
     if FC and split_i is None: split_i = len(seg_files)
-    base_v = concat(seg_files[:split_i] if FC else seg_files, os.path.join(tmp, "base.mp4"))
+    if FC and pre_i is None: pre_i = split_i
+    base_v = concat(seg_files[pre_i:split_i] if FC else seg_files, os.path.join(tmp, "base.mp4"))
     if FC:
         cam = p(FC["src"], base)
         off = FC.get("offset")
@@ -182,7 +188,7 @@ def main(edit_path):
                  "curves=master='0/0 0.25/0.2 0.75/0.82 1/1',split[x][y];[y]bilateral=sigmaS=6:sigmaR=0.06[sm];"
                  "[x][sm]blend=all_mode=normal:all_opacity=0.55,unsharp=5:5:0.4,vignette=PI/6,") if FC.get("grade", True) else ""
         mirror = "hflip," if FC.get("mirror") else ""
-        ss = max(0.0, off); pad = max(0.0, -off)
+        ss = max(0.0, off + FC_START); pad = max(0.0, -(off + FC_START))
         fcv = os.path.join(tmp, "facecam.mp4")
         run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ss:.3f}", "-i", cam, "-i", base_v, "-filter_complex",
              f"[0:v]fps={FPS},setpts=PTS-STARTPTS,tpad=start_duration={pad:.3f}:start_mode=clone:stop_mode=clone:stop_duration=600,"
@@ -190,11 +196,14 @@ def main(edit_path):
              f"[1:v]setsar=1[gp];[fc][gp]vstack=shortest=1,drawbox=x=0:y={FH-4}:w={W}:h=8:color=0xFFD000:t=fill,format=yuv420p[o]",
              "-map", "[o]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", fcv])
         base_v = fcv
-        if split_i < len(seg_files):   # danach volles Gameplay ohne Kamera
-            rest = concat(seg_files[split_i:], os.path.join(tmp, "rest.mp4"))
-            full = os.path.join(tmp, "full.mp4")
-            run(["ffmpeg", "-v", "error", "-y", "-i", fcv, "-i", rest, "-filter_complex",
-                 "[0:v]setsar=1[a];[1:v]setsar=1[b];[a][b]concat=n=2:v=1:a=0,format=yuv420p[o]", "-map", "[o]",
+        parts = ([concat(seg_files[:pre_i], os.path.join(tmp, "pre.mp4"))] if pre_i > 0 else []) + [fcv] + \
+                ([concat(seg_files[split_i:], os.path.join(tmp, "rest.mp4"))] if split_i < len(seg_files) else [])
+        if len(parts) > 1:   # vorher/nachher volles Gameplay ohne Kamera
+            full = os.path.join(tmp, "full.mp4"); n = len(parts)
+            ins = sum([["-i", x] for x in parts], [])
+            run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex",
+                 "".join(f"[{k}:v]setsar=1[p{k}];" for k in range(n)) + "".join(f"[p{k}]" for k in range(n)) +
+                 f"concat=n={n}:v=1:a=0,format=yuv420p[o]", "-map", "[o]",
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", full])
             base_v = full
 
@@ -227,9 +236,9 @@ def main(edit_path):
          f"{dark}[g0];"
          f"color=white:s={W}x{H}:d=0.5,format=rgba,fade=out:st=0.05:d=0.45:alpha=1,setpts=PTS+{FLASH}/TB[fl];"
          f"[g0][fl]overlay=eof_action=pass[g1];"
-         + (f"[1:v]split[l1][l2];[l1]scale=150:-1[lga];[l2]scale=175:-1[lgb];[g1][lga]overlay=x=W-w-28:y=28:enable='lt(t,{FC_END})'[g1b];"
-            f"[g1b][lgb]overlay=x=(W-w)/2+8:y=128:enable='gte(t,{FC_END})'[g2];" if FC else f"[1:v]scale=175:-1[lg];[g1][lg]overlay=x=(W-w)/2+8:y=128[g2];") +
-         f"[2:v]format=rgba[tt];[g2][tt]overlay=x=(W-w)/2:y={292 + (FH + 20 if FC else 0) - (292 if FC else 0)}:enable='lt(t,{FLASH})'[g3]")
+         + (f"[1:v]split[l1][l2];[l1]scale=150:-1[lga];[l2]scale=175:-1[lgb];[g1][lga]overlay=x=W-w-28:y=28:enable='gte(t,{FC_START})*lt(t,{FC_END})'[g1b];"
+            f"[g1b][lgb]overlay=x=(W-w)/2+8:y=128:enable='1-gte(t,{FC_START})*lt(t,{FC_END})'[g2];" if FC else f"[1:v]scale=175:-1[lg];[g1][lg]overlay=x=(W-w)/2+8:y=128[g2];") +
+         f"[2:v]format=rgba[tt];[g2][tt]overlay=x=(W-w)/2:y={(FH + 20) if (FC and FC_START < 0.01) else 292}:enable='lt(t,{FLASH})'[g3]")
     last = "g3"
     for j, (f, bw) in enumerate(big):
         t0, t1 = bw["t"]; y0 = bw["y"]; idx = 3 + j
@@ -249,7 +258,7 @@ def main(edit_path):
         else:
             pre = f"format=rgba,scale={sz}:-2,rotate=a='{ang}':c=none:ow=iw:oh=ih,fade=in:st={t0}:d=0.06:alpha=1,"
         v += (f";[{idx}:v]{pre}fade=out:st={t1-0.1}:d=0.1:alpha=1[ic{j}];"
-              f"[{last}][ic{j}]overlay=x=(W-w)/2+{ic.get('dx', 0)}:y={int(ic.get('y', 700) + (FH * 0.75 if (FC and t0 < FC_END) else 0))}:enable='between(t,{t0},{t1})'[ik{j}]")
+              f"[{last}][ic{j}]overlay=x=(W-w)/2+{ic.get('dx', 0)}:y={int(ic.get('y', 700) + (FH * 0.75 if cam_on(t0) else 0))}:enable='between(t,{t0},{t1})'[ik{j}]")
         last = f"ik{j}"
     cdir = os.path.join(tmp, "w"); os.makedirs(cdir)
     dt = []
@@ -260,7 +269,7 @@ def main(edit_path):
             fs -= 2
         col = E.get("caption_colors", {}).get(w.strip(".,!?").upper(), "white")   # Schlüsselwörter farbig (z. B. pink)
         dt.append(f"drawtext=fontfile={A}/caption.ttf:textfile={tf}:fontsize={fs}:fontcolor={col}:borderw=7:bordercolor=black:"
-                  f"x=(w-text_w)/2:y=h*{0.72 if FC else 0.57}:enable='gte(t,{s:.3f})*lt(t,{e:.3f})'")
+                  f"x=(w-text_w)/2:y=h*{0.72 if cam_on(s) else 0.57}:enable='gte(t,{s:.3f})*lt(t,{e:.3f})'")
     v += f";[{last}]" + ",".join(dt) + "[vout]"
 
     # ---- 4) Audio ----
