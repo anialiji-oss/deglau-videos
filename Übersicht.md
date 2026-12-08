@@ -11,7 +11,7 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 ## Alle Videos (49, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
-| **gta6-privatjet** |  | – |  |
+| **gta6-privatjet** | GTA 6 – eigener Privatjet (Cellerica Shamal) · Script (08.12.2026) | – | [[videos/gta6-privatjet/script.md|script]] · [[videos/gta6-privatjet/quellen_uebersicht.txt|quellen_uebersicht]] |
 | **gta6-kugelsicher** |  | – |  |
 | **life-origins-v2** | Life Origins · Script (Entwurf, 05.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/life-origins-v2/script.md|script]] · [[videos/life-origins-v2/posts.md|posts]] |
 | **life-origins** | Life Origins · Script (Entwurf, 05.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/life-origins/script.md|script]] · [[videos/life-origins/posts.md|posts]] |

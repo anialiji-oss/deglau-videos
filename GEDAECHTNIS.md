@@ -43,6 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 08.12.: Privatjet – 31 Clips + uebersicht da, Script geschrieben (videos/gta6-privatjet/script.md), warten auf Aufnahme. TikTok-Fehler: Jet HAT Advanced-Tracker, kein Laster sondern Van.
 - 08.12.: Download_55 Privatjet (Andys Cellerica-Questreihe, Lucia, Kapitel 3) recherchiert (videos/gta6-privatjet/recherche.md), Auftrag an PowerShell-Claude – warten auf Clips. Kugelsicher (Download_53) wartet auch noch auf Clips.
 - 07.12.: Download_53 „einziges kugelsicheres Auto“ (Gauntlet Hellfire, Biker-Garage Ambrosia) recherchiert (videos/gta6-kugelsicher/recherche.md), Auftrag an PowerShell-Claude – warten auf Clips. Neue Regel: Auto immer direkt zeigen (Showcase, z. B. Beschuss).
 - 07.12.: Life Origins V2 fertig (videos/life-origins-v2, Script C, 27 s → 28 s, 5 Cam-Takes, Gameplay g1–g10 + Trailer, Remotion-Stempel, Titelbild Flugsaurier mit Kreis). Gameplay ist 21:9 → für Titelbild eigenes Hintergrundbild (scharfer Ausschnitt auf Unschärfe, cover_bg.png).

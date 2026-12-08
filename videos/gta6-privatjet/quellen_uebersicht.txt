@@ -1,0 +1,130 @@
+GTA 6 – PRIVATJET (Cellerica Shamal) – Übersicht   (Stand 08.12.2026)
+=====================================================================
+Alle Clips: 1080p mit Ton, Videos ab 19.11.2026, ohne Facecam/Stream/Kanal-Logo/Controller-Overlay.
+(!) = Hinweis zum Clip lesen.
+
+GEPRÜFTE FAKTEN (am Spielbild abgelesen)
+----------------------------------------
+NAME / MODELL
+- HUD beim Einsteigen: "BUCKINGHAM  CELLERICA SHAMAL"; Kartenlabel: "Cellerica Shamal".
+- Fahrzeugsammlung (frz. UI, Kategorie Ultra-Luxe): "Buckingham Shamal, der Cecilia gehört,
+  der Anführerin der Cellerica-Organisation. Raffiniert und elegant."
+- Kennzeichen am Rumpf: N72483A.
+
+FARBE
+- Metallic hellgrün/salbeigrün mit silbrigem Schimmer, in JEDEM Video gleich.
+  NICHT gold. Im Abendlicht (Spieluhr 17:45) wirkt er olivgold, das ist nur das Licht
+  (Clips 01d/01e). Journalarta ("gold") liegt also falsch.
+
+ORT
+- Gated Wohnanlage mit eigener Privat-Rollbahn NÖRDLICH VON BELVILLE, Leonard County.
+- Torschild an der Einfahrt: "Chateau Cellerica" (Clip 03b).
+- Der Jet steht vor einer Villa mit Hangar-/Garagentor direkt an der Rollbahn (Clips 03d, 02d).
+- Widerspruch aufgelöst: Beide Quellen haben teilweise recht. TikTok ("Villa mit eigener Rollbahn")
+  stimmt. Journalarta ("Flugfeld nördlich Belville") meint dieselbe Stelle, es ist aber kein
+  Flugplatz, sondern eine Villen-Anlage mit Privat-Rollbahn.
+
+QUESTREIHE (nur Lucia)
+Karten-Texte im Spiel (abgelesen):
+- "VISIT ANDY'S NEW HOUSE – Lucia only – Andy needs help delivering product for something
+   called Cellerica. Meet her at her new place."                          (Clip 04a)
+- "DELIVER CELLERICA PRODUCTS – Lucia only – Andy was grateful for the favor, and wants more
+   help with her business."                                                 (Clip 04b)
+- "PAY THE CELLERICA FEE – Lucia only – Pay Andy the initiation fee to join Cellerica via BuckMe."
+   BuckMe-Abbuchung "-$5,000" zu sehen.                                     (Clip 05b)
+- "JOIN THE CELLERICA INITIATION – Lucia only"
+- "RETRIEVE THE CELLERICA VAN – Lucia only"                                 (Clip 05c)
+- "MEET AT THE WAREHOUSE – Lucia only – Cellerica's leader, Cecilia, needs help cleaning up a
+   problem. Meet her at the Paper Boys warehouse."  (= letzte Mission)
+Missionsnamen (Guides + Videotitel, decken sich mit den Karten):
+  1. Climbing the Cellerichain   – Pakete ausliefern (u. a. per Motorrad), 3 Lieferungen
+  2. Pay the Cellerica Fee       – 5.000 $ per BuckMe an Andy
+  3. Peach!                      – Cellerica-Initiation in Belville
+  4. Read the Label              – grünen PAPER-BOYS-VAN von 2 Typen unter einer Highway-Brücke
+                                   holen und zum Lager fahren
+  5. Puff Puff Pass              – letzte Mission, Paper-Boys-Lager, Schießerei.
+                                   Andy "bucked you $10,000" (+10.000 $ im Handy zu sehen)
+- Achtung: Einen "Laster klauen" gibt es NICHT. Gemeint ist der Paper-Boys-VAN (Read the Label).
+  Der Paper-Boys-Van gehört zu "Read the Label", nicht zum Pakete-Ausliefern.
+- Nur Lucia: JA, jede Karte sagt "Lucia only".
+- Kapitel 3: steht nur in Overlays von Creatorn (Matuto "Cap. 3", HarryNinetyFour "Chapter 3",
+  ZeeRAJ "Ch 3"), nicht im Spielbild. Einige YouTube-Titel sagen Kapitel 4 oder 5
+  (Puff Puff Pass). Voraussetzung laut Creator-Overlays: "Mami Knows Best" + "Car Service".
+  -> Kap. 3 ist wahrscheinlich, aber nicht im Spielbild bewiesen.
+
+JASON
+- Nach der Questreihe kann AUCH JASON den Jet nehmen und fliegen (Clip 02c Mr & Mrs Buck;
+  PwrLtu zeigt Jason + Lucia am Jet). Die Quests selbst sind nur für Lucia.
+
+STERNE / PEILSENDER  <-- WICHTIG
+- Keine Sterne beim Abheben von der Rollbahn: in allen Videos bestätigt (Clip 06a, 01b, 01f, 01g).
+- ABER: Fliegt man über den Flughafen VCIA (gesperrter Luftraum), kommen sofort 4 STERNE
+  (Clip 06a: Start ohne Sterne -> Überflug VCIA -> 4 Sterne über Emerald Springs).
+- PEILSENDER: Der Scan (frz. Spiel) zeigt
+     ACCÈS: DÉVERROUILLÉ (unlocked) / SÉCURITÉ: SANS (none) / TRACEUR: AVANCÉ (= ADVANCED)
+  -> "Kein Peilsender" stimmt laut Scan NICHT. Der Jet hat einen ADVANCED-Tracker (Clip 06b).
+  In keinem Video hat der Tracker zu Sternen geführt. Ob er beim eigenen Jet überhaupt
+  etwas bewirkt, zeigt kein Video.
+  (Zum Vergleich: Der normale "Buckingham Shamal" am Flughafen VCIA hat auch Tracker ADVANCED.)
+  -> Formulierung für TikTok: "keine Sterne beim Abheben". NICHT "kein Peilsender".
+
+RESPAWN / SPEICHERN
+- Respawn nach Zerstörung: in KEINEM Video gezeigt (Saintsfan und PuRe GhOsTT crashen, aber
+  ohne Rückkehr zur Villa). Nur Guides sagen "respawnt immer" (Forbes, Journalarta).
+  gtalab nennt es "unverified". -> NICHT bestätigt.
+- Speichern/Neuladen: nur Guide-Tipp (gtalab, Journalarta, NikTek auf X): Wenn der Jet fehlt,
+  als Lucia Andy anrufen, alle Gespräche führen und das Spiel neu starten. Im Video nicht gezeigt.
+  Es gibt keine Meldung "Jet freigeschaltet". Man muss selbst hinfahren.
+- Wartezeiten zwischen Quests: im Video nicht messbar. Guides: Andy ruft "nach einer Weile" an,
+  vor Read the Label meldet sich Cecilia "nach längerer Pause". Bei Stillstand andere Lucia-Missionen machen.
+- Letzte Mission verlieren: In keinem Video scheitert jemand. Normale Mission mit Neustart beim
+  Scheitern, ein endgültiges Verlieren wurde nirgends gezeigt. -> unbestätigt.
+
+LANDEN
+- Der Jet landet problemlos auf anderen Flugplätzen/Landepisten (Mogi landet an "jedem Flughafen",
+  Clips 07a/07b). Journalarta: landen überall außer auf der Militärbasis (nicht geprüft).
+- Kein Innenraum/Kabine gezeigt. Nur Cockpit-Ego-Ansicht (Clip 02e).
+
+CLIPS
+-----
+1 SHOWCASE
+01a_showcase_strandflug_tag_PwrLtu ............ Tiefflug über Strand/Hotels, Tag. BESTER CLIP (russ. HUD, kaum sichtbar)
+01b_showcase_start_rollbahn_stadtflug_Frolickz  Start von der Rollbahn, Flug zur Skyline
+01c_showcase_jet_ueber_stadion_Frolickz ....... Jet über Stadion/Skyline, Tag
+01d_showcase_abendlicht_jet_an_villa_FreshGaming  erst 8 s Karte (Uhr 17:45), dann Jet an der Villa im Abendlicht
+01e_showcase_abendlicht_start_FreshGaming ..... Start Rollbahn bei Abendstimmung, Flug zur Stadt
+01f_showcase_start_rollbahn_RenertPlays ....... Draufsicht auf den Jet, Start, Steigflug
+01g_showcase_start_rollbahn_stadt_Saintsfan ... Start + Flug Richtung Stadt im Gegenlicht (Sonnenuntergang-Look)
+01h_showcase_ueber_wolken_Saintsfan ........... über den Wolken, Sonne
+01i_showcase_nachtstart_AFGuidesHD ............ Nachtstart + Nachtflug über Downtown (Bonus)
+2 EINSTEIGEN / COCKPIT
+02a_einsteigen_treppe_nacht_normale_kleidung_AFGuidesHD  Lucia in rosa Pulli + Jeans, Treppe
+02b_einsteigen_treppe_tag_TheGamingRevolution . Tag, Treppe geht auf, Einsteigen
+02c_einsteigen_JASON_nacht_MrMrsBuck .......... JASON steigt ein (Beweis: Jason darf auch)
+02d_zum_jet_laufen_einsteigen_Incredilags ..... Lucia weißer Overall, Jet von nah, Treppe
+02e_cockpit_Saintsfan ......................... Cockpit-Ansicht (Handy im Bild)
+3 KARTE / ORT
+03a_karte_cellerica_shamal_noerdlich_belville_Khraze  Karte "Cellerica Shamal" nördlich Belville
+03b_torschild_chateau_cellerica_Incredilags ... Torschild "Chateau Cellerica" (Lucia auf Motorrad)
+03c_karte_zoom_Incredilags .................... Karten-Zoom auf den Jet
+03d_anfahrt_villa_rollbahn_Frolickz ........... Karte + Ankunft: Jet vor Villa
+4 START DER QUESTREIHE
+04a_karte_visit_andys_new_house_lucia_only_Khraze  Startkarte, danach Lucia in rotem Overall
+04b_karte_deliver_cellerica_products_MrDalekJD   Karte "Deliver Cellerica Products – Lucia only"
+04c_ankunft_andys_haus_MilSim ................. Lucia (Tanktop + lange Hose) bei Andy
+5 QUESTS
+05a_paket_abholen_motorrad_MilSim ............. Paket holen und per Motorrad ausliefern
+05b_buckme_5000_gebuehr_MrDalekJD ............. BuckMe -5.000 $
+05c_karte_retrieve_cellerica_van_lucia_only_VIStation  Karte "Retrieve the Cellerica Van" (! Lucia kurz im bauchfreien Top)
+05d_van_klauen_kampf_kopytko .................. Typen unter der Brücke verprügeln (Langarm + Jeansshorts)
+05e_paper_boys_van_wegfahren_kopytko .......... Paper-Boys-Van wegfahren
+05f_letzte_mission_warehouse_Incredilags ...... Puff Puff Pass: Ankunft Lager + Schießerei (! oranges, kurzes T-Shirt)
+6 BEWEIS
+06a_start_ohne_sterne_dann_VCIA_4sterne_Frolickz  Start ohne Sterne; nach Überflug VCIA 4 Sterne -> Clip passend schneiden!
+06b_scan_tracker_AVANCE_franzoesisch_TueurDeBikette  (!) Scan zeigt Tracker ADVANCED + Sammlungstext
+7 LANDEN
+07a_landung_flughafen_Mogi .................... Landeanflug + Landung auf einem Flughafen
+07b_landung_landepiste_Mogi ................... Landung auf kleiner Piste
+
+KLEIDUNG: In den gewählten Clips gibt es keinen Bikini/Sport-BH. Ausgeschlossen wurden Fresh Gaming
+(Bikini), RenertPlays-Personenszenen (Sport-BH), Trophy Tom (Bandeau + Logo) und HarryNinetyFour (Logo).
