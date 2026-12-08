@@ -391,3 +391,4 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 
 ## Cam erst nach dem Hook (Deglau 08.12.)
 - Erste ~4–5 s (Hook bis Blitz) NUR Gameplay, danach Facecam einblenden: in edit.json `"facecam": {..., "start": <flash>}`. Gilt ab jetzt für Videos mit Cam.
+- (08.12.) Erster Clip im Hook: RUHIGE Aufnahme, kein wackeliger/schneller Kameraflug – lieber eine Szene mit mehreren Figuren (Deglau).

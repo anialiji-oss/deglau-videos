@@ -43,6 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 08.12.2026: Ancestors V2 – Anfangsclip getauscht (Deglau: Wackel-Schwing-Clip irritiert) → ruhige Gruppen-Aufnahme expand 35,2 (Affe mit Baby + andere). Regel: Hook-Clip ruhig, gern mehrere Figuren.
 - 08.12.2026: Ancestors FERTIG geschnitten (ancestors.mp4, 27,8 s, Aufnahme 1208.mp4 + 5 Cam-Takes). NEU: Cam erst nach dem Hook ("facecam": {"start": flash}) – Deglau: erste ~5 s nur Gameplay, dann Cam einblenden. Trailer-Zeiten IMMER mit exaktem -ss-Einzelbild prüfen (fps-Kontaktbogen war verschoben, Interview-Szenen erwischt). Titelbild Affe evolve 171 s.
 - 08.12.2026: Ancestors: The Humankind Odyssey – Recherche + Script (videos/ancestors/script.md), an Deglau geschickt, warte auf Aufnahme.
 - 08.12.: Privatjet – 31 Clips + uebersicht da, Script geschrieben (videos/gta6-privatjet/script.md), warten auf Aufnahme. TikTok-Fehler: Jet HAT Advanced-Tracker, kein Laster sondern Van.
