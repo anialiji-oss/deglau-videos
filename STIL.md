@@ -393,3 +393,4 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - Erste ~4–5 s (Hook bis Blitz) NUR Gameplay, danach Facecam einblenden: in edit.json `"facecam": {..., "start": <flash>}`. Gilt ab jetzt für Videos mit Cam.
 - (08.12.) Erster Clip im Hook: RUHIGE Aufnahme, kein wackeliger/schneller Kameraflug – lieber eine Szene mit mehreren Figuren (Deglau).
 - (09.12.) **AB JETZT IMMER:** die ersten ~5 Sekunden NUR Gameplay (damit man mehr vom Gameplay sieht), danach Cam. render.py macht das automatisch: Cam ab max(Blitz, 5 s), ohne extra Eintrag in edit.json.
+- (09.12.) Deglau: Gameplay war „zu rangezoomt“. Bei Kino-Trailern mit schwarzen Balken/Untertiteln (rect) IMMER `"wide": 2.2` in edit.json – sonst sieht man nur ~30 % der Bildbreite. Normale 16:9-Clips weiter Standard 1.5.
