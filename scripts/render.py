@@ -111,7 +111,8 @@ def main(edit_path):
     # Facecam nur solange Deglau redet (Deglau 01.12.): danach wieder volles Gameplay
     FC_END = round((FC.get("until") or (words[-1][1] + 0.4)) * FPS) / FPS if FC else 0.0
     # Cam erst ab "start" (Deglau 08.12.: erste Sekunden nur Gameplay, dann Cam einblenden – z. B. "start": flash)
-    FC_START = round(FC.get("start", 0) * FPS) / FPS if FC else 0.0
+    # Standard (Deglau 09.12.: "ab jetzt IMMER"): erste ~5 s nur Gameplay -> Cam ab max(Blitz, 5 s); "start": 0 = Cam von Anfang an
+    FC_START = round(FC.get("start", max(FLASH, 5.0)) * FPS) / FPS if FC else 0.0
     def cam_on(t):   # auf Frames gerundet vergleichen (sonst kippt z. B. 4.85 -> 4.8667)
         return bool(FC) and round(FC_START * FPS) <= round(t * FPS) < round(FC_END * FPS)
 

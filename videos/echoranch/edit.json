@@ -1,0 +1,581 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/echoranch/echoranch.mp4",
+ "sources": {
+  "T": "/home/user/deglau-videos/videos/echoranch/trailer.mp4"
+ },
+ "_quellen": "Offizieller Steam-Trailer (App 5005080), Balken + eingebrannte Untertitel per rect weggeschnitten",
+ "flash": 4.55,
+ "end": 31.8,
+ "title": {
+  "lines": [
+   "Züchte dein",
+   "eigenes Monster"
+  ],
+  "emojis": [
+   "👾",
+   "🔥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "-Tiere",
+   "Tiere"
+  ],
+  [
+   "Ranch",
+   "Ranch"
+  ],
+  [
+   "-Robotern",
+   "Robotern"
+  ],
+  [
+   "aus",
+   "heißt"
+  ],
+  [
+   "Acro",
+   "Echoranch"
+  ],
+  [
+   "Ranch",
+   ""
+  ]
+ ],
+ "caption_colors": {
+  "MUTANTEN": "#FF3B8C",
+  "TIERE": "#FF3B8C",
+  "DNA": "#39FF14",
+  "MONSTER": "#FF3B3B",
+  "ENERGIESCHILD": "#3FC5FF",
+  "KÜRBISSE": "#FF9A1F",
+  "RANCH": "#FFD000",
+  "KILLER": "#FF3B3B",
+  "ROBOTERN": "#FF3B3B",
+  "LOOT": "#FFD000",
+  "ECHORANCH": "#FFD000",
+  "STEAM": "#3FC5FF",
+  "WUNSCHLISTE": "#FFD000",
+  "DEGLAU": "#FFD000"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   28.4
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/echoranch/ov/st_schild_r.mov",
+   "t": [
+    5.2,
+    6.6
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/echoranch/ov/st_drohnen_r.mov",
+   "t": [
+    15.3,
+    16.7
+   ],
+   "spin": 0,
+   "size": 620,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/echoranch/ov/cta_r.mov",
+   "t": [
+    22.8,
+    25.8
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/echoranch/spiel_kachel.png",
+   "t": [
+    27.2,
+    28.4
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    28.4,
+    29.0
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  },
+  {
+   "img": "videos/echoranch/ov/st_wunsch_r.mov",
+   "t": [
+    29.4,
+    30.8
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 300,
+   "sfx": "mouse_click"
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.8
+   ],
+   "src": [
+    "T",
+    53.0,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ],
+   "cx": 0.5
+  },
+  {
+   "t": [
+    1.8,
+    2.6
+   ],
+   "src": [
+    "T",
+    45.1,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ],
+   "cx": 0.5
+  },
+  {
+   "t": [
+    2.6,
+    4.7
+   ],
+   "src": [
+    "T",
+    49.0,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ],
+   "cx": 0.5
+  },
+  {
+   "t": [
+    4.7,
+    5.6
+   ],
+   "src": [
+    "T",
+    13.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    5.6,
+    6.1
+   ],
+   "src": [
+    "T",
+    15.0,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    6.1,
+    7.2
+   ],
+   "src": [
+    "T",
+    18.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    7.2,
+    8.0
+   ],
+   "src": [
+    "T",
+    8.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    8.0,
+    9.3
+   ],
+   "src": [
+    "T",
+    20.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    9.3,
+    10.3
+   ],
+   "src": [
+    "T",
+    46.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    10.3,
+    11.3
+   ],
+   "src": [
+    "T",
+    24.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    11.3,
+    12.7
+   ],
+   "src": [
+    "T",
+    27.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    12.7,
+    13.9
+   ],
+   "src": [
+    "T",
+    30.8,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    13.9,
+    15.2
+   ],
+   "src": [
+    "T",
+    33.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    15.2,
+    16.4
+   ],
+   "src": [
+    "T",
+    40.0,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    16.4,
+    17.8
+   ],
+   "src": [
+    "T",
+    41.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    17.8,
+    19.0
+   ],
+   "src": [
+    "T",
+    34.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    19.0,
+    20.3
+   ],
+   "src": [
+    "T",
+    31.8,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    20.3,
+    21.3
+   ],
+   "src": [
+    "T",
+    54.0,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ],
+   "cx": 0.5
+  },
+  {
+   "t": [
+    21.3,
+    22.4
+   ],
+   "src": [
+    "T",
+    40.2,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    22.4,
+    24.2
+   ],
+   "src": [
+    "T",
+    36.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    24.2,
+    26.0
+   ],
+   "src": [
+    "T",
+    38.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    26.0,
+    26.9
+   ],
+   "src": [
+    "T",
+    48.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    26.9,
+    28.4
+   ],
+   "src": [
+    "T",
+    4.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    28.4,
+    30.2
+   ],
+   "src": [
+    "T",
+    9.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ]
+  },
+  {
+   "t": [
+    30.2,
+    31.8
+   ],
+   "src": [
+    "T",
+    35.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.1185,
+    1,
+    0.66
+   ],
+   "cx": 0.5
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ }
+}

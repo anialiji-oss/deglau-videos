@@ -1,0 +1,44 @@
+[
+ {
+  "s": 0.0,
+  "e": 4.64,
+  "take": "videos/echoranch/cam/facecam_2026-12-09_21-49-19.mp4",
+  "off": 13.57,
+  "r": 0.97
+ },
+ {
+  "s": 4.64,
+  "e": 11.32,
+  "take": "videos/echoranch/cam/facecam_2026-12-09_21-50-19.mp4",
+  "off": 24.23,
+  "r": 0.97
+ },
+ {
+  "s": 11.32,
+  "e": 17.77,
+  "take": "videos/echoranch/cam/facecam_2026-12-09_21-51-11.mp4",
+  "off": 17.17,
+  "r": 0.94
+ },
+ {
+  "s": 17.77,
+  "e": 22.42,
+  "take": "videos/echoranch/cam/facecam_2026-12-09_21-51-55.mp4",
+  "off": 4.72,
+  "r": 0.96
+ },
+ {
+  "s": 22.42,
+  "e": 26.86,
+  "take": "videos/echoranch/cam/facecam_2026-12-09_21-52-16.mp4",
+  "off": -20.49,
+  "r": 0.98
+ },
+ {
+  "s": 26.86,
+  "e": 31.540000000000003,
+  "take": "videos/echoranch/cam/facecam_2026-12-09_21-52-41.mp4",
+  "off": -23.72,
+  "r": 0.91
+ }
+]
