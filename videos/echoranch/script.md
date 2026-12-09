@@ -26,9 +26,12 @@ Und draußen jagst du mutierte Tiere, sammelst ihre Gene und züchtest dir damit
 Das Spiel heißt Echoranch und kommt bald auf Steam,
 also packt es euch auf die Wunschliste, und jetzt viel Spaß euch.
 
-## Hook-Alternativen
-- B: „Stell dir vor, die Welt gehört den Robotern – und du willst einfach nur in Ruhe farmen.“
-- C: „In diesem Spiel musst du eine Farm in einer Welt voller Killer-Roboter aufbauen.“
+## Hook-Alternativen (V2, 09.12. – Deglau: alter Hook nicht krass genug)
+- **A (Empfehlung):** „In diesem Spiel verwandelt ein weißer Nebel alles in Stein – und du musst trotzdem eine Farm aufbauen.“
+- B: „Roboter haben die Erde übernommen – und du bist einer der letzten Farmer.“
+- C: „In diesem Spiel jagst du Mutanten-Tiere, klaust ihre Gene und züchtest dir dein eigenes Monster.“
+- D: „Wenn du in diesem Spiel dein Schild verlässt, jagen dich sofort Killer-Drohnen.“
+(alter Hook: „In diesem Spiel baust du dir eine Farm – aber die Erde wird von Robotern beherrscht.“)
 
 ## Titel-Box
 „Farmen in einer / Roboter-Welt“ 🤖🌽
