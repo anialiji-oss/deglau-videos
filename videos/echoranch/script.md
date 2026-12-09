@@ -4,9 +4,9 @@
 Einzelspieler (kein Koop!), Open-World-Farming + Survival. Kein Preis.
 Trailer: trailer.mp4 (60 s, Steam 257533444) – Bild hat schwarze Balken + eingebrannte Untertitel → beim Schnitt `rect` nutzen.
 
-## Script (~30 s)
+## Script FINAL (~30 s, Hook A – Deglau 09.12.)
 **Hook**
-In diesem Spiel baust du dir eine Farm – aber die Erde wird von Robotern beherrscht.
+In diesem Spiel jagst du Mutanten-Tiere, klaust ihre Gene und züchtest dir dein eigenes Monster.
 
 **Teil 1 – Farm**
 Unter einem Energieschild pflanzt du Kürbisse an, hältst Kühe und Hühner
@@ -20,7 +20,7 @@ also folgt mir doch gerne, um keine mehr zu verpassen.
 **Teil 2 – Draußen**
 Aber sobald du aus dem Schild rausgehst, wird's gefährlich:
 Überall fliegen Roboter-Drohnen, die nach dir suchen – entweder du schleichst vorbei oder du schießt sie ab.
-Und draußen jagst du mutierte Tiere, sammelst ihre Gene und züchtest dir damit deine eigenen Kreaturen.
+Und auf deinen gezüchteten Kreaturen kannst du sogar reiten.
 
 **Outro**
 Das Spiel heißt Echoranch und kommt bald auf Steam,
@@ -34,7 +34,7 @@ also packt es euch auf die Wunschliste, und jetzt viel Spaß euch.
 (alter Hook: „In diesem Spiel baust du dir eine Farm – aber die Erde wird von Robotern beherrscht.“)
 
 ## Titel-Box
-„Farmen in einer / Roboter-Welt“ 🤖🌽
+„Züchte dein / eigenes Monster“ 🧬🐗 (alt: „Farmen in einer / Roboter-Welt“)
 
 ## Szenen-Plan (trailer.mp4, Sekunden)
 - Hook: 8.5 Ranch mit Hühnern, 40.5 Drohne, 2.5 Stall
