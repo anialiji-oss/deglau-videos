@@ -37,12 +37,14 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
+- Dying Light 1+2: warte auf Aufnahme (Trailer neu laden: 239140 cc=AT, 534380)
 - **Neu ab 03.12.:** jedes Video mit Facecam (siehe STIL.md). **Seit 05.12. KEIN großer Text-Hook mehr** – Anfang normal mit Gameplay. Nur eine Version rendern; Insta kürzt Deglau selbst.
 - **Instagram-Reichweite (03.12.):** Deglaus Reels wurden am PC ohne „Original“ hochgeladen → auf Instagram zugeschnitten (Logo/Titel/Facecam weg, kein Vollbild). Ab jetzt: Zuschneiden → „Original“ (9:16) oder am Handy hochladen. Beste alte Videos evtl. neu hochladen.
 - Facecam weiter testen: Licht (warmweiß vom linken Monitor), Script direkt unter die Kamera, mehr Mimik, aufrecht sitzen.
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 10.12.2026: Dying Light 1 + 2 Rabatt-Video (je −90 %: 2,49 € / 5,99 €) – Script mit Deglaus Hook (videos/dying-light/script.md), warte auf Aufnahme. DL1 in DE-Store-API nicht abrufbar → Deglau prüfen lassen.
 - 09.12.2026: Echoranch V2 – weniger Zoom ("wide": 2.2 statt 1.5), Deglau fand Clips zu rangezoomt. Vergleichsbild videos/echoranch/vergleich_zoom.jpg.
 - 09.12.2026: Echoranch FERTIG (echoranch.mp4, 31,8 s, Aufnahme 1209_1.mp4 + 6 Cam-Takes). Trailer rect [0,0.1185,1,0.66] (Balken + Untertitel weg). Hook: Mutanten-Eber 53.0, DNA-Monitor 45.1, Monster in Kapsel 49.0. NEU Regel: Cam IMMER erst ab ~5 s (render.py Standard max(Blitz,5)). Titelbild Kapsel-Monster 49.6 cx .22.
 - 09.12.2026: Echoranch (Steam 5005080, bald verfügbar, Demo kommt) – Recherche + Script (videos/echoranch/script.md), warte auf Aufnahme.

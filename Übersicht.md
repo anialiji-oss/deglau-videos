@@ -8,9 +8,10 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 - [[CLAUDE]] – Ablauf „Mach das Game X“
 - [[referenz/voiceover-beispiele|Voiceover-Beispiele]] – Ton und Aufbau
 
-## Alle Videos (51, neueste oben)
+## Alle Videos (52, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
+| **dying-light** | Dying Light 1 + Dying Light 2 Stay Human – Rabatt-Video (10.12.2026) | – | [[videos/dying-light/script.md|script]] |
 | **echoranch** | Echoranch – Script (Steam, App 5005080) | Titelbild, Beschreibungen, Schnittplan | [[videos/echoranch/script.md|script]] · [[videos/echoranch/posts.md|posts]] |
 | **ancestors** | Ancestors: The Humankind Odyssey – Script (Steam, App 536270) | Titelbild, Beschreibungen, Schnittplan | [[videos/ancestors/script.md|script]] · [[videos/ancestors/posts.md|posts]] |
 | **gta6-privatjet** | GTA 6 – eigener Privatjet (Cellerica Shamal) · Script (08.12.2026) | – | [[videos/gta6-privatjet/script.md|script]] · [[videos/gta6-privatjet/quellen_uebersicht.txt|quellen_uebersicht]] |
