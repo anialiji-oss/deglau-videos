@@ -31,6 +31,13 @@ und das Beste: Ihr könnt alles zu viert im Koop zocken.
 Das Angebot geht aber nicht lange, also holt es euch schnell, markiert eure Freunde,
 und jetzt viel Spaß euch.
 
+## Hook-Alternativen (krasser, 10.12.) – alle Zahlen stimmen (2,49 + 5,99 = 8,48 €)
+- **A (Empfehlung):** „Dieses Zombie-Game hat mal 60 Euro gekostet – und jetzt kriegst du es billiger als einen Döner.“
+- B: „Steam ist komplett durchgedreht: Zwei der besten Zombie-Games zusammen für unter 9 Euro!“
+- C: „Für 2,49 Euro kriegst du gerade eins der besten Zombie-Games überhaupt – kein Witz.“
+- D: „Wenn du dieses Steam-Angebot verpasst, ärgerst du dich das ganze Jahr.“
+(Original Deglau: „Was geht bei Steam ab? Eines der besten Zombie-Games hat gerade 90 % Rabatt!“)
+
 ## Titel-Box
 „Zombie-Hit für / nur 2,49 €“ 🧟💸
 
