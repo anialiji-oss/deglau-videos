@@ -218,6 +218,7 @@ def main(edit_path):
         f = os.path.join(tmp, f"big{j}.png"); word_png(bw["text"], bw.get("color", "white"), bw.get("size", 150), f)
         big.append((f, bw))
     skip = [tuple(bw["hide_captions"]) for bw in E.get("bigwords", []) if "hide_captions" in bw]
+    skip += [tuple(r) for r in E.get("hide_captions", [])]   # z. B. [[0, 3.15]] während Steam-Sale-Intro (Deglau 11.12.)
     caps = build_captions(words, E.get("caption_fixes", []), skip)
 
     # ---- 3) Video-Filter ----

@@ -399,3 +399,4 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - Für Rabatt-Videos: Steam-Logo knallt in die Mitte, drumherum Rabatt-Schilder (-90 %, -80 %, -100 % …), weiße Speed-Lines aus Ecken/Rändern, Hintergrund = unscharfes Gameplay.
 - `python3 scripts/rov.py sale 4.5 videos/<x>/ov/sale_r.mov [sale.json]` (eigene Schilder per json {"badges": [{text,x,y,rot,size,color}]}) → als icon mit size 1080, y 0.
 - Segment darunter mit `"blur": 18` unscharf machen.
+- Während des Sale-Intros keine Wort-Untertitel (`"hide_captions": [[0, <Intro-Ende>]]`), sonst liegen sie auf dem Steam-Logo.
