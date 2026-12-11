@@ -6,6 +6,7 @@ import {Place} from './Place';
 import {Counter} from './Counter';
 import {Cta} from './Cta';
 import {InfoPanel} from './InfoPanel';
+import {SteamSale, steamSaleDefaults} from './SteamSale';
 
 // Deglau-Einblendungen mit Remotion (06.12.2026). Rendern: python3 ../scripts/rov.py ...
 const dur = ({props}: any) => ({durationInFrames: Math.max(1, Math.round(props.dur * 30))});
@@ -24,5 +25,7 @@ export const Root: React.FC = () => (
     <Composition id="InfoPanel" component={InfoPanel} width={900} height={400} fps={30} durationInFrames={180}
       defaultProps={{tag: 'SO GEHT\'S', title: '2 MÖGLICHKEITEN', dur: 6, items: [['Scheibe einschlagen = Alarm', 0.8], ['Schlüsselkloner = keine Polizei', 2.5]] as [string, number][]}}
       calculateMetadata={({props}: any) => ({durationInFrames: Math.round(props.dur * 30), height: 130 + 86 * props.items.length})} />
+    <Composition id="SteamSale" component={SteamSale} width={1080} height={1920} fps={30} durationInFrames={135}
+      defaultProps={steamSaleDefaults} calculateMetadata={dur} />
   </>
 );

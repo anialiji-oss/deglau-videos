@@ -7,6 +7,7 @@ python3 scripts/rov.py counter "$" 0 40650 2.0 out.mov
 python3 scripts/rov.py cta     3.0 out.mov ["FOLG MIR FÜR NEUE GAMES"]
 python3 scripts/rov.py liste   liste.json out.mov            (wie overlays.py liste)
 python3 scripts/rov.py panel   panel.json out.mov            (wie info_panel.py)
+python3 scripts/rov.py sale    4.5 out.mov [sale.json]       (Steam-Logo + Rabatt-Schilder + Speed-Lines, 1080x1920, Deglau 11.12.)
 Ausgabe: .mov mit Alpha (qtrle) -> als "icons" in edit.json. Große Dateien -> Namen auf _r.mov enden lassen (nicht im Repo).
 """
 import json, os, subprocess, sys, tempfile
@@ -18,6 +19,7 @@ elif k == "counter": comp, P, out = "Counter", {"prefix": a[2], "from": float(a[
 elif k == "cta": comp, P, out = "Cta", {"dur": float(a[2]), "line1": a[4] if len(a) > 4 else "FOLG MIR FÜR MEHR GTA 6"}, a[3]
 elif k == "liste": comp, P, out = "StepList", json.load(open(a[2])), a[3]
 elif k == "panel": comp, P, out = "InfoPanel", json.load(open(a[2])), a[3]
+elif k == "sale": comp, P, out = "SteamSale", dict(json.load(open(a[4])) if len(a) > 4 else {}, dur=float(a[2])), a[3]
 else: sys.exit(__doc__)
 pf = os.path.join(tempfile.mkdtemp(), "p.json"); json.dump(P, open(pf, "w"), ensure_ascii=False)
 subprocess.run(["bash", os.path.join(R, "scripts", "remotion_render.sh"), comp, pf, os.path.abspath(out)], check=True)

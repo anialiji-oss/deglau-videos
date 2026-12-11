@@ -166,6 +166,8 @@ def main(edit_path):
             vf = (f"setpts=(PTS-STARTPTS)/{speed:.5f},{pre}"
                   f"crop=trunc(ih*{W}/{GH}/{zoom}/2)*2:trunc(ih/{zoom}/2)*2:(iw-ow)*{cx}:(ih-oh)*{sg.get('cy', 0.5)},"
                   f"scale={W}:{GH}:flags=lanczos,setsar=1,fps={FPS},tpad=stop_mode=clone:stop_duration=2")
+        if sg.get("blur"):   # Hintergrund unscharf + dunkler (z. B. unter dem Steam-Sale-Intro, Deglau 11.12.)
+            vf += f",boxblur={sg['blur']}:2,eq=brightness=-0.08"
         f = os.path.join(tmp, f"seg{i:03d}.mp4")
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(ss), "-i", src[sg["src"][0]], "-an", "-vf", vf,
              "-frames:v", str(nfr), "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", f])

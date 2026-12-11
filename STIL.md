@@ -394,3 +394,8 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - (08.12.) Erster Clip im Hook: RUHIGE Aufnahme, kein wackeliger/schneller Kameraflug – lieber eine Szene mit mehreren Figuren (Deglau).
 - (09.12.) **AB JETZT IMMER:** die ersten ~5 Sekunden NUR Gameplay (damit man mehr vom Gameplay sieht), danach Cam. render.py macht das automatisch: Cam ab max(Blitz, 5 s), ohne extra Eintrag in edit.json.
 - (09.12.) Deglau: Gameplay war „zu rangezoomt“. Bei Kino-Trailern mit schwarzen Balken/Untertiteln (rect) IMMER `"wide": 2.2` in edit.json – sonst sieht man nur ~30 % der Bildbreite. Normale 16:9-Clips weiter Standard 1.5.
+
+## Steam-Sale-Intro (Deglau 11.12., nach Referenz videos/dying-light/ref/)
+- Für Rabatt-Videos: Steam-Logo knallt in die Mitte, drumherum Rabatt-Schilder (-90 %, -80 %, -100 % …), weiße Speed-Lines aus Ecken/Rändern, Hintergrund = unscharfes Gameplay.
+- `python3 scripts/rov.py sale 4.5 videos/<x>/ov/sale_r.mov [sale.json]` (eigene Schilder per json {"badges": [{text,x,y,rot,size,color}]}) → als icon mit size 1080, y 0.
+- Segment darunter mit `"blur": 18` unscharf machen.
