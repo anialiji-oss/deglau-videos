@@ -37,6 +37,7 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
+- **I Am Jesus Christ:** Script V1 geschickt – warte auf Aufnahme (Gratis-Key-Gewinnspiel? nachfragen).
 - **NAKWON:** Script V1 an Deglau geschickt – warte auf Änderungswünsche/Aufnahme.
 - **Neu ab 03.12.:** jedes Video mit Facecam (siehe STIL.md). **Seit 05.12. KEIN großer Text-Hook mehr** – Anfang normal mit Gameplay. Nur eine Version rendern; Insta kürzt Deglau selbst.
 - **Instagram-Reichweite (03.12.):** Deglaus Reels wurden am PC ohne „Original“ hochgeladen → auf Instagram zugeschnitten (Logo/Titel/Facecam weg, kein Vollbild). Ab jetzt: Zuschneiden → „Original“ (9:16) oder am Handy hochladen. Beste alte Videos evtl. neu hochladen.
@@ -44,6 +45,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 11.12.2026: I Am Jesus Christ (Screenshot „Keys“) – Trailer geladen, Script V1 in videos/i-am-jesus-christ/script.md. Warte auf Deglaus OK/Aufnahme.
 - 11.12.2026: NAKWON: Last Paradise (Download_56, Nexon, Beta 10.03.2027) – Trailer geladen (TGA 2026 Full Trailer + Teaser), Script V1 + Szenen-Plan in videos/nakwon/script.md. Warte auf Deglaus OK/Aufnahme.
 - 11.12.2026: Dying Light Titelbild neu im Sale-Stil (Steam-Logo + 5 Rabatt-Schilder + „ZOMBIE-HIT FÜR UNTER 3 EURO?!“), auf Deglaus Wunsch.
 - 11.12.2026: Dying Light 1+2 FERTIG (dying_light.mp4, 31,8 s, Aufnahme 1211_1.mp4 + 6 Cam-Takes). Erstes Video mit Steam-Sale-Intro (0–3,15 s, Untertitel dort ausgeblendet: edit.json "hide_captions"). Deglau hat eigenen Hook gesagt („…kostet unter 3 Euro“). Untertitel-Ende per Nach-Transkription korrigiert („markiert eure Freunde“).
