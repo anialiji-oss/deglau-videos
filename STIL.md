@@ -400,3 +400,4 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - `python3 scripts/rov.py sale 4.5 videos/<x>/ov/sale_r.mov [sale.json]` (eigene Schilder per json {"badges": [{text,x,y,rot,size,color}]}) → als icon mit size 1080, y 0.
 - Segment darunter mit `"blur": 18` unscharf machen.
 - Während des Sale-Intros keine Wort-Untertitel (`"hide_captions": [[0, <Intro-Ende>]]`), sonst liegen sie auf dem Steam-Logo.
+- (11.12.) Titelbild bei Rabatt-Videos: Steam-Logo + Rabatt-Schilder oben (Standbild aus `rov.py sale … ov/sale_cover.json`, nach oben verschoben auf leicht unscharfes Gameplay = cover_bg.png), Text unten. Höchstens ~5 Schilder, sonst zu voll. Beispiel videos/dying-light/.
