@@ -1,0 +1,362 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/i-am-jesus-christ/i_am_jesus_christ.mp4",
+ "sources": {
+  "jc": "/home/user/deglau-videos/videos/i-am-jesus-christ/trailer.mp4"
+ },
+ "_quellen": "Offizieller Steam-Trailer 'I am Jesus Christ Release Trailer 2026' (1198970); Weißblenden/Datum-Tafel nicht benutzt",
+ "flash": 2.95,
+ "end": 33.0,
+ "title": {
+  "lines": [
+   "Du spielst",
+   "Jesus"
+  ],
+  "emojis": [
+   "✝️",
+   "🌊"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "Ego",
+   "Ego-Perspektive"
+  ],
+  [
+   "-Perspektive",
+   ""
+  ],
+  [
+   "haltest",
+   "heilst"
+  ],
+  [
+   "Versuche",
+   "Versuchungen"
+  ]
+ ],
+ "caption_colors": {
+  "JESUS": "#FFD000",
+  "WASSER": "#3FC5FF",
+  "30": "#FFD000",
+  "WUNDER": "#FFD000",
+  "DÄMONEN": "#FF3B3B",
+  "TEUFEL": "#FF3B3B",
+  "JERUSALEM": "#FFD000",
+  "ESEL": "#FFD000",
+  "STEAM": "#3FC5FF",
+  "ANGEBOT": "#FF3B8C",
+  "DEGLAU": "#FFD000",
+  "FREUNDE": "#FFD000",
+  "CHRIST,": "#FFD000"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   27.95
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/i-am-jesus-christ/ov/st_wunder_r.mov",
+   "t": [
+    6.6,
+    8.1
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/i-am-jesus-christ/ov/st_teufel_r.mov",
+   "t": [
+    18.4,
+    19.8
+   ],
+   "spin": 0,
+   "size": 560,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/i-am-jesus-christ/ov/cta_r.mov",
+   "t": [
+    20.3,
+    23.3
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    27.9,
+    28.5
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  },
+  {
+   "img": "videos/i-am-jesus-christ/spiel_kachel.png",
+   "t": [
+    28.6,
+    30.4
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/i-am-jesus-christ/ov/st_preis_r.mov",
+   "t": [
+    28.7,
+    30.4
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 680
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    2.95
+   ],
+   "src": [
+    "jc",
+    26.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    2.95,
+    4.6
+   ],
+   "src": [
+    "jc",
+    13.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    4.6,
+    6.4
+   ],
+   "src": [
+    "jc",
+    15.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    6.4,
+    7.9
+   ],
+   "src": [
+    "jc",
+    25.0,
+    null
+   ],
+   "cx": 0.55
+  },
+  {
+   "t": [
+    7.9,
+    8.8
+   ],
+   "src": [
+    "jc",
+    30.2,
+    null
+   ]
+  },
+  {
+   "t": [
+    8.8,
+    10.7
+   ],
+   "src": [
+    "jc",
+    42.0,
+    null
+   ],
+   "cx": 0.7
+  },
+  {
+   "t": [
+    10.7,
+    12.2
+   ],
+   "src": [
+    "jc",
+    2.5,
+    null
+   ]
+  },
+  {
+   "t": [
+    12.2,
+    13.6
+   ],
+   "src": [
+    "jc",
+    35.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    13.6,
+    15.7
+   ],
+   "src": [
+    "jc",
+    66.0,
+    null
+   ],
+   "cx": 0.58
+  },
+  {
+   "t": [
+    15.7,
+    17.3
+   ],
+   "src": [
+    "jc",
+    38.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    17.3,
+    19.4
+   ],
+   "src": [
+    "jc",
+    44.3,
+    null
+   ]
+  },
+  {
+   "t": [
+    19.4,
+    21.0
+   ],
+   "src": [
+    "jc",
+    50.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    21.0,
+    22.8
+   ],
+   "src": [
+    "jc",
+    62.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    22.8,
+    23.9
+   ],
+   "src": [
+    "jc",
+    22.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    23.9,
+    25.4
+   ],
+   "src": [
+    "jc",
+    84.5,
+    null
+   ],
+   "fit": 1.35
+  },
+  {
+   "t": [
+    25.4,
+    27.0
+   ],
+   "src": [
+    "jc",
+    64.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    27.0,
+    28.9
+   ],
+   "src": [
+    "jc",
+    39.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    28.9,
+    30.4
+   ],
+   "src": [
+    "jc",
+    28.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    30.4,
+    33.0
+   ],
+   "src": [
+    "jc",
+    86.0,
+    null
+   ],
+   "fit": 1.35
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false,
+  "until": 26.28
+ }
+}

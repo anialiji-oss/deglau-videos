@@ -11,7 +11,7 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 ## Alle Videos (54, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
-| **i-am-jesus-christ** | I Am Jesus Christ – Script (Steam, App 1198970) | – | [[videos/i-am-jesus-christ/script.md|script]] |
+| **i-am-jesus-christ** | I Am Jesus Christ – Script (Steam, App 1198970) | Titelbild, Beschreibungen, Schnittplan | [[videos/i-am-jesus-christ/script.md|script]] · [[videos/i-am-jesus-christ/posts.md|posts]] |
 | **nakwon** | NAKWON: Last Paradise – Script (Steam, App 2582960) | – | [[videos/nakwon/script.md|script]] |
 | **dying-light** | Dying Light 1 + Dying Light 2 Stay Human – Rabatt-Video (10.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/dying-light/script.md|script]] · [[videos/dying-light/posts.md|posts]] |
 | **echoranch** | Echoranch – Script (Steam, App 5005080) | Titelbild, Beschreibungen, Schnittplan | [[videos/echoranch/script.md|script]] · [[videos/echoranch/posts.md|posts]] |
