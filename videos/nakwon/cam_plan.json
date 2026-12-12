@@ -1,0 +1,51 @@
+[
+ {
+  "s": 0.0,
+  "e": 4.91,
+  "take": "videos/nakwon/cam/facecam_2026-12-12_20-36-14.mp4",
+  "off": 22.96,
+  "r": 0.99
+ },
+ {
+  "s": 4.91,
+  "e": 9.27,
+  "take": "videos/nakwon/cam/facecam_2026-12-12_20-36-46.mp4",
+  "off": 0.17,
+  "r": 0.99
+ },
+ {
+  "s": 9.27,
+  "e": 16.14,
+  "take": "videos/nakwon/cam/facecam_2026-12-12_20-38-23.mp4",
+  "off": 10.49,
+  "r": 0.95
+ },
+ {
+  "s": 16.14,
+  "e": 25.36,
+  "take": "videos/nakwon/cam/facecam_2026-12-12_20-39-13.mp4",
+  "off": 7.0,
+  "r": 0.96
+ },
+ {
+  "s": 25.36,
+  "e": 31.3,
+  "take": "videos/nakwon/cam/facecam_2026-12-12_20-39-39.mp4",
+  "off": -22.58,
+  "r": 0.93
+ },
+ {
+  "s": 31.3,
+  "e": 36.11,
+  "take": "videos/nakwon/cam/facecam_2026-12-12_20-40-33.mp4",
+  "off": 1.8,
+  "r": 0.98
+ },
+ {
+  "s": 36.11,
+  "e": 42.7,
+  "take": "videos/nakwon/cam/facecam_2026-12-12_20-41-50.mp4",
+  "off": 14.71,
+  "r": 0.96
+ }
+]

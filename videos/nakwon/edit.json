@@ -1,0 +1,650 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/nakwon/nakwon.mp4",
+ "sources": {
+  "nk": "/home/user/deglau-videos/videos/nakwon/trailer_full.mp4"
+ },
+ "_quellen": "Offizieller Steam-Trailer 'NAKWON TGA 2026 Full Trailer' (2582960); eingebrannte Untertitel per rect weg, Text-/Logo-Tafeln nicht benutzt",
+ "flash": 4.75,
+ "end": 42.9,
+ "title": {
+  "lines": [
+   "Zombie-Extraction",
+   "Shooter"
+  ],
+  "emojis": [
+   "🧟",
+   "🔫"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "Diese",
+   "Dieser"
+  ],
+  [
+   "Zombie",
+   "Zombie-Extraction-Shooter"
+  ],
+  [
+   "-Extraction",
+   ""
+  ],
+  [
+   "-Shooter",
+   ""
+  ],
+  [
+   "ARK",
+   "ARC"
+  ],
+  [
+   "an",
+   "an"
+  ],
+  [
+   "gefährliche",
+   "Gefährliche,"
+  ],
+  [
+   "Online",
+   "Online-Spieler,"
+  ],
+  [
+   "-Spieler",
+   ""
+  ],
+  [
+   "an",
+   "am"
+  ],
+  [
+   "ARK",
+   "ARC"
+  ],
+  [
+   "Nackmon",
+   "Nakwon:"
+  ],
+  [
+   "Beta",
+   "Beta-Test,"
+  ],
+  [
+   "Test",
+   ""
+  ]
+ ],
+ "caption_colors": {
+  "ZOMBIE-EXTRACTION-SHOOTER": "#39FF14",
+  "ARC": "#FF3B3B",
+  "RAIDERS": "#FF3B3B",
+  "ZOMBIES": "#39FF14",
+  "ZOMBIES,": "#39FF14",
+  "LOOT": "#FFD000",
+  "TÖTEN,": "#FF3B3B",
+  "FREUNDEN": "#FFD000",
+  "VERRATEN": "#FF3B3B",
+  "DEGLAU": "#FFD000",
+  "NAKWON:": "#39FF14",
+  "10.": "#39FF14",
+  "MÄRZ": "#39FF14",
+  "FREUNDE": "#FFD000"
+ },
+ "bigwords": [],
+ "sfx": [],
+ "icons": [
+  {
+   "img": "videos/nakwon/ov/st_trau_r.mov",
+   "t": [
+    26.3,
+    27.7
+   ],
+   "spin": 0,
+   "size": 620,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/nakwon/ov/cta_r.mov",
+   "t": [
+    32.2,
+    35.2
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/nakwon/spiel_kachel.png",
+   "t": [
+    36.5,
+    38.0
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/nakwon/ov/st_beta_r.mov",
+   "t": [
+    38.0,
+    39.6
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 300,
+   "sfx": "mouse_click"
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.4
+   ],
+   "src": [
+    "nk",
+    36.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    1.4,
+    2.9
+   ],
+   "src": [
+    "nk",
+    49.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    2.9,
+    4.75
+   ],
+   "src": [
+    "nk",
+    60.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    4.75,
+    5.9
+   ],
+   "src": [
+    "nk",
+    35.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    5.9,
+    7.2
+   ],
+   "src": [
+    "nk",
+    53.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    7.2,
+    8.4
+   ],
+   "src": [
+    "nk",
+    61.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    8.4,
+    9.3
+   ],
+   "src": [
+    "nk",
+    56.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    9.3,
+    10.9
+   ],
+   "src": [
+    "nk",
+    72.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    10.9,
+    12.4
+   ],
+   "src": [
+    "nk",
+    47.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    12.4,
+    14.3
+   ],
+   "src": [
+    "nk",
+    14.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    14.3,
+    16.0
+   ],
+   "src": [
+    "nk",
+    17.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    16.0,
+    17.8
+   ],
+   "src": [
+    "nk",
+    54.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    17.8,
+    19.4
+   ],
+   "src": [
+    "nk",
+    41.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    19.4,
+    21.0
+   ],
+   "src": [
+    "nk",
+    44.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    21.0,
+    22.2
+   ],
+   "src": [
+    "nk",
+    82.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    22.2,
+    23.1
+   ],
+   "src": [
+    "nk",
+    57.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    23.1,
+    24.0
+   ],
+   "src": [
+    "nk",
+    34.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    24.0,
+    25.4
+   ],
+   "src": [
+    "nk",
+    20.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    25.4,
+    27.2
+   ],
+   "src": [
+    "nk",
+    27.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    27.2,
+    29.1
+   ],
+   "src": [
+    "nk",
+    45.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    29.1,
+    30.0
+   ],
+   "src": [
+    "nk",
+    28.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    30.0,
+    31.3
+   ],
+   "src": [
+    "nk",
+    62.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    31.3,
+    33.0
+   ],
+   "src": [
+    "nk",
+    74.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    33.0,
+    34.5
+   ],
+   "src": [
+    "nk",
+    10.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    34.5,
+    35.9
+   ],
+   "src": [
+    "nk",
+    22.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    35.9,
+    37.5
+   ],
+   "src": [
+    "nk",
+    76.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    37.5,
+    39.5
+   ],
+   "src": [
+    "nk",
+    15.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    39.5,
+    41.0
+   ],
+   "src": [
+    "nk",
+    83.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  },
+  {
+   "t": [
+    41.0,
+    42.9
+   ],
+   "src": [
+    "nk",
+    25.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.86
+   ]
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ }
+}
