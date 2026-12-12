@@ -37,13 +37,13 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- **NAKWON:** Deglau sagt im Hook „spielt in China“ (falsch: Seoul, Südkorea) + „ARC-Raiders-Entwickler arbeiten mit“ (nicht bestätigt) → angeboten, ersten Satz neu aufzunehmen, dann tausche ich ihn.
 - **Neu ab 03.12.:** jedes Video mit Facecam (siehe STIL.md). **Seit 05.12. KEIN großer Text-Hook mehr** – Anfang normal mit Gameplay. Nur eine Version rendern; Insta kürzt Deglau selbst.
 - **Instagram-Reichweite (03.12.):** Deglaus Reels wurden am PC ohne „Original“ hochgeladen → auf Instagram zugeschnitten (Logo/Titel/Facecam weg, kein Vollbild). Ab jetzt: Zuschneiden → „Original“ (9:16) oder am Handy hochladen. Beste alte Videos evtl. neu hochladen.
 - Facecam weiter testen: Licht (warmweiß vom linken Monitor), Script direkt unter die Kamera, mehr Mimik, aufrecht sitzen.
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 12.12.2026: NAKWON V2 auf 1 Minute (Deglau): Gameplay-Montage 42,9–60 s mit Beat. Untertitel „China“ → „Südkorea“ (Ton sagt weiter „China“, Deglau wollte keine Neuaufnahme).
 - 12.12.2026: NAKWON FERTIG (nakwon.mp4, 42,9 s, Aufnahme 1212_5.mp4 + 7 Cam-Takes, frei gesprochen statt Script). Trailer-Untertitel per rect [0,0,1,0.86] weg. Titelbild schreiender Zombie 35.3.
 - 12.12.2026: STALZONE FERTIG (stalzone.mp4, 32,4 s, Aufnahme 1212_4.mp4 + 5 Cam-Takes). Erstes Video mit Free-Game-Intro (0–3,1 s, Plops bei 0,4/0,6/0,8/1,0/1,2 s). Titelbild im Sale-Stil mit FREE-Schildern (ov/free_cover.json, ohne „FREE GAME“-Schild, weil Text „GRATIS“ schon drunter steht).
 - 12.12.2026: STALZONE (gratis Extraction-Shooter, Tschernobyl) – Trailer geladen (Frozen Wind + Gameplay), Script V1, NEU Free-Game-Intro (SteamSale mit FREE-Schildern, start/stagger-Props für Plop pro Schild), Vorschau free_preview.mp4. Warte auf Aufnahme.
