@@ -403,3 +403,4 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - (11.12.) Titelbild bei Rabatt-Videos: Steam-Logo + Rabatt-Schilder oben (Standbild aus `rov.py sale … ov/sale_cover.json`, nach oben verschoben auf leicht unscharfes Gameplay = cover_bg.png), Text unten. Höchstens ~5 Schilder, sonst zu voll. Beispiel videos/dying-light/.
 
 - (11.12.) Fehlt für das Ende ein Cam-Take: `"facecam": {..., "until": <Sekunde>}` → ab da Gameplay im Vollbild bis zum Schluss (Beispiel videos/i-am-jesus-christ/).
+- (12.12.) **Free-Game-Intro** (Deglau): wie Steam-Sale-Intro, aber Schilder FREE / 0 € / -100 % und zuletzt groß FREE GAME; Schilder ploppen nacheinander, **jedes mit `plop`** (sfx genau auf den Pop: Frame start + i*stagger). `rov.py sale <dauer> out.mov free.json` mit {"start":12,"stagger":6,"badges":[…]}. Beispiel videos/stalzone/ov/free.json.

@@ -3,6 +3,7 @@ import {AbsoluteFill, Img, interpolate, random, staticFile, useCurrentFrame, use
 import {FONT, fadeOut, pop} from './common';
 // Steam-Sale-Intro (Deglau 11.12.2026, nach Referenz-TikTok): Steam-Logo knallt in die Mitte,
 // drumherum Rabatt-Schilder, weiße Speed-Lines aus den Ecken/Rändern.
+// start/stagger (Frames): wann das 1. Schild kommt + Abstand – für Plop-Sounds pro Schild (Free-Game-Intro, Deglau 12.12.).
 type Badge = {text: string; x: number; y: number; rot: number; size: number; color: string};
 export const steamSaleDefaults = {
   dur: 4.5,
@@ -28,7 +29,7 @@ const SpeedLines: React.FC<{f: number}> = ({f}) => {
   }
   return <AbsoluteFill style={{overflow: 'hidden'}}>{lines}</AbsoluteFill>;
 };
-export const SteamSale: React.FC<Partial<typeof steamSaleDefaults>> = ({badges = steamSaleDefaults.badges}) => {
+export const SteamSale: React.FC<Partial<typeof steamSaleDefaults> & {start?: number; stagger?: number}> = ({badges = steamSaleDefaults.badges, start = 5, stagger = 3}: Partial<typeof steamSaleDefaults> & {start?: number; stagger?: number}) => {
   const f = useCurrentFrame(); const {fps, durationInFrames} = useVideoConfig();
   const p = pop(f, fps, 0, 15, 210);
   const s = interpolate(p, [0, 1], [2.0, 1]) * (1 + 0.025 * Math.sin(f / 4));
@@ -40,7 +41,7 @@ export const SteamSale: React.FC<Partial<typeof steamSaleDefaults>> = ({badges =
         <Img src={staticFile('steam_logo.png')} style={{width: 600, transform: `scale(${s})`, filter: `blur(${blur}px) drop-shadow(0 0 30px rgba(0,0,0,0.6))`}} />
       </AbsoluteFill>
       {badges.map((b, i) => {
-        const q = pop(f, fps, 5 + i * 3, 8, 240);
+        const q = pop(f, fps, start + i * stagger, 8, 240);
         const bob = Math.sin((f + i * 9) / 7) * 6;
         return (
           <div key={i} style={{position: 'absolute', left: b.x, top: b.y + bob, transform: `translate(-50%,-50%) rotate(${b.rot}deg) scale(${q * b.size})`,
