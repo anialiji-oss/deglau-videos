@@ -11,7 +11,7 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 ## Alle Videos (55, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
-| **stalzone** | STALZONE – Script (Steam, App 1818450) | – | [[videos/stalzone/script.md|script]] |
+| **stalzone** | STALZONE – Script (Steam, App 1818450) | Titelbild, Beschreibungen, Schnittplan | [[videos/stalzone/script.md|script]] · [[videos/stalzone/posts.md|posts]] |
 | **i-am-jesus-christ** | I Am Jesus Christ – Script (Steam, App 1198970) | Titelbild, Beschreibungen, Schnittplan | [[videos/i-am-jesus-christ/script.md|script]] · [[videos/i-am-jesus-christ/posts.md|posts]] |
 | **nakwon** | NAKWON: Last Paradise – Script (Steam, App 2582960) | – | [[videos/nakwon/script.md|script]] |
 | **dying-light** | Dying Light 1 + Dying Light 2 Stay Human – Rabatt-Video (10.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/dying-light/script.md|script]] · [[videos/dying-light/posts.md|posts]] |

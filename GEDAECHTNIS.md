@@ -37,7 +37,6 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- **STALZONE:** Script V1 + Free-Intro-Vorschau geschickt – warte auf Aufnahme.
 - **NAKWON:** Script V1 an Deglau geschickt – warte auf Änderungswünsche/Aufnahme.
 - **Neu ab 03.12.:** jedes Video mit Facecam (siehe STIL.md). **Seit 05.12. KEIN großer Text-Hook mehr** – Anfang normal mit Gameplay. Nur eine Version rendern; Insta kürzt Deglau selbst.
 - **Instagram-Reichweite (03.12.):** Deglaus Reels wurden am PC ohne „Original“ hochgeladen → auf Instagram zugeschnitten (Logo/Titel/Facecam weg, kein Vollbild). Ab jetzt: Zuschneiden → „Original“ (9:16) oder am Handy hochladen. Beste alte Videos evtl. neu hochladen.
@@ -45,6 +44,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 12.12.2026: STALZONE FERTIG (stalzone.mp4, 32,4 s, Aufnahme 1212_4.mp4 + 5 Cam-Takes). Erstes Video mit Free-Game-Intro (0–3,1 s, Plops bei 0,4/0,6/0,8/1,0/1,2 s). Titelbild im Sale-Stil mit FREE-Schildern (ov/free_cover.json, ohne „FREE GAME“-Schild, weil Text „GRATIS“ schon drunter steht).
 - 12.12.2026: STALZONE (gratis Extraction-Shooter, Tschernobyl) – Trailer geladen (Frozen Wind + Gameplay), Script V1, NEU Free-Game-Intro (SteamSale mit FREE-Schildern, start/stagger-Props für Plop pro Schild), Vorschau free_preview.mp4. Warte auf Aufnahme.
 - 11.12.2026: I Am Jesus Christ FERTIG (i_am_jesus_christ.mp4, 33 s, Aufnahme 1211_3.mp4 + 4 Cam-Takes). Für das Ende ab 26,3 s gab es keinen Cam-Take → facecam "until": 26.28, danach Gameplay im Vollbild. Deglau sagt im Video „PlayStation, Xbox und PC“ (nicht von mir geprüft). Doppelt geschickte Dying-Light-Takes (17-42-04/-44) ignoriert. Titelbild: Wasserlauf 28.0, „DU SPIELST JESUS IN DIESEM GAME?!“.
 - 11.12.2026: I Am Jesus Christ (Screenshot „Keys“) – Trailer geladen, Script V1 in videos/i-am-jesus-christ/script.md. Warte auf Deglaus OK/Aufnahme.

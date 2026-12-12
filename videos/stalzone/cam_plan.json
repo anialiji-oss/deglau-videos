@@ -1,0 +1,44 @@
+[
+ {
+  "s": 0.0,
+  "e": 1.08,
+  "take": "videos/stalzone/cam/facecam_2026-12-12_18-02-40.mp4",
+  "off": 0.73,
+  "r": 0.82
+ },
+ {
+  "s": 1.08,
+  "e": 5.16,
+  "take": "videos/stalzone/cam/facecam_2026-12-12_18-02-40.mp4",
+  "off": 0.53,
+  "r": 0.6
+ },
+ {
+  "s": 5.16,
+  "e": 13.57,
+  "take": "videos/stalzone/cam/facecam_2026-12-12_18-04-06.mp4",
+  "off": -0.84,
+  "r": 0.95
+ },
+ {
+  "s": 13.57,
+  "e": 21.22,
+  "take": "videos/stalzone/cam/facecam_2026-12-12_18-05-14.mp4",
+  "off": 21.04,
+  "r": 0.97
+ },
+ {
+  "s": 21.22,
+  "e": 25.64,
+  "take": "videos/stalzone/cam/facecam_2026-12-12_18-05-41.mp4",
+  "off": -20.42,
+  "r": 0.94
+ },
+ {
+  "s": 25.64,
+  "e": 32.12,
+  "take": "videos/stalzone/cam/facecam_2026-12-12_18-06-23.mp4",
+  "off": -11.42,
+  "r": 0.96
+ }
+]

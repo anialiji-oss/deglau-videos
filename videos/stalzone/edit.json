@@ -1,0 +1,408 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/stalzone/stalzone.mp4",
+ "sources": {
+  "fr": "/home/user/deglau-videos/videos/stalzone/trailer_frozen.mp4",
+  "gp": "/home/user/deglau-videos/videos/stalzone/trailer_gameplay.mp4"
+ },
+ "_quellen": "Offizielle Steam-Trailer STALZONE (1818450): 'Frozen Wind trailer', 'Gameplay [EN]'; Text-/Logo-Tafeln nicht benutzt",
+ "flash": 4.7,
+ "end": 32.35,
+ "title": {
+  "lines": [
+   "Gratis Shooter",
+   "in Tschernobyl"
+  ],
+  "emojis": [
+   "☢️",
+   "🔫"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "Extraction",
+   "Extraction-Shooter"
+  ],
+  [
+   "-Shooter",
+   ""
+  ],
+  [
+   "Online",
+   "Online-Spieler,"
+  ],
+  [
+   "-Spieler",
+   ""
+  ],
+  [
+   "beste",
+   "Beste"
+  ],
+  [
+   "Der",
+   "Das"
+  ],
+  [
+   "Spieler",
+   "Spiel heißt"
+  ]
+ ],
+ "caption_colors": {
+  "KOSTENLOS": "#39FF14",
+  "4": "#FFD000",
+  "FREUNDEN": "#FFD000",
+  "TSCHERNOBYL,": "#39FF14",
+  "EINGESCHNEIT": "#3FC5FF",
+  "MONSTER": "#FF3B3B",
+  "ANOMALIEN": "#B44BFF",
+  "LOOT": "#FFD000",
+  "LOOT,": "#FFD000",
+  "STIRBST": "#FF3B3B",
+  "HANDELN.": "#FFD000",
+  "DEGLAU": "#FFD000",
+  "STALZONE": "#39FF14",
+  "STEAM,": "#3FC5FF",
+  "ARBEITSLOSEN": "#FF3B8C",
+  "FREUNDE,": "#FFD000"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   0.05
+  ],
+  [
+   "plop",
+   0.4
+  ],
+  [
+   "plop",
+   0.6
+  ],
+  [
+   "plop",
+   0.8
+  ],
+  [
+   "plop",
+   1.0
+  ],
+  [
+   "plop",
+   1.2
+  ],
+  [
+   "steam_sound",
+   27.74
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/stalzone/ov/free_r.mov",
+   "t": [
+    0.0,
+    3.1
+   ],
+   "spin": 0,
+   "size": 1080,
+   "y": 0
+  },
+  {
+   "img": "videos/stalzone/ov/st_anom_r.mov",
+   "t": [
+    10.0,
+    11.3
+   ],
+   "spin": 0,
+   "size": 620,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/stalzone/ov/st_gear_r.mov",
+   "t": [
+    15.0,
+    16.6
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/stalzone/ov/cta_r.mov",
+   "t": [
+    22.1,
+    25.1
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/stalzone/spiel_kachel.png",
+   "t": [
+    26.0,
+    27.6
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    27.7,
+    28.3
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  },
+  {
+   "img": "videos/stalzone/ov/st_free_r.mov",
+   "t": [
+    28.3,
+    29.7
+   ],
+   "spin": 0,
+   "size": 620,
+   "y": 300,
+   "sfx": "mouse_click"
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    3.1
+   ],
+   "src": [
+    "fr",
+    12.0,
+    null
+   ],
+   "blur": 18
+  },
+  {
+   "t": [
+    3.1,
+    4.7
+   ],
+   "src": [
+    "fr",
+    10.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    4.7,
+    6.4
+   ],
+   "src": [
+    "fr",
+    24.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    6.4,
+    8.1
+   ],
+   "src": [
+    "fr",
+    26.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    8.1,
+    9.9
+   ],
+   "src": [
+    "gp",
+    24.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    9.9,
+    11.0
+   ],
+   "src": [
+    "fr",
+    58.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    11.0,
+    12.3
+   ],
+   "src": [
+    "fr",
+    28.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    12.3,
+    13.6
+   ],
+   "src": [
+    "fr",
+    30.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    13.6,
+    15.2
+   ],
+   "src": [
+    "fr",
+    64.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    15.2,
+    16.6
+   ],
+   "src": [
+    "fr",
+    34.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    16.6,
+    18.5
+   ],
+   "src": [
+    "fr",
+    14.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    18.5,
+    20.0
+   ],
+   "src": [
+    "gp",
+    34.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    20.0,
+    21.2
+   ],
+   "src": [
+    "gp",
+    16.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    21.2,
+    23.2
+   ],
+   "src": [
+    "fr",
+    66.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    23.2,
+    25.6
+   ],
+   "src": [
+    "fr",
+    70.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    25.6,
+    27.6
+   ],
+   "src": [
+    "fr",
+    54.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    27.6,
+    29.6
+   ],
+   "src": [
+    "gp",
+    20.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    29.6,
+    31.0
+   ],
+   "src": [
+    "fr",
+    52.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    31.0,
+    32.35
+   ],
+   "src": [
+    "gp",
+    10.0,
+    null
+   ]
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ },
+ "hide_captions": [
+  [
+   0,
+   3.1
+  ]
+ ]
+}
