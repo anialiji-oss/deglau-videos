@@ -8,9 +8,10 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 - [[CLAUDE]] – Ablauf „Mach das Game X“
 - [[referenz/voiceover-beispiele|Voiceover-Beispiele]] – Ton und Aufbau
 
-## Alle Videos (56, neueste oben)
+## Alle Videos (57, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
+| **wreckreation-2** | Wreckreation 2 – Script (Steam, App 4734020) | – | [[videos/wreckreation-2/script.md|script]] |
 | **besiege-together** | Besiege Together – Script (Steam, App 3352490) | – | [[videos/besiege-together/script.md|script]] |
 | **nakwon** | NAKWON: Last Paradise – Script (Steam, App 2582960) | Titelbild, Beschreibungen, Schnittplan | [[videos/nakwon/script.md|script]] · [[videos/nakwon/posts.md|posts]] |
 | **stalzone** | STALZONE – Script (Steam, App 1818450) | Titelbild, Beschreibungen, Schnittplan | [[videos/stalzone/script.md|script]] · [[videos/stalzone/posts.md|posts]] |
