@@ -37,7 +37,6 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- **Wreckreation 2:** Script V1 geschickt – warte auf Aufnahme.
 - **Besiege Together:** Script V1 geschickt – warte auf Aufnahme.
 - **Neu ab 03.12.:** jedes Video mit Facecam (siehe STIL.md). **Seit 05.12. KEIN großer Text-Hook mehr** – Anfang normal mit Gameplay. Nur eine Version rendern; Insta kürzt Deglau selbst.
 - **Instagram-Reichweite (03.12.):** Deglaus Reels wurden am PC ohne „Original“ hochgeladen → auf Instagram zugeschnitten (Logo/Titel/Facecam weg, kein Vollbild). Ab jetzt: Zuschneiden → „Original“ (9:16) oder am Handy hochladen. Beste alte Videos evtl. neu hochladen.
@@ -45,6 +44,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 14.12.2026: Wreckreation 2 FERTIG (wreckreation_2.mp4, 40 s, Aufnahme 1214_2.mp4 + 7 Cam-Takes). cam_takes fand den Satz 6,9–12,7 s nicht (Take 17-59-12 mit vielen Wiederholungen) → per Hüllkurven-Vergleich von Hand: off 61.94 bzw. 17-59-40 off -9.16, dann cam_takes.build(). Titelbild fliegendes Auto 48.3 cx .3.
 - 14.12.2026: Wreckreation 2 – Trailer geladen, Script V1 (videos/wreckreation-2/script.md), warte auf Aufnahme. Deglau: letztes Insta-Video ging richtig viral → Hashtag-Stil beibehalten (STIL.md).
 - 13.12.2026: Download_57 (GTA 6 DeLorean, Code 1985) geprüft → nicht bestätigt/eher fake, nicht gemacht. Download_58 = Besiege Together (Spiderling, Game Awards) – Trailer geladen, Script V1 in videos/besiege-together/script.md. Warte auf Aufnahme.
 - 12.12.2026: NAKWON V2 auf 1 Minute (Deglau): Gameplay-Montage 42,9–60 s mit Beat. Untertitel „China“ → „Südkorea“ (Ton sagt weiter „China“, Deglau wollte keine Neuaufnahme).

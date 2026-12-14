@@ -1,0 +1,51 @@
+[
+ {
+  "s": 0.0,
+  "e": 6.91,
+  "take": "videos/wreckreation-2/cam/facecam_2026-12-14_17-57-26.mp4",
+  "off": 2.25,
+  "r": 0.9
+ },
+ {
+  "s": 6.91,
+  "e": 12.66,
+  "take": "videos/wreckreation-2/cam/facecam_2026-12-14_17-59-12.mp4",
+  "off": 61.94,
+  "r": 0.98
+ },
+ {
+  "s": 12.66,
+  "e": 17.44,
+  "take": "videos/wreckreation-2/cam/facecam_2026-12-14_17-59-40.mp4",
+  "off": -9.16,
+  "r": 0.96
+ },
+ {
+  "s": 17.44,
+  "e": 22.53,
+  "take": "videos/wreckreation-2/cam/facecam_2026-12-14_18-00-31.mp4",
+  "off": -13.57,
+  "r": 0.98
+ },
+ {
+  "s": 22.53,
+  "e": 27.78,
+  "take": "videos/wreckreation-2/cam/facecam_2026-12-14_18-04-59.mp4",
+  "off": -10.44,
+  "r": 0.98
+ },
+ {
+  "s": 27.78,
+  "e": 34.54,
+  "take": "videos/wreckreation-2/cam/facecam_2026-12-14_18-05-53.mp4",
+  "off": -25.56,
+  "r": 0.83
+ },
+ {
+  "s": 34.54,
+  "e": 39.86,
+  "take": "videos/wreckreation-2/cam/facecam_2026-12-14_18-06-25.mp4",
+  "off": -25.39,
+  "r": 0.98
+ }
+]

@@ -1,0 +1,415 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/wreckreation-2/wreckreation_2.mp4",
+ "sources": {
+  "wr": "/home/user/deglau-videos/videos/wreckreation-2/trailer.mp4"
+ },
+ "_quellen": "Offizieller Steam-Trailer 'Wreckreation 2 Announce Trailer' (4734020); Text-/Logo-Tafeln nicht benutzt",
+ "flash": 6.5,
+ "end": 40.05,
+ "title": {
+  "lines": [
+   "Ramm sie alle",
+   "von der Straße"
+  ],
+  "emojis": [
+   "🏎️",
+   "💥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "erster",
+   "Erster"
+  ],
+  [
+   "ramst",
+   "rammst"
+  ],
+  [
+   "Recreation",
+   "Wreckreation"
+  ]
+ ],
+ "caption_colors": {
+  "ERSTER": "#FFD000",
+  "RAMMEN": "#FF3B3B",
+  "SCHADEN": "#FF3B3B",
+  "KAMPF": "#FF3B3B",
+  "GEGENVERKEHR": "#FF3B3B",
+  "WÄNDE": "#FF3B3B",
+  "LUFT": "#3FC5FF",
+  "UPGRADES": "#FFD000",
+  "DEGLAU": "#FFD000",
+  "AUTO.": "#39FF14",
+  "ABKÜRZUNGEN": "#39FF14",
+  "WRECKREATION": "#FF3B3B",
+  "2": "#FF3B3B",
+  "STEAM": "#3FC5FF",
+  "WUNSCHLISTE": "#39FF14"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   36.66
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/wreckreation-2/ov/st_schaden_r.mov",
+   "t": [
+    5.6,
+    6.9
+   ],
+   "spin": 0,
+   "size": 700,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/wreckreation-2/ov/st_upg_r.mov",
+   "t": [
+    14.4,
+    15.8
+   ],
+   "spin": 0,
+   "size": 560,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/wreckreation-2/ov/cta_r.mov",
+   "t": [
+    18.3,
+    21.3
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/wreckreation-2/spiel_kachel.png",
+   "t": [
+    34.7,
+    36.5
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    36.6,
+    37.2
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  },
+  {
+   "img": "videos/wreckreation-2/ov/st_wunsch_r.mov",
+   "t": [
+    37.4,
+    38.9
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 300,
+   "sfx": "mouse_click"
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    2.2
+   ],
+   "src": [
+    "wr",
+    36.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    2.2,
+    3.9
+   ],
+   "src": [
+    "wr",
+    44.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    3.9,
+    5.3
+   ],
+   "src": [
+    "wr",
+    2.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    5.3,
+    6.5
+   ],
+   "src": [
+    "wr",
+    28.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    6.5,
+    8.0
+   ],
+   "src": [
+    "wr",
+    22.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    8.0,
+    9.5
+   ],
+   "src": [
+    "wr",
+    8.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    9.5,
+    11.3
+   ],
+   "src": [
+    "wr",
+    12.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    11.3,
+    12.7
+   ],
+   "src": [
+    "wr",
+    48.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    12.7,
+    14.3
+   ],
+   "src": [
+    "wr",
+    54.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    14.3,
+    15.6
+   ],
+   "src": [
+    "wr",
+    24.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    15.6,
+    17.4
+   ],
+   "src": [
+    "wr",
+    40.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    17.4,
+    19.2
+   ],
+   "src": [
+    "wr",
+    46.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    19.2,
+    20.9
+   ],
+   "src": [
+    "wr",
+    32.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    20.9,
+    22.4
+   ],
+   "src": [
+    "wr",
+    56.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    22.4,
+    24.0
+   ],
+   "src": [
+    "wr",
+    10.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    24.0,
+    25.4
+   ],
+   "src": [
+    "wr",
+    58.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    25.4,
+    26.8
+   ],
+   "src": [
+    "wr",
+    4.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    26.8,
+    27.7
+   ],
+   "src": [
+    "wr",
+    38.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    27.7,
+    29.4
+   ],
+   "src": [
+    "wr",
+    42.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    29.4,
+    31.0
+   ],
+   "src": [
+    "wr",
+    18.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    31.0,
+    32.6
+   ],
+   "src": [
+    "wr",
+    30.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    32.6,
+    34.3
+   ],
+   "src": [
+    "wr",
+    20.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    34.3,
+    36.6
+   ],
+   "src": [
+    "wr",
+    26.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    36.6,
+    38.2
+   ],
+   "src": [
+    "wr",
+    34.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    38.2,
+    40.05
+   ],
+   "src": [
+    "wr",
+    50.0,
+    null
+   ]
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ }
+}
