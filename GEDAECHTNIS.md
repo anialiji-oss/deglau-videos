@@ -43,6 +43,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 15.12.2026: NEUER Ablauf: Viral-Recherche pro Spiel über PowerShell-Claude (Vorlage referenz/viral-recherche-auftrag.md).
 - 15.12.2026: Besiege Together auf 1 Minute (Deglau): Montage 34,3–60 s mit Beat. Achtung: „BESIEGE“-Logo im Trailer schon ab ~82,8 s.
 - 15.12.2026: Besiege Together FERTIG (besiege_together.mp4, 34,3 s, Aufnahme 1215_2.mp4 + 7 Cam-Takes). Trailer-Hinweis „pre-alpha“ unten per rect [0,0,1,0.93] weg. Untertitel „der Glonteller … formen“ → „Deglau und stelle … vor,“. Titelbild Kanonen-Salve 62.6.
 - 14.12.2026: Wreckreation 2 FERTIG (wreckreation_2.mp4, 40 s, Aufnahme 1214_2.mp4 + 7 Cam-Takes). cam_takes fand den Satz 6,9–12,7 s nicht (Take 17-59-12 mit vielen Wiederholungen) → per Hüllkurven-Vergleich von Hand: off 61.94 bzw. 17-59-40 off -9.16, dann cam_takes.build(). Titelbild fliegendes Auto 48.3 cx .3.
