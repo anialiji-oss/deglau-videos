@@ -1,4 +1,4 @@
-# Clear the Snow – Script V1 (nach Viral-Analyse)
+# Clear the Snow – Script V2 (nach Viral-Analyse)
 
 **Fakten (Steam, 15.12.2026):** App 3601810, Garden of Dreams, erschienen 30. Nov. 2026, **6,79 €** (kein Rabatt, **keine Demo mehr**). Koop mit bis zu 4 Leuten (online) + Einzelspieler.
 Trailer: trailer_release.mp4 (78 s, neuester), trailer_alt.mp4 (66 s). Nicht im Repo, neu laden über die Steam-API.
@@ -7,12 +7,13 @@ Trailer: trailer_release.mp4 (78 s, neuester), trailer_alt.mp4 (66 s). Nicht im 
 - Freunde schon im Hook-Satz (13 von 16 Top-Videos), Job + „aber“-Konflikt
 - Chaos-Szene als erstes Bild, Name eher spät, Länge ~30 s
 - CTA „Schick das deinem Freund …“ (Platz 1, 2, 14)
-- NICHT übernommen: Pinkel-/Gelber-Schnee-Gag (in keinem offiziellen Trailer zu sehen), „gratis/Demo“ (gibt's nicht mehr)
+- Gelber-Schnee-Gag (V2, Deglau: auch ohne passendes Bild) → als Satz bei der Schneeballschlacht, Bild = Schneeballschlacht
+- NICHT übernommen: „gratis/Demo“ (gibt's nicht mehr)
 
 ## Script (~30 s)
 **Hook:** Du und deine Freunde gründet eine Schneeräum-Firma – und keiner von euch arbeitet.
 
-**Features 1:** Statt zu schippen, rutscht ihr mit der Schaufel den Berg runter, macht Rennen und Schneeballschlachten.
+**Features 1:** Statt zu schippen, rutscht ihr mit der Schaufel den Berg runter, macht Rennen und Schneeballschlachten. Kleiner Tipp: Gelbe Schneebälle machen mehr Schaden – fragt nicht, warum.
 
 **Deglau:** Ich bin Deglau, ich zeig euch jeden Tag neue Games, und das hier heißt Clear the Snow.
 
