@@ -29,6 +29,9 @@ Trailer: trailer_release.mp4 (78 s, neuester), trailer_alt.mp4 (66 s). Nicht im 
 - Bulldozer jagt Freunde: alt 25–26 · Hockey: alt 37–43, release 73 · Schneemänner: alt 44–47
 - Logo-Endkarten meiden: release ab 75, alt ab 61
 
+## Einblendungen (Deglau, 15.12.)
+- Name kommt NICHT im Hook → bei „Gibt's auf Steam“ im Outro **Spiel-Kachel** (`spiel_kachel.png`, spin 0, mouse_click) einblenden, damit man den Namen sieht. Dazu wie immer drehendes Steam-Logo + steam_sound bei „Steam“.
+
 ## Titel-Box
 SCHNEERÄUM-FIRMA MIT FREUNDEN ⛄🚜
 

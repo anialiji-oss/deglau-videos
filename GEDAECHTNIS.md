@@ -45,7 +45,7 @@
 
 ## Verlauf (neueste oben)
 - 15.12.2026: Clear the Snow (6,79 €, Koop bis 4) – Trailer geladen, Viral-Recherche-Auftrag an Deglau geschickt (erstes Mal).
-- 15.12.2026: Clear the Snow – viral_analyse.txt (16 Shorts) ausgewertet, Script V1 geschrieben (Hook „Freunde gründen Schneeräum-Firma, keiner arbeitet“, CTA „Schick das dem Freund …“). „gratis“ weggelassen (keine Demo mehr). V2: Gelber-Schnee-Gag rein (Deglau: auch ohne Bild okay).
+- 15.12.2026: Clear the Snow – viral_analyse.txt (16 Shorts) ausgewertet, Script V1 geschrieben (Hook „Freunde gründen Schneeräum-Firma, keiner arbeitet“, CTA „Schick das dem Freund …“). „gratis“ weggelassen (keine Demo mehr). V2: Gelber-Schnee-Gag rein (Deglau: auch ohne Bild okay). Spiel-Kachel bei „Gibt's auf Steam“ im Outro einblenden (Name nicht im Hook).
 - 15.12.2026: NEUER Ablauf: Viral-Recherche pro Spiel über PowerShell-Claude (Vorlage referenz/viral-recherche-auftrag.md).
 - 15.12.2026: Besiege Together auf 1 Minute (Deglau): Montage 34,3–60 s mit Beat. Achtung: „BESIEGE“-Logo im Trailer schon ab ~82,8 s.
 - 15.12.2026: Besiege Together FERTIG (besiege_together.mp4, 34,3 s, Aufnahme 1215_2.mp4 + 7 Cam-Takes). Trailer-Hinweis „pre-alpha“ unten per rect [0,0,1,0.93] weg. Untertitel „der Glonteller … formen“ → „Deglau und stelle … vor,“. Titelbild Kanonen-Salve 62.6.
