@@ -1,0 +1,521 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/besiege-together/besiege_together.mp4",
+ "sources": {
+  "bt": "/home/user/deglau-videos/videos/besiege-together/trailer.mp4"
+ },
+ "_quellen": "Offizieller Steam-Trailer 'Reveal Trailer' (3352490); Studio-Logo/Titel-Tafel nicht benutzt",
+ "flash": 3.9,
+ "end": 34.3,
+ "title": {
+  "lines": [
+   "Baut eure eigene",
+   "Kriegsmaschine"
+  ],
+  "emojis": [
+   "🏰",
+   "💥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "Koop",
+   "Koop-Game"
+  ],
+  [
+   "-Game",
+   ""
+  ],
+  [
+   "eins",
+   "einzeln"
+  ],
+  [
+   "in",
+   ""
+  ],
+  [
+   "eine",
+   "eine."
+  ],
+  [
+   "der",
+   "der"
+  ],
+  [
+   "der",
+   "Deglau"
+  ],
+  [
+   "Glonteller",
+   "und stelle"
+  ],
+  [
+   "formen",
+   "vor,"
+  ]
+ ],
+ "caption_colors": {
+  "KOOP-GAME": "#39FF14",
+  "KRIEGSMASCHINEN": "#FFD000",
+  "BURGEN": "#FF3B3B",
+  "PLATT": "#FF3B3B",
+  "KANONEN": "#FF3B3B",
+  "LUFTSCHIFFE.": "#3FC5FF",
+  "FREUNDE": "#FFD000",
+  "RIESIGE": "#FFD000",
+  "ARMEEN": "#FF3B3B",
+  "AUSRÜSTUNG": "#FFD000",
+  "DEGLAU": "#FFD000",
+  "BESIEGE": "#39FF14",
+  "TOGETHER": "#39FF14",
+  "STEAM.": "#3FC5FF",
+  "WUNSCHLISTE,": "#39FF14"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   30.04
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/besiege-together/ov/st_koop_r.mov",
+   "t": [
+    9.2,
+    10.6
+   ],
+   "spin": 0,
+   "size": 460,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/besiege-together/ov/st_ausr_r.mov",
+   "t": [
+    22.4,
+    23.7
+   ],
+   "spin": 0,
+   "size": 740,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/besiege-together/ov/cta_r.mov",
+   "t": [
+    24.6,
+    27.6
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/besiege-together/spiel_kachel.png",
+   "t": [
+    28.4,
+    29.9
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    29.95,
+    30.55
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  },
+  {
+   "img": "videos/besiege-together/ov/st_wunsch_r.mov",
+   "t": [
+    30.8,
+    32.2
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 300,
+   "sfx": "mouse_click"
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.9
+   ],
+   "src": [
+    "bt",
+    18.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    1.9,
+    3.9
+   ],
+   "src": [
+    "bt",
+    80.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    3.9,
+    5.5
+   ],
+   "src": [
+    "bt",
+    30.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    5.5,
+    7.2
+   ],
+   "src": [
+    "bt",
+    26.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    7.2,
+    8.9
+   ],
+   "src": [
+    "bt",
+    44.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    8.9,
+    10.4
+   ],
+   "src": [
+    "bt",
+    52.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    10.4,
+    11.6
+   ],
+   "src": [
+    "bt",
+    54.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    11.6,
+    13.0
+   ],
+   "src": [
+    "bt",
+    60.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    13.0,
+    14.8
+   ],
+   "src": [
+    "bt",
+    36.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    14.8,
+    16.6
+   ],
+   "src": [
+    "bt",
+    62.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    16.6,
+    17.7
+   ],
+   "src": [
+    "bt",
+    40.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    17.7,
+    19.2
+   ],
+   "src": [
+    "bt",
+    72.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    19.2,
+    20.4
+   ],
+   "src": [
+    "bt",
+    48.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    20.4,
+    22.2
+   ],
+   "src": [
+    "bt",
+    42.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    22.2,
+    23.8
+   ],
+   "src": [
+    "bt",
+    16.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    23.8,
+    25.6
+   ],
+   "src": [
+    "bt",
+    64.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    25.6,
+    27.0
+   ],
+   "src": [
+    "bt",
+    68.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    27.0,
+    28.2
+   ],
+   "src": [
+    "bt",
+    74.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    28.2,
+    30.1
+   ],
+   "src": [
+    "bt",
+    76.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    30.1,
+    32.0
+   ],
+   "src": [
+    "bt",
+    78.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  },
+  {
+   "t": [
+    32.0,
+    34.3
+   ],
+   "src": [
+    "bt",
+    56.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.93
+   ]
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ }
+}
