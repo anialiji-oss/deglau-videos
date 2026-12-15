@@ -2,7 +2,7 @@
 
 ## TikTok
 Du und deine Freunde gründet eine Schneeräum-Firma – und keiner arbeitet ⛄🚜 Wer aus deiner Gruppe würde nur Schneebälle werfen? 👇
-#clearthesnow #coopgames #simulatorgames #gaming #whattoplay #newgames #steam #fyp #deglaugaming
+#clearthesnow #coopgames #simulatorgames #gaming #whattoplay #newgames #steam #deglaugaming
 
 ## YouTube Shorts
 **Titel:** Eure eigene Schneeräum-Firma mit Freunden ⛄ | Clear the Snow

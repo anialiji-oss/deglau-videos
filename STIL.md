@@ -303,11 +303,12 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - Den echten Betrag aus dem Spiel nehmen (wenn er „18k“ sagt und es 18.750 sind → bis 18.750 zählen).
 
 ## Hashtags: allgemein statt spielspezifisch (Deglau, 28.11.2026)
+- **KEIN #fyp / #foryou / #foryoupage mehr** – auf keiner Plattform (Deglau, 15.12.2026).
 - KEINE Nischen-Hashtags zum Spiel/Thema (z. B. #100000tickets, #rubbellos, #steam-Spielname).
 - Stattdessen allgemeine, große Hashtags, z. B.:
-  `#indiegame #gaming #newgames #whattoplay #steam #gamer #pcgaming #fyp #deglaugaming`
+  `#indiegame #gaming #newgames #whattoplay #steam #gamer #pcgaming #deglaugaming`
 - Auch erlaubt (allgemeine Plattform-/Genre-Tags): #steam #steamgames #pcgames #coop #multiplayer #simulator #horrorgame – je nach Spiel.
-- Bei GTA-Videos bleiben #gta6 #gtavi (das sind selbst große Hashtags), plus #gaming #whattoplay #fyp #deglaugaming.
+- Bei GTA-Videos bleiben #gta6 #gtavi (das sind selbst große Hashtags), plus #gaming #whattoplay #deglaugaming.
 
 ## Folgen-Button-Text (30.11.2026)
 - GTA-Videos: „FOLG MIR FÜR MEHR GTA 6“. Spiele-Videos (Steam/Indie): `python3 scripts/overlays.py cta DAUER out.mov "FOLG MIR FÜR NEUE GAMES"`.

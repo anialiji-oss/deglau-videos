@@ -39,8 +39,8 @@ SCHNEERÄUM-FIRMA MIT FREUNDEN ⛄🚜
 „EURE EIGENE SCHNEERÄUM-FIRMA!“ auf Bulldozer-/Gruppen-Szene
 
 ## Hashtags
-TikTok: #clearthesnow #coopgames #simulatorgames #gaming #whattoplay #newgames #steam #deglaugaming #fyp
-Insta/YT: wie oben ohne #fyp
+TikTok: #clearthesnow #coopgames #simulatorgames #gaming #whattoplay #newgames #steam #deglaugaming
+Insta/YT: gleich (kein #fyp, Deglau 15.12.)
 
 ## Status
 Video fertig (15.12.): clear_the_snow.mp4, 32,4 s, Aufnahme 1215_3.mp4 (frei eingesprochen, Reihenfolge anders als Script).
