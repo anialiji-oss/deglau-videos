@@ -37,12 +37,14 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
+- **Clear the Snow:** warte auf viral_analyse.txt vom PowerShell-Claude → dann Script.
 - **Neu ab 03.12.:** jedes Video mit Facecam (siehe STIL.md). **Seit 05.12. KEIN großer Text-Hook mehr** – Anfang normal mit Gameplay. Nur eine Version rendern; Insta kürzt Deglau selbst.
 - **Instagram-Reichweite (03.12.):** Deglaus Reels wurden am PC ohne „Original“ hochgeladen → auf Instagram zugeschnitten (Logo/Titel/Facecam weg, kein Vollbild). Ab jetzt: Zuschneiden → „Original“ (9:16) oder am Handy hochladen. Beste alte Videos evtl. neu hochladen.
 - Facecam weiter testen: Licht (warmweiß vom linken Monitor), Script direkt unter die Kamera, mehr Mimik, aufrecht sitzen.
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 15.12.2026: Clear the Snow (6,79 €, Koop bis 4) – Trailer geladen, Viral-Recherche-Auftrag an Deglau geschickt (erstes Mal).
 - 15.12.2026: NEUER Ablauf: Viral-Recherche pro Spiel über PowerShell-Claude (Vorlage referenz/viral-recherche-auftrag.md).
 - 15.12.2026: Besiege Together auf 1 Minute (Deglau): Montage 34,3–60 s mit Beat. Achtung: „BESIEGE“-Logo im Trailer schon ab ~82,8 s.
 - 15.12.2026: Besiege Together FERTIG (besiege_together.mp4, 34,3 s, Aufnahme 1215_2.mp4 + 7 Cam-Takes). Trailer-Hinweis „pre-alpha“ unten per rect [0,0,1,0.93] weg. Untertitel „der Glonteller … formen“ → „Deglau und stelle … vor,“. Titelbild Kanonen-Salve 62.6.
