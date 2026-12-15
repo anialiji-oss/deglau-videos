@@ -43,4 +43,4 @@ TikTok: #clearthesnow #coopgames #simulatorgames #gaming #whattoplay #newgames #
 Insta/YT: wie oben ohne #fyp
 
 ## Status
-Script V1 an Deglau geschickt → warte auf Änderungswünsche / Aufnahme + Cam-Take fürs Ende.
+Video fertig (15.12.): clear_the_snow.mp4, 32,4 s, Aufnahme 1215_3.mp4 (frei eingesprochen, Reihenfolge anders als Script).
