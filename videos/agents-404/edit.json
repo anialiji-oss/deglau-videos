@@ -5,7 +5,7 @@
  "sources": {
   "tr": "/home/user/deglau-videos/videos/agents-404/trailer.mp4"
  },
- "_quellen": "Offizieller Steam-Announce-Trailer (4686110); NICHT benutzt: Studio-Logos 5-6.6, Dessous 33-38.4, Hakenkreuz-Flaggen 60.6-62.5, Logo ab 67; Taser-Shot 1.69-2.65 hat Hakenkreuz-Flagge, 3.55-4.82 = Logo",
+ "_quellen": "Offizieller Steam-Announce-Trailer (4686110); NICHT benutzt: Studio-Logos 5-6.6, Dessous 33-38.4, Logo 3.55-4.82, Endkarte ab 66.5. Diktator-/Kim-Parodie (1.69, 61.55) auf Deglaus Wunsch bei 'ziemlich bekannt' (Flaggen = Fantasie-Symbol, kein Hakenkreuz)",
  "flash": 7.35,
  "end": 33.6,
  "title": {
@@ -129,11 +129,11 @@
   {
    "t": [
     1.69,
-    2.65
+    2.4
    ],
    "src": [
     "tr",
-    50.6,
+    11.02,
     null
    ],
    "rect": [
@@ -145,12 +145,46 @@
   },
   {
    "t": [
-    2.65,
+    2.4,
+    3.35
+   ],
+   "src": [
+    "tr",
+    1.69,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    3.35,
+    3.8
+   ],
+   "src": [
+    "tr",
+    61.1,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    3.8,
     4.25
    ],
    "src": [
     "tr",
-    11.02,
+    61.95,
     null
    ],
    "rect": [

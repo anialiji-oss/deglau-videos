@@ -5,7 +5,7 @@ Physikbasierte Koop-Stealth-Komödie in einer Parodie-Welt: Ihr seid unfähige K
 
 **Trailer:** trailer.mp4 (71 s, „Announce Trailer“, einziger). Nicht im Repo, neu laden über die Steam-API.
 - Eingebrannte englische Untertitel unten + Spielernamen → `rect` unten wegschneiden (ca. [0,0,1,0.85]), Titel-Karten („STEP 1…“, „TARGET ESCAPED“) meiden.
-- NICHT benutzen: 0:05–0:06 Studio-Logos, **0:33–0:37 Dessous-Figur** (kein sexualisierter Inhalt), **0:61–0:62 Hakenkreuz-Flaggen im Hintergrund**, ab 0:67 Logo-Endkarte.
+- NICHT benutzen: 0:05–0:06 Studio-Logos, **0:33–0:37 Dessous-Figur** (kein sexualisierter Inhalt), 0:60.6–0:62.5 Diktator-Parodie + Kim-Parodie (Raketen-Raum, 61.1–61.5), Flaggen im Nazi-Stil mit Fantasie-Symbol (kein echtes Hakenkreuz), ab 0:67 Logo-Endkarte.
 - Gut: 0:00–0:01 Boss + Leibwächter-Armee, 0:02 Elektroschock, 0:16 Schuss in Goldraum, 0:18–0:19 Röntgen-Scanner, 0:21–0:23 Armee mit Waffen, 0:26–0:29 Sniper auf Dach („Target escaped“), 0:42–0:43 Küche/Koch, 0:46 Gift ins Essen, 0:49–0:50 „Bon appétit“, 0:55–0:58 „Alle auf den Boden!“ + Ragdoll, 0:63–0:65 Leiche ins Wasser werfen.
 - Script-Hinweis: keine echten Personen nennen, Ziele nur „karikierte Bösewichte“.
 
@@ -43,4 +43,4 @@ DIE DÜMMSTEN AGENTEN DER WELT 🕵️💥
 #agents404 #coopgame #stealthgame #gaming #whattoplay #newgames #steam #deglaugaming
 
 ## Status
-Video fertig (16.12.): agents_404.mp4, 33,6 s, Aufnahme 1216_31.mp4 (leicht frei: „Kopfgeldjäger“, „ziemlich bekannt“), 7 Cam-Takes, alle automatisch zugeordnet. Untertitel-Ausschnitt rect [0,0,1,0.78] (eingebrannte Untertitel bei y≈0.82). ACHTUNG: Taser-Shot 1.69–2.65 hat Hakenkreuz-Flagge, 3.55–4.82 = Logo-Explosion, Endkarte blendet ab 66.5 ein.
+Video fertig (16.12.): agents_404.mp4, 33,6 s, Aufnahme 1216_31.mp4 (leicht frei: „Kopfgeldjäger“, „ziemlich bekannt“), 7 Cam-Takes, alle automatisch zugeordnet. Untertitel-Ausschnitt rect [0,0,1,0.78] (eingebrannte Untertitel bei y≈0.82). V2 (Deglau): bei „ziemlich bekannt aus“ die Parodien zeigen → 1.69 (Diktator + Kim getasert), 61.1 (Raketen-Raum), 61.95 (Diktator getasert). Flaggen = Fantasie-Symbol, kein Hakenkreuz. Trump-Parodie gibt es im aktuellen Trailer NICHT. 3.55–4.82 = Logo-Explosion, Endkarte blendet ab 66.5 ein.
