@@ -8,9 +8,10 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 - [[CLAUDE]] – Ablauf „Mach das Game X“
 - [[referenz/voiceover-beispiele|Voiceover-Beispiele]] – Ton und Aufbau
 
-## Alle Videos (58, neueste oben)
+## Alle Videos (59, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
+| **agents-404** | Agents 404 – Recherche (Steam, App 4686110) | – | [[videos/agents-404/script.md|script]] |
 | **clear-the-snow** | Clear the Snow – Script V2 (nach Viral-Analyse) | Titelbild, Beschreibungen, Schnittplan | [[videos/clear-the-snow/script.md|script]] · [[videos/clear-the-snow/posts.md|posts]] |
 | **besiege-together** | Besiege Together – Script (Steam, App 3352490) | Titelbild, Beschreibungen, Schnittplan | [[videos/besiege-together/script.md|script]] · [[videos/besiege-together/posts.md|posts]] |
 | **wreckreation-2** | Wreckreation 2 – Script (Steam, App 4734020) | Titelbild, Beschreibungen, Schnittplan | [[videos/wreckreation-2/script.md|script]] · [[videos/wreckreation-2/posts.md|posts]] |
