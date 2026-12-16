@@ -37,7 +37,7 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- **Clear the Snow:** Video fertig (32,4 s) → warte auf Deglaus Feedback.
+- **Clear the Snow:** Video fertig (32,4 s) = erster Test der Viral-Recherche-Methode → Deglau schaut, wie es läuft (Aufrufe mit früheren Videos vergleichen). Bis dahin bei neuen Spielen weiter mit Viral-Recherche + viralsten Hooks. Keine Zweit-Accounts, keine Varianten-Tests (Deglau, 16.12.).
 - **Neu ab 03.12.:** jedes Video mit Facecam (siehe STIL.md). **Seit 05.12. KEIN großer Text-Hook mehr** – Anfang normal mit Gameplay. Nur eine Version rendern; Insta kürzt Deglau selbst.
 - **Instagram-Reichweite (03.12.):** Deglaus Reels wurden am PC ohne „Original“ hochgeladen → auf Instagram zugeschnitten (Logo/Titel/Facecam weg, kein Vollbild). Ab jetzt: Zuschneiden → „Original“ (9:16) oder am Handy hochladen. Beste alte Videos evtl. neu hochladen.
 - Facecam weiter testen: Licht (warmweiß vom linken Monitor), Script direkt unter die Kamera, mehr Mimik, aufrecht sitzen.
