@@ -9,5 +9,38 @@ Physikbasierte Koop-Stealth-Komödie in einer Parodie-Welt: Ihr seid unfähige K
 - Gut: 0:00–0:01 Boss + Leibwächter-Armee, 0:02 Elektroschock, 0:16 Schuss in Goldraum, 0:18–0:19 Röntgen-Scanner, 0:21–0:23 Armee mit Waffen, 0:26–0:29 Sniper auf Dach („Target escaped“), 0:42–0:43 Küche/Koch, 0:46 Gift ins Essen, 0:49–0:50 „Bon appétit“, 0:55–0:58 „Alle auf den Boden!“ + Ragdoll, 0:63–0:65 Leiche ins Wasser werfen.
 - Script-Hinweis: keine echten Personen nennen, Ziele nur „karikierte Bösewichte“.
 
+
+**Playtest:** Steam-Seite hat eine Playtest-App (4686130), letzter Steam-Beitrag (~19.11.): Playtest-Server abgeschaltet. Ein neuer Playtest ist auf Steam NICHT bestätigt → nicht „gratis testen“ sagen. Sprachen: Deutsch (Texte), Audio nur Englisch. Spielerzahl steht nicht auf Steam → nicht „zu viert“ sagen.
+
+## Viral-Analyse (16.12., 15 Videos, viral_analyse.txt)
+- 12/14 „schlechteste/dümmste Agenten der Welt“, 10/14 Freunde im 1. Satz, 8/14 Ziele nur ANGEDEUTET („kommen dir bekannt vor“)
+- Name fast immer erst am Ende, „teil/markier deinen Kumpel“ bei den zwei größten Videos, Länge 25–35 s
+- Top-Videos zeigen die alte Trump-Parodie „Ronald Pump“ – im aktuellen Trailer ersetzt durch „Malcolm Glass“ → nur den aktuellen Trailer benutzen, keine echten Personen nennen
+- Bester deutscher Short (Herr Banause, 302k) – dessen Hook NICHT übernehmen, nur das Muster „andeuten“
+
+## Script V1 (~28 s)
+**Hook:** In diesem Spiel sollt ihr mit euren Freunden Ziele ausschalten, die euch irgendwie bekannt vorkommen – blöd nur, dass ihr die schlechtesten Agenten der Welt seid.
+
+**Features 1:** Ihr schleicht euch in eine goldene Villa voller Leibwächter, an Kameras und Röntgen-Scannern vorbei, verkleidet euch als Koch und kippt dem Boss Gift ins Essen.
+
+**Deglau:** Ich bin Deglau und zeig euch jeden Tag neue Games.
+
+**Features 2:** Oder ihr versucht's mit dem Scharfschützengewehr vom Dach – und trefft natürlich daneben. Und wenn's endlich klappt, muss die Leiche auch noch verschwinden.
+
+**Outro:** Das Spiel heißt Agents 404 und kommt auf Steam – ab auf die Wunschliste. Und schick das dem Freund, der euch sofort auffliegen lässt.
+
+## Szenen
+Hook: 0:00–0:01 Boss + Leibwächter ziehen Waffen, 0:21–0:23 Armee · Villa/Kameras/Röntgen: 0:16, 0:20, 0:18–0:19 · Koch: 0:42–0:43 · Gift: 0:46, 0:49–0:50 · Sniper: 0:26–0:29 („TARGET ESCAPED“-Karte meiden) · Leiche: 0:63–0:65 · Chaos: 0:55–0:58
+Spiel-Kachel + Steam-Logo bei „Steam“.
+
+## Titel-Box
+DIE DÜMMSTEN AGENTEN DER WELT 🕵️💥
+
+## Titelbild
+„DIE DÜMMSTEN AGENTEN DER WELT!“ auf Boss mit Leibwächter-Armee (0:01 / 0:21)
+
+## Hashtags
+#agents404 #coopgame #stealthgame #gaming #whattoplay #newgames #steam #deglaugaming
+
 ## Status
-Viral-Recherche-Auftrag an Deglau geschickt (16.12.) → warte auf viral_analyse.txt, dann Script.
+Script V1 an Deglau geschickt (16.12.) → warte auf Feedback / Aufnahme + Cam-Takes.
