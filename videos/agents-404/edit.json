@@ -1,0 +1,601 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/agents-404/agents_404.mp4",
+ "sources": {
+  "tr": "/home/user/deglau-videos/videos/agents-404/trailer.mp4"
+ },
+ "_quellen": "Offizieller Steam-Announce-Trailer (4686110); NICHT benutzt: Studio-Logos 5-6.6, Dessous 33-38.4, Hakenkreuz-Flaggen 60.6-62.5, Logo ab 67; Taser-Shot 1.69-2.65 hat Hakenkreuz-Flagge, 3.55-4.82 = Logo",
+ "flash": 7.35,
+ "end": 33.6,
+ "title": {
+  "lines": [
+   "Die dümmsten Agenten",
+   "der Welt"
+  ],
+  "emojis": [
+   "🕵️",
+   "💥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "goldenen",
+   "goldene"
+  ],
+  [
+   "Söhnkeneskenner",
+   "Röntgen-Scanner."
+  ],
+  [
+   "Kochverkleidende",
+   "Koch verkleidet"
+  ],
+  [
+   "Agent",
+   "Agents"
+  ]
+ ],
+ "caption_colors": {
+  "FREUNDE": "#FFD000",
+  "KOPFGELDJÄGER,": "#FF3B3B",
+  "BEKANNT": "#FFD000",
+  "SCHLECHTESTEN": "#FF3B3B",
+  "AGENTEN": "#FF3B3B",
+  "GOLDENE": "#FFD000",
+  "LEIBWÄCHTER,": "#FF3B3B",
+  "RÖNTGEN-SCANNER.": "#3FC5FF",
+  "KOCH": "#FFD000",
+  "GIFT": "#39FF14",
+  "SCHARFSCHÜTZENGEWEHR": "#FF3B3B",
+  "LEICHE": "#FF3B3B",
+  "DEGLAU": "#FFD000",
+  "AGENTS": "#FFD000",
+  "404": "#FFD000",
+  "STEAM,": "#3FC5FF",
+  "WUNSCHLISTE,": "#39FF14",
+  "AUFFLIEGEN": "#FF3B3B"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   28.32
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/agents-404/ov/cta_r.mov",
+   "t": [
+    24.3,
+    26.3
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/agents-404/spiel_kachel.png",
+   "t": [
+    26.95,
+    28.1
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    28.15,
+    28.75
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  },
+  {
+   "img": "videos/agents-404/ov/st_wunsch_r.mov",
+   "t": [
+    28.85,
+    30.15
+   ],
+   "spin": 0,
+   "size": 740,
+   "y": 300,
+   "sfx": "mouse_click"
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.69
+   ],
+   "src": [
+    "tr",
+    0.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    1.69,
+    2.65
+   ],
+   "src": [
+    "tr",
+    50.6,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    2.65,
+    4.25
+   ],
+   "src": [
+    "tr",
+    11.02,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    4.25,
+    5.5
+   ],
+   "src": [
+    "tr",
+    6.6,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    5.5,
+    7.35
+   ],
+   "src": [
+    "tr",
+    55.1,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    7.35,
+    8.6
+   ],
+   "src": [
+    "tr",
+    47.1,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    8.6,
+    9.64
+   ],
+   "src": [
+    "tr",
+    21.2,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    9.64,
+    10.3
+   ],
+   "src": [
+    "tr",
+    19.98,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    10.3,
+    11.1
+   ],
+   "src": [
+    "tr",
+    18.6,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    11.1,
+    11.86
+   ],
+   "src": [
+    "tr",
+    42.06,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    11.86,
+    12.6
+   ],
+   "src": [
+    "tr",
+    42.85,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    12.6,
+    13.42
+   ],
+   "src": [
+    "tr",
+    39.6,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    13.42,
+    14.57
+   ],
+   "src": [
+    "tr",
+    45.9,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    14.57,
+    15.15
+   ],
+   "src": [
+    "tr",
+    49.5,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    15.15,
+    15.95
+   ],
+   "src": [
+    "tr",
+    26.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    15.95,
+    17.45
+   ],
+   "src": [
+    "tr",
+    26.8,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    17.45,
+    18.95
+   ],
+   "src": [
+    "tr",
+    28.25,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    18.95,
+    20.7
+   ],
+   "src": [
+    "tr",
+    15.55,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    20.7,
+    21.74
+   ],
+   "src": [
+    "tr",
+    62.55,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    21.74,
+    22.2
+   ],
+   "src": [
+    "tr",
+    64.75,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    22.2,
+    24.25
+   ],
+   "src": [
+    "tr",
+    56.9,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    24.25,
+    26.38
+   ],
+   "src": [
+    "tr",
+    7.9,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    26.38,
+    27.0
+   ],
+   "src": [
+    "tr",
+    65.8,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    27.0,
+    28.7
+   ],
+   "src": [
+    "tr",
+    22.05,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    28.7,
+    30.0
+   ],
+   "src": [
+    "tr",
+    58.97,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    30.0,
+    31.27
+   ],
+   "src": [
+    "tr",
+    12.65,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    31.27,
+    32.4
+   ],
+   "src": [
+    "tr",
+    53.85,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    32.4,
+    33.6
+   ],
+   "src": [
+    "tr",
+    24.78,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ }
+}

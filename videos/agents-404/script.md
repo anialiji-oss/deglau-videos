@@ -43,4 +43,4 @@ DIE DÜMMSTEN AGENTEN DER WELT 🕵️💥
 #agents404 #coopgame #stealthgame #gaming #whattoplay #newgames #steam #deglaugaming
 
 ## Status
-Script V1 an Deglau geschickt (16.12.) → warte auf Feedback / Aufnahme + Cam-Takes.
+Video fertig (16.12.): agents_404.mp4, 33,6 s, Aufnahme 1216_31.mp4 (leicht frei: „Kopfgeldjäger“, „ziemlich bekannt“), 7 Cam-Takes, alle automatisch zugeordnet. Untertitel-Ausschnitt rect [0,0,1,0.78] (eingebrannte Untertitel bei y≈0.82). ACHTUNG: Taser-Shot 1.69–2.65 hat Hakenkreuz-Flagge, 3.55–4.82 = Logo-Explosion, Endkarte blendet ab 66.5 ein.
