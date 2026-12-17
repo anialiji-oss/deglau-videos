@@ -46,4 +46,4 @@ RUST + TARKOV + SATISFACTORY?! 🤖🔫
 #ormoddirective #survivalgame #newgame #gaming #whattoplay #newgames #steam #deglaugaming
 
 ## Status
-Script V1 an Deglau geschickt (17.12.) → warte auf Feedback / Aufnahme + Cam-Takes.
+Script V1 von Deglau freigegeben (17.12.) → warte auf Aufnahme + Cam-Takes.
