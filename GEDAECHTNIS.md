@@ -37,7 +37,8 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- **Agents 404:** Video fertig (33,6 s) → warte auf Deglaus Feedback.
+- **ORMOD: Directive:** 4 Trailer geladen, Viral-Recherche-Auftrag geschickt → warte auf viral_analyse.txt, dann Script.
+- **Agents 404:** Video passt laut Deglau. Danach doppelte Clips gefunden → edit.json korrigiert (keine Doppel-Shots mehr, Flur-Shot 38.35–40.4 mit Dessous-Figur raus, dafür Schnurrbart-Gag 2.67), aber NICHT neu gerendert (Deglau hat abgebrochen). Bei Bedarf: `python3 scripts/render.py videos/agents-404/edit.json`.
 - **Clear the Snow:** Video fertig (32,4 s) = erster Test der Viral-Recherche-Methode → Deglau schaut, wie es läuft (Aufrufe mit früheren Videos vergleichen). Bis dahin bei neuen Spielen weiter mit Viral-Recherche + viralsten Hooks. Keine Zweit-Accounts, keine Varianten-Tests (Deglau, 16.12.).
 - **Neu ab 03.12.:** jedes Video mit Facecam (siehe STIL.md). **Seit 05.12. KEIN großer Text-Hook mehr** – Anfang normal mit Gameplay. Nur eine Version rendern; Insta kürzt Deglau selbst.
 - **Instagram-Reichweite (03.12.):** Deglaus Reels wurden am PC ohne „Original“ hochgeladen → auf Instagram zugeschnitten (Logo/Titel/Facecam weg, kein Vollbild). Ab jetzt: Zuschneiden → „Original“ (9:16) oder am Handy hochladen. Beste alte Videos evtl. neu hochladen.
@@ -49,6 +50,7 @@
 - 15.12.2026: Clear the Snow – viral_analyse.txt (16 Shorts) ausgewertet, Script V1 geschrieben (Hook „Freunde gründen Schneeräum-Firma, keiner arbeitet“, CTA „Schick das dem Freund …“). „gratis“ weggelassen (keine Demo mehr). V2: Gelber-Schnee-Gag rein (Deglau: auch ohne Bild okay). Spiel-Kachel bei „Gibt's auf Steam“ im Outro einblenden (Name nicht im Hook).
 - 15.12.2026: Hashtags: KEIN #fyp mehr (Deglau). Clear the Snow geschnitten – Voice 1215_3.mp4 (freestyle: „Ich bin Deglau“ erst nach den Features, Name nur über Spiel-Kachel bei „Steam“), 6 Cam-Takes (2 kamen nach), 32,4 s. Quellen rel=trailer_release, alt=trailer_alt; Szenenwechsel per ffmpeg scene-Detection gesucht (Trailer schneiden schnell). Pinkel-Szene gibt es doch im Release-Trailer (Tankstellen-Dach, rel 9.0–9.8) → bei „keiner arbeitet“. alt-Logo ab 61,2 s. Cover: alt 34.6 (Halle mit Traktoren) „EURE EIGENE SCHNEERÄUM-FIRMA!“.
 - 16.12.2026: Agents 404 (App 4686110, noch nicht erschienen, Koop-Stealth-Komödie) – Trailer geladen, Problem-Szenen notiert (Dessous 0:33–37), Viral-Auftrag geschickt. Analyse (15 Videos) da → Script V1: Ziele andeuten + „schlechteste Agenten der Welt“ + Freunde im 1. Satz. Kein „gratis testen“ (Playtest auf Steam nicht bestätigt), keine echten Personen.
+- 17.12.2026: Regel: nie einen Clip doppelt benutzen (STIL.md). ORMOD: Directive (App 3424730, erscheint 2027, Demo noch nicht da) – 4 Trailer geladen, Viral-Auftrag geschickt.
 - 16.12.2026: Agents 404 geschnitten (1216_31.mp4, 7 Cam-Takes, 33,6 s). V2: auf Deglaus Wunsch bei „ziemlich bekannt aus“ die Diktator-/Kim-Parodien drin (Flaggen nur Fantasie-Symbol im Nazi-Stil, kein Hakenkreuz; Trump-Parodie nicht im aktuellen Trailer); eingebrannte Trailer-Untertitel mit rect 0.78 weg. Titelbild: Agent james_bonk mit Glubschaugen (14.5) „DIE DÜMMSTEN AGENTEN DER WELT!“.
 - 15.12.2026: NEUER Ablauf: Viral-Recherche pro Spiel über PowerShell-Claude (Vorlage referenz/viral-recherche-auftrag.md).
 - 15.12.2026: Besiege Together auf 1 Minute (Deglau): Montage 34,3–60 s mit Beat. Achtung: „BESIEGE“-Logo im Trailer schon ab ~82,8 s.

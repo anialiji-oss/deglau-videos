@@ -5,7 +5,7 @@
  "sources": {
   "tr": "/home/user/deglau-videos/videos/agents-404/trailer.mp4"
  },
- "_quellen": "Offizieller Steam-Announce-Trailer (4686110); NICHT benutzt: Studio-Logos 5-6.6, Dessous 33-38.4, Logo 3.55-4.82, Endkarte ab 66.5. Diktator-/Kim-Parodie (1.69, 61.55) auf Deglaus Wunsch bei 'ziemlich bekannt' (Flaggen = Fantasie-Symbol, kein Hakenkreuz)",
+ "_quellen": "Offizieller Steam-Announce-Trailer (4686110); NICHT benutzt: Studio-Logos 5-6.6, Dessous 33-40.4 (auch Flur 38.35-40.4!), Logo 3.55-4.82, Endkarte ab 66.5. Diktator-/Kim-Parodie (1.69, 61.55) auf Deglaus Wunsch bei 'ziemlich bekannt' (Flaggen = Fantasie-Symbol, kein Hakenkreuz)",
  "flash": 7.35,
  "end": 33.6,
  "title": {
@@ -163,7 +163,7 @@
   {
    "t": [
     3.35,
-    3.8
+    3.74
    ],
    "src": [
     "tr",
@@ -179,7 +179,7 @@
   },
   {
    "t": [
-    3.8,
+    3.74,
     4.25
    ],
    "src": [
@@ -197,7 +197,7 @@
   {
    "t": [
     4.25,
-    5.5
+    5.47
    ],
    "src": [
     "tr",
@@ -213,12 +213,12 @@
   },
   {
    "t": [
-    5.5,
+    5.47,
     7.35
    ],
    "src": [
     "tr",
-    55.1,
+    55.22,
     null
    ],
    "rect": [
@@ -337,7 +337,7 @@
    ],
    "src": [
     "tr",
-    39.6,
+    2.67,
     null
    ],
    "rect": [
@@ -388,7 +388,7 @@
    ],
    "src": [
     "tr",
-    26.0,
+    25.99,
     null
    ],
    "rect": [
@@ -401,28 +401,11 @@
   {
    "t": [
     15.95,
-    17.45
-   ],
-   "src": [
-    "tr",
-    26.8,
-    null
-   ],
-   "rect": [
-    0,
-    0,
-    1,
-    0.78
-   ]
-  },
-  {
-   "t": [
-    17.45,
     18.95
    ],
    "src": [
     "tr",
-    28.25,
+    26.8,
     null
    ],
    "rect": [
@@ -486,11 +469,28 @@
   {
    "t": [
     22.2,
+    23.77
+   ],
+   "src": [
+    "tr",
+    13.95,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    23.77,
     24.25
    ],
    "src": [
     "tr",
-    56.9,
+    23.82,
     null
    ],
    "rect": [
@@ -541,7 +541,7 @@
    ],
    "src": [
     "tr",
-    22.05,
+    51.87,
     null
    ],
    "rect": [
