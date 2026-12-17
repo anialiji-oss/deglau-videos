@@ -1,0 +1,65 @@
+[
+ {
+  "s": 0.0,
+  "e": 5.1,
+  "take": "videos/animal-shelter-2/cam/facecam_2026-12-17_18-54-03.mp4",
+  "off": 15.88,
+  "r": 0.37
+ },
+ {
+  "s": 5.1,
+  "e": 6.16,
+  "take": "videos/animal-shelter-2/cam/facecam_2026-12-17_19-00-06.mp4",
+  "off": -2.34,
+  "r": 0.91
+ },
+ {
+  "s": 6.16,
+  "e": 11.32,
+  "take": "videos/animal-shelter-2/cam/facecam_2026-12-17_19-04-30.mp4",
+  "off": 3.47,
+  "r": 0.96
+ },
+ {
+  "s": 11.32,
+  "e": 17.23,
+  "take": "videos/animal-shelter-2/cam/facecam_2026-12-17_18-55-36.mp4",
+  "off": 1.25,
+  "r": 0.91
+ },
+ {
+  "s": 17.23,
+  "e": 21.67,
+  "take": "videos/animal-shelter-2/cam/facecam_2026-12-17_18-58-33.mp4",
+  "off": 3.58,
+  "r": 0.97
+ },
+ {
+  "s": 21.67,
+  "e": 26.04,
+  "take": "videos/animal-shelter-2/cam/facecam_2026-12-17_18-59-06.mp4",
+  "off": -18.66,
+  "r": 0.96
+ },
+ {
+  "s": 26.04,
+  "e": 29.22,
+  "take": "videos/animal-shelter-2/cam/facecam_2026-12-17_19-00-06.mp4",
+  "off": -21.79,
+  "r": 0.96
+ },
+ {
+  "s": 29.22,
+  "e": 30.34,
+  "take": "videos/animal-shelter-2/cam/facecam_2026-12-17_18-58-33.mp4",
+  "off": -20.55,
+  "r": 0.82
+ },
+ {
+  "s": 30.34,
+  "e": 39.06,
+  "take": "videos/animal-shelter-2/cam/facecam_2026-12-17_19-02-22.mp4",
+  "off": -29.07,
+  "r": 0.95
+ }
+]

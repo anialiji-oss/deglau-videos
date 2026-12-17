@@ -416,3 +416,5 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - (17.12.) **Video beginnt mit den COOLSTEN Stellen des Spiels** (Explosionen, Feuergefechte, Monster …) – wer sofort sieht, dass das Game geil aussieht, guckt weiter (Deglau). Gilt statt „ruhiger erster Clip“.
 - (17.12.) **Cam läuft genau beim Blitz/Beat ein** (nach dem Hook-Satz, „Einlauf“ zum Beat): `"facecam": {..., "start": <flash>}` (Deglau). Ersetzt „Cam erst ab 5 s“.
 - (17.12.) Nennt Deglau andere Spiele (z. B. „Rust, Tarkov und Satisfactory“), deren **Steam-Kacheln klein nebeneinander einblenden**, jede genau bei ihrem Wort, mit **kurzem Aufleuchten** (`"glow": true` im Icon, render.py) + mouse_click. Beispiel: videos/ormod-directive/edit.json.
+- (17.12.) Bei süßen/Cozy-Spielen (z. B. Tier-Simulator): Hook mit den SÜSSESTEN Tier-Szenen starten (Deglau) – „coolste Stellen zuerst“ heißt je nach Spiel: Action → Explosionen, Cozy → süße Tiere.
+- (17.12.) Deglau schickt oft mehr Cam-Takes als nötig, auch vertauscht → `cam_takes.py` sucht die passenden automatisch raus.

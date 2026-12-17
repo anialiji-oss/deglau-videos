@@ -1,0 +1,562 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/animal-shelter-2/animal_shelter_2.mp4",
+ "sources": {
+  "a": "/home/user/deglau-videos/videos/animal-shelter-2/trailer_anniversary.mp4",
+  "g": "/home/user/deglau-videos/videos/animal-shelter-2/trailer_gameplay.mp4",
+  "c": "/home/user/deglau-videos/videos/animal-shelter-2/trailer_coop.mp4",
+  "m": "/home/user/deglau-videos/videos/animal-shelter-2/trailer_major.mp4",
+  "v": "/home/user/deglau-videos/videos/animal-shelter-2/trailer_vet.mp4"
+ },
+ "_quellen": "5 offizielle Steam-Trailer (2658510): a=Anniversary (Text/Maskottchen unten -> rect 0.62), g=Gameplay (orange Labels -> rect 0.7, Überblendungen!), c=Koop, m=Major Update, v=Tierarzt-DLC. Logo-/Plakatkarten gemieden. Jeder Shot nur 1x.",
+ "flash": 6.1,
+ "end": 39.3,
+ "title": {
+  "lines": [
+   "Euer eigenes",
+   "Tierheim"
+  ],
+  "emojis": [
+   "🐶",
+   "🐱"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "Enemy",
+   "Animal"
+  ]
+ ],
+ "caption_colors": {
+  "FREUNDEN": "#FFD000",
+  "TIERHEIM": "#FFD000",
+  "HUNDE": "#FF9A1F",
+  "KATZEN": "#FF9A1F",
+  "DROHNE": "#3FC5FF",
+  "ABHAUEN,": "#FF3B3B",
+  "ZÄHNE": "#3FC5FF",
+  "KRALLEN": "#3FC5FF",
+  "FAMILIE": "#39FF14",
+  "DEGLAU": "#FFD000",
+  "ANIMAL": "#FFD000",
+  "SHELTER": "#FFD000",
+  "2,": "#FFD000",
+  "STEAM": "#3FC5FF",
+  "41": "#39FF14",
+  "%": "#39FF14",
+  "RABATT,": "#39FF14",
+  "ADOPTIEREN": "#FF9A1F"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   32.42
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/animal-shelter-2/ov/cta_r.mov",
+   "t": [
+    29.2,
+    30.6
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/animal-shelter-2/spiel_kachel.png",
+   "t": [
+    30.8,
+    32.15
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click",
+   "glow": true
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    32.25,
+    32.9
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  },
+  {
+   "img": "videos/animal-shelter-2/ov/st_rabatt_r.mov",
+   "t": [
+    33.0,
+    34.4
+   ],
+   "spin": 0,
+   "size": 740,
+   "y": 300,
+   "sfx": "mouse_click"
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0,
+    1.4
+   ],
+   "src": [
+    "a",
+    4.9,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.62
+   ]
+  },
+  {
+   "t": [
+    1.4,
+    2.6
+   ],
+   "src": [
+    "g",
+    45.2,
+    null
+   ]
+  },
+  {
+   "t": [
+    2.6,
+    3.6
+   ],
+   "src": [
+    "m",
+    12.25,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.88
+   ]
+  },
+  {
+   "t": [
+    3.6,
+    4.7
+   ],
+   "src": [
+    "g",
+    16.7,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.7
+   ]
+  },
+  {
+   "t": [
+    4.7,
+    6.1
+   ],
+   "src": [
+    "g",
+    18.3,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.7
+   ]
+  },
+  {
+   "t": [
+    6.1,
+    7.3
+   ],
+   "src": [
+    "a",
+    8.2,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.62
+   ]
+  },
+  {
+   "t": [
+    7.3,
+    8.4
+   ],
+   "src": [
+    "m",
+    10.25,
+    null
+   ]
+  },
+  {
+   "t": [
+    8.4,
+    9.1
+   ],
+   "src": [
+    "a",
+    37.72,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.62
+   ]
+  },
+  {
+   "t": [
+    9.1,
+    9.84
+   ],
+   "src": [
+    "g",
+    23.85,
+    null
+   ]
+  },
+  {
+   "t": [
+    9.84,
+    11.4
+   ],
+   "src": [
+    "m",
+    19.2,
+    null
+   ]
+  },
+  {
+   "t": [
+    11.4,
+    12.7
+   ],
+   "src": [
+    "c",
+    15.3,
+    null
+   ]
+  },
+  {
+   "t": [
+    12.7,
+    13.44
+   ],
+   "src": [
+    "c",
+    18.2,
+    null
+   ]
+  },
+  {
+   "t": [
+    13.44,
+    14.15
+   ],
+   "src": [
+    "a",
+    41.05,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.62
+   ]
+  },
+  {
+   "t": [
+    14.15,
+    15.75
+   ],
+   "src": [
+    "g",
+    29.85,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.7
+   ]
+  },
+  {
+   "t": [
+    15.75,
+    17.25
+   ],
+   "src": [
+    "a",
+    38.46,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.62
+   ]
+  },
+  {
+   "t": [
+    17.25,
+    18.3
+   ],
+   "src": [
+    "v",
+    9.06,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.72
+   ]
+  },
+  {
+   "t": [
+    18.3,
+    19.8
+   ],
+   "src": [
+    "v",
+    38.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.72
+   ]
+  },
+  {
+   "t": [
+    19.8,
+    20.85
+   ],
+   "src": [
+    "v",
+    10.15,
+    null
+   ]
+  },
+  {
+   "t": [
+    20.85,
+    21.7
+   ],
+   "src": [
+    "v",
+    11.45,
+    null
+   ]
+  },
+  {
+   "t": [
+    21.7,
+    23.0
+   ],
+   "src": [
+    "m",
+    2.7,
+    null
+   ],
+   "cx": 0.25
+  },
+  {
+   "t": [
+    23.0,
+    24.56
+   ],
+   "src": [
+    "g",
+    37.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    24.56,
+    26.1
+   ],
+   "src": [
+    "g",
+    39.5,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.7
+   ]
+  },
+  {
+   "t": [
+    26.1,
+    27.9
+   ],
+   "src": [
+    "c",
+    0.1,
+    null
+   ]
+  },
+  {
+   "t": [
+    27.9,
+    29.1
+   ],
+   "src": [
+    "c",
+    2.95,
+    null
+   ]
+  },
+  {
+   "t": [
+    29.1,
+    30.4
+   ],
+   "src": [
+    "g",
+    48.7,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.7
+   ]
+  },
+  {
+   "t": [
+    30.4,
+    31.6
+   ],
+   "src": [
+    "m",
+    46.3,
+    null
+   ]
+  },
+  {
+   "t": [
+    31.6,
+    32.9
+   ],
+   "src": [
+    "m",
+    44.75,
+    null
+   ]
+  },
+  {
+   "t": [
+    32.9,
+    34.6
+   ],
+   "src": [
+    "m",
+    47.56,
+    null
+   ]
+  },
+  {
+   "t": [
+    34.6,
+    36.0
+   ],
+   "src": [
+    "a",
+    13.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.62
+   ]
+  },
+  {
+   "t": [
+    36.0,
+    37.3
+   ],
+   "src": [
+    "a",
+    46.45,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.62
+   ]
+  },
+  {
+   "t": [
+    37.3,
+    38.6
+   ],
+   "src": [
+    "v",
+    16.38,
+    null
+   ]
+  },
+  {
+   "t": [
+    38.6,
+    39.3
+   ],
+   "src": [
+    "v",
+    45.52,
+    null
+   ]
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false,
+  "start": 6.1
+ }
+}
