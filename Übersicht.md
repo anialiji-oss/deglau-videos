@@ -8,9 +8,10 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 - [[CLAUDE]] – Ablauf „Mach das Game X“
 - [[referenz/voiceover-beispiele|Voiceover-Beispiele]] – Ton und Aufbau
 
-## Alle Videos (60, neueste oben)
+## Alle Videos (61, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
+| **animal-shelter-2** | Animal Shelter 2 (Steam 2658510) | – | [[videos/animal-shelter-2/script.md|script]] |
 | **ormod-directive** | ORMOD: Directive – Recherche (Steam, App 3424730) | Titelbild, Beschreibungen, Schnittplan | [[videos/ormod-directive/script.md|script]] · [[videos/ormod-directive/posts.md|posts]] |
 | **agents-404** | Agents 404 – Recherche (Steam, App 4686110) | Titelbild, Beschreibungen, Schnittplan | [[videos/agents-404/script.md|script]] · [[videos/agents-404/posts.md|posts]] |
 | **clear-the-snow** | Clear the Snow – Script V2 (nach Viral-Analyse) | Titelbild, Beschreibungen, Schnittplan | [[videos/clear-the-snow/script.md|script]] · [[videos/clear-the-snow/posts.md|posts]] |

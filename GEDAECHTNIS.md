@@ -37,6 +37,7 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
+- **Animal Shelter 2:** 5 Trailer geladen (ohne Viral-Recherche, Deglau 17.12.), Script V1 geschickt → warte auf Feedback / Aufnahme.
 - **ORMOD: Directive:** Video V1 geschnitten + geschickt (17.12., 47,5 s, 8 Cam-Takes) → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/ormod-directive/edit.json` (Trailer neu laden, siehe script.md).
 - **Agents 404:** Video passt laut Deglau. Danach doppelte Clips gefunden → edit.json korrigiert (keine Doppel-Shots mehr, Flur-Shot 38.35–40.4 mit Dessous-Figur raus, dafür Schnurrbart-Gag 2.67), aber NICHT neu gerendert (Deglau hat abgebrochen). Bei Bedarf: `python3 scripts/render.py videos/agents-404/edit.json`.
 - **Clear the Snow:** Video fertig (32,4 s) = erster Test der Viral-Recherche-Methode → Deglau schaut, wie es läuft (Aufrufe mit früheren Videos vergleichen). Bis dahin bei neuen Spielen weiter mit Viral-Recherche + viralsten Hooks. Keine Zweit-Accounts, keine Varianten-Tests (Deglau, 16.12.).
@@ -107,3 +108,4 @@
 - 26.11.: Geisterschiff/CS:GO-Messer, Burned Man, Fuchs.
 - 24.–25.11.: Portal ins alte Vice City, Baum-Bike, Speed (Ferrari vs. Bugatti), Instagram-Titelbild-Regel.
 - Früher: viele GTA-6-Videos (siehe `Übersicht.md`) und Steam-Spielvorstellungen.
+- 17.12.2026: Animal Shelter 2 – Steam-Recherche (−41 % = 15,03 €, Koop), 5 Trailer, Script V1 (Hook: eigenes Tierheim + Hunde anziehen; Drohne, verlorene Tiere, Tierarzt-DLC mit MRT). Keine Viral-Recherche (Deglau).
