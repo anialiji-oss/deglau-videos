@@ -392,8 +392,8 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 
 ## Cam erst nach dem Hook (Deglau 08.12.)
 - Erste ~4–5 s (Hook bis Blitz) NUR Gameplay, danach Facecam einblenden: in edit.json `"facecam": {..., "start": <flash>}`. Gilt ab jetzt für Videos mit Cam.
-- (08.12.) Erster Clip im Hook: RUHIGE Aufnahme, kein wackeliger/schneller Kameraflug – lieber eine Szene mit mehreren Figuren (Deglau).
-- (09.12.) **AB JETZT IMMER:** die ersten ~5 Sekunden NUR Gameplay (damit man mehr vom Gameplay sieht), danach Cam. render.py macht das automatisch: Cam ab max(Blitz, 5 s), ohne extra Eintrag in edit.json.
+- ~~(08.12.) Erster Clip im Hook: RUHIGE Aufnahme~~ → ersetzt 17.12.: coolste Stellen zuerst. (alt:, kein wackeliger/schneller Kameraflug – lieber eine Szene mit mehreren Figuren (Deglau).)
+- (17.12. ersetzt: Cam jetzt genau beim Blitz, render.py-Standard) ~~(09.12.)~~ die ersten ~5 Sekunden NUR Gameplay (damit man mehr vom Gameplay sieht), danach Cam. render.py macht das automatisch: Cam ab max(Blitz, 5 s), ohne extra Eintrag in edit.json.
 - (09.12.) Deglau: Gameplay war „zu rangezoomt“. Bei Kino-Trailern mit schwarzen Balken/Untertiteln (rect) IMMER `"wide": 2.2` in edit.json – sonst sieht man nur ~30 % der Bildbreite. Normale 16:9-Clips weiter Standard 1.5.
 
 ## Steam-Sale-Intro (Deglau 11.12., nach Referenz videos/dying-light/ref/)
@@ -413,3 +413,6 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - (16.12.) Parodie-Ziele (Promi-/Diktator-Karikaturen aus dem OFFIZIELLEN Trailer) DÜRFEN gezeigt werden, wenn Deglau „die sehen bekannt aus“ o. ä. sagt (Deglau). Keine echten Namen im Text/Untertitel. Echte verbotene Symbole (Hakenkreuz) nie zeigen – vorher prüfen.
 - (15.12.) Wenn der Spielname nicht im Hook vorkommt: **Spiel-Kachel einblenden, wenn Deglau im Outro „gibt's auf Steam“ sagt**, damit man den Namen sieht.
 - (15.12.) Bei der Viral-Analyse: Gags, die in den viralen Videos gut ankommen (z. B. Gelber-Schnee/Pinkel-Gag), DÜRFEN als Text rein, auch ohne passendes Trailer-Bild (Deglau, 15.12.) – Bild dann eine passende Nachbar-Szene. „Gratis/Demo“-Hooks vorher auf Steam prüfen (Demo kann nach Release weg sein).
+- (17.12.) **Video beginnt mit den COOLSTEN Stellen des Spiels** (Explosionen, Feuergefechte, Monster …) – wer sofort sieht, dass das Game geil aussieht, guckt weiter (Deglau). Gilt statt „ruhiger erster Clip“.
+- (17.12.) **Cam läuft genau beim Blitz/Beat ein** (nach dem Hook-Satz, „Einlauf“ zum Beat): `"facecam": {..., "start": <flash>}` (Deglau). Ersetzt „Cam erst ab 5 s“.
+- (17.12.) Nennt Deglau andere Spiele (z. B. „Rust, Tarkov und Satisfactory“), deren **Steam-Kacheln klein nebeneinander einblenden**, jede genau bei ihrem Wort, mit **kurzem Aufleuchten** (`"glow": true` im Icon, render.py) + mouse_click. Beispiel: videos/ormod-directive/edit.json.

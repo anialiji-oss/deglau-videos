@@ -112,7 +112,7 @@ def main(edit_path):
     FC_END = round((FC.get("until") or (words[-1][1] + 0.4)) * FPS) / FPS if FC else 0.0
     # Cam erst ab "start" (Deglau 08.12.: erste Sekunden nur Gameplay, dann Cam einblenden – z. B. "start": flash)
     # Standard (Deglau 09.12.: "ab jetzt IMMER"): erste ~5 s nur Gameplay -> Cam ab max(Blitz, 5 s); "start": 0 = Cam von Anfang an
-    FC_START = round(FC.get("start", max(FLASH, 5.0)) * FPS) / FPS if FC else 0.0
+    FC_START = round(FC.get("start", FLASH) * FPS) / FPS if FC else 0.0   # (17.12.) Standard jetzt: Cam läuft genau beim Blitz ein
     def cam_on(t):   # auf Frames gerundet vergleichen (sonst kippt z. B. 4.85 -> 4.8667)
         return bool(FC) and round(FC_START * FPS) <= round(t * FPS) < round(FC_END * FPS)
 
@@ -261,6 +261,9 @@ def main(edit_path):
             pre = f"format=rgba,setpts=PTS-STARTPTS+{t0}/TB,scale={sz}:-2,"
         else:
             pre = f"format=rgba,scale={sz}:-2,rotate=a='{ang}':c=none:ow=iw:oh=ih,fade=in:st={t0}:d=0.06:alpha=1,"
+            if ic.get("glow"):   # kurz hell aufleuchten beim Einblenden (Deglau 17.12.), klingt in ~0,3 s ab
+                g = f"{ic['glow'] if ic['glow'] is not True else 200}*exp(-9*max(T-{t0},0))"
+                pre += (f"geq=r='min(255,r(X,Y)+{g})':g='min(255,g(X,Y)+{g})':b='min(255,b(X,Y)+{g})':a='alpha(X,Y)',")
         v += (f";[{idx}:v]{pre}fade=out:st={t1-0.1}:d=0.1:alpha=1[ic{j}];"
               f"[{last}][ic{j}]overlay=x=(W-w)/2+{ic.get('dx', 0)}:y={int(ic.get('y', 700) + (FH * 0.75 if cam_on(t0) else 0))}:enable='between(t,{t0},{t1})'[ik{j}]")
         last = f"ik{j}"

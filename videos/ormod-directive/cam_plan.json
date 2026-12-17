@@ -1,0 +1,58 @@
+[
+ {
+  "s": 0.0,
+  "e": 7.21,
+  "take": "videos/ormod-directive/cam/facecam_2026-12-17_14-42-54.mp4",
+  "off": 40.37,
+  "r": 0.93
+ },
+ {
+  "s": 7.21,
+  "e": 12.82,
+  "take": "videos/ormod-directive/cam/facecam_2026-12-17_14-43-56.mp4",
+  "off": 19.51,
+  "r": 0.97
+ },
+ {
+  "s": 12.82,
+  "e": 16.74,
+  "take": "videos/ormod-directive/cam/facecam_2026-12-17_14-44-23.mp4",
+  "off": -10.08,
+  "r": 0.98
+ },
+ {
+  "s": 16.74,
+  "e": 22.34,
+  "take": "videos/ormod-directive/cam/facecam_2026-12-17_14-45-03.mp4",
+  "off": -13.53,
+  "r": 0.97
+ },
+ {
+  "s": 22.34,
+  "e": 29.28,
+  "take": "videos/ormod-directive/cam/facecam_2026-12-17_14-46-08.mp4",
+  "off": -4.73,
+  "r": 0.94
+ },
+ {
+  "s": 29.28,
+  "e": 35.78,
+  "take": "videos/ormod-directive/cam/facecam_2026-12-17_14-46-55.mp4",
+  "off": -10.02,
+  "r": 0.96
+ },
+ {
+  "s": 35.78,
+  "e": 39.86,
+  "take": "videos/ormod-directive/cam/facecam_2026-12-17_14-47-17.mp4",
+  "off": -34.88,
+  "r": 0.96
+ },
+ {
+  "s": 39.86,
+  "e": 47.120000000000005,
+  "take": "videos/ormod-directive/cam/facecam_2026-12-17_14-47-55.mp4",
+  "off": -23.82,
+  "r": 0.96
+ }
+]
