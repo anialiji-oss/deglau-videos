@@ -33,4 +33,4 @@ SCHNEEBALLSCHLACHT ESKALIERT ❄️💥
 #snowballz #multiplayer #partygame #gaming #whattoplay #newgames #steam #deglaugaming
 
 ## Status
-Script V1 an Deglau geschickt (19.12.) → warte auf Feedback / Aufnahme + Cam-Takes.
+Aufnahme 1219_3 (Mikro wieder sauber, −72 dB Rauschen) + 5 Cam-Takes → Video V1 geschickt (19.12.).

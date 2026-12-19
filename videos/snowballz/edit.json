@@ -1,0 +1,698 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/snowballz/snowballz.mp4",
+ "sources": {
+  "u": "/home/user/deglau-videos/videos/snowballz/trailer_update.mp4",
+  "v": "/home/user/deglau-videos/videos/snowballz/trailer_v3.mp4",
+  "g": "/home/user/deglau-videos/videos/snowballz/trailer_gameplay.mp4"
+ },
+ "_quellen": "3 offizielle Steam-Trailer (5618230): u=Update 18.12. (Texte unten + Hit-Banner oben -> rect), v=TrailerV3 (Tag, ohne Text), g=Gameplay (Banner oben). Logo/Wishlist-Karten gemieden. Jeder Shot nur 1x.",
+ "flash": 4.42,
+ "end": 34.33,
+ "title": {
+  "lines": [
+   "Schneeballschlacht",
+   "eskaliert"
+  ],
+  "emojis": [
+   "❄️",
+   "💥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "Schneeballschlag",
+   "Schneeballschlacht"
+  ],
+  [
+   "Gelände",
+   "Geländer"
+  ],
+  [
+   "to",
+   "the"
+  ],
+  [
+   "abfolgt",
+   "folgt"
+  ],
+  [
+   "als",
+   "heißt"
+  ],
+  [
+   "Snowballs",
+   "Snowballz"
+  ]
+ ],
+ "caption_colors": {
+  "SCHNEEBALLSCHLACHT": "#3FC5FF",
+  "FREUND,": "#FFD000",
+  "LKW.": "#FF3B3B",
+  "GELÄNDER": "#FFD000",
+  "LUFT.": "#3FC5FF",
+  "KOPF": "#FF3B3B",
+  "LUSTIG": "#FFD000",
+  "DEATHMATCH,": "#FF3B3B",
+  "FORT": "#FFD000",
+  "UPDATE": "#39FF14",
+  "GEILER": "#FFD000",
+  "SCHNEEMANN": "#3FC5FF",
+  "BEFREIT": "#39FF14",
+  "DEGLAU": "#FFD000",
+  "SNOWBALLZ": "#3FC5FF",
+  "STEAM": "#3FC5FF",
+  "6€.": "#39FF14",
+  "MARKIER": "#FFD000",
+  "ABWERFEN": "#FF3B3B"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   28.72
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/snowballz/ov/cta_r.mov",
+   "t": [
+    25.95,
+    27.3
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/snowballz/spiel_kachel.png",
+   "t": [
+    27.4,
+    28.5
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click",
+   "glow": true
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    28.55,
+    29.2
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  },
+  {
+   "img": "videos/snowballz/ov/st_preis_r.mov",
+   "t": [
+    29.35,
+    30.75
+   ],
+   "spin": 0,
+   "size": 740,
+   "y": 300,
+   "sfx": "mouse_click"
+  }
+ ],
+ "segments": [
+  {
+   "t": [
+    0.0,
+    1.287
+   ],
+   "src": [
+    "v",
+    27.111,
+    null
+   ]
+  },
+  {
+   "t": [
+    1.287,
+    1.89
+   ],
+   "src": [
+    "v",
+    38.078,
+    null
+   ]
+  },
+  {
+   "t": [
+    1.89,
+    2.277
+   ],
+   "src": [
+    "v",
+    45.144,
+    null
+   ]
+  },
+  {
+   "t": [
+    2.277,
+    3.23
+   ],
+   "src": [
+    "v",
+    53.844,
+    null
+   ]
+  },
+  {
+   "t": [
+    3.23,
+    3.833
+   ],
+   "src": [
+    "v",
+    49.044,
+    null
+   ]
+  },
+  {
+   "t": [
+    3.833,
+    4.42
+   ],
+   "src": [
+    "v",
+    42.557,
+    null
+   ]
+  },
+  {
+   "t": [
+    4.42,
+    5.4
+   ],
+   "src": [
+    "v",
+    7.31,
+    null
+   ]
+  },
+  {
+   "t": [
+    5.4,
+    6.4
+   ],
+   "src": [
+    "g",
+    56.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.12,
+    1,
+    0.8
+   ]
+  },
+  {
+   "t": [
+    6.4,
+    8.0
+   ],
+   "src": [
+    "g",
+    60.7,
+    null
+   ],
+   "rect": [
+    0,
+    0.12,
+    1,
+    0.8
+   ]
+  },
+  {
+   "t": [
+    8.0,
+    8.603
+   ],
+   "src": [
+    "v",
+    33.961,
+    null
+   ]
+  },
+  {
+   "t": [
+    8.603,
+    9.223
+   ],
+   "src": [
+    "v",
+    40.811,
+    null
+   ]
+  },
+  {
+   "t": [
+    9.223,
+    9.827
+   ],
+   "src": [
+    "v",
+    52.478,
+    null
+   ]
+  },
+  {
+   "t": [
+    9.827,
+    11.13
+   ],
+   "src": [
+    "v",
+    25.728,
+    null
+   ]
+  },
+  {
+   "t": [
+    11.13,
+    11.95
+   ],
+   "src": [
+    "v",
+    55.011,
+    null
+   ]
+  },
+  {
+   "t": [
+    11.95,
+    12.553
+   ],
+   "src": [
+    "v",
+    57.278,
+    null
+   ]
+  },
+  {
+   "t": [
+    12.553,
+    13.157
+   ],
+   "src": [
+    "v",
+    56.594,
+    null
+   ]
+  },
+  {
+   "t": [
+    13.157,
+    13.843
+   ],
+   "src": [
+    "g",
+    92.678,
+    null
+   ],
+   "rect": [
+    0,
+    0.12,
+    1,
+    0.8
+   ]
+  },
+  {
+   "t": [
+    13.843,
+    14.363
+   ],
+   "src": [
+    "g",
+    2.628,
+    null
+   ],
+   "rect": [
+    0,
+    0.12,
+    1,
+    0.8
+   ]
+  },
+  {
+   "t": [
+    14.363,
+    15.05
+   ],
+   "src": [
+    "g",
+    94.211,
+    null
+   ],
+   "rect": [
+    0,
+    0.12,
+    1,
+    0.8
+   ]
+  },
+  {
+   "t": [
+    15.05,
+    15.987
+   ],
+   "src": [
+    "u",
+    33.261,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    15.987,
+    16.423
+   ],
+   "src": [
+    "u",
+    35.828,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    16.423,
+    17.377
+   ],
+   "src": [
+    "u",
+    37.378,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    17.377,
+    18.33
+   ],
+   "src": [
+    "u",
+    18.761,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    18.33,
+    19.283
+   ],
+   "src": [
+    "u",
+    22.894,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    19.283,
+    20.237
+   ],
+   "src": [
+    "u",
+    24.961,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    20.237,
+    20.657
+   ],
+   "src": [
+    "u",
+    26.528,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    20.657,
+    21.094
+   ],
+   "src": [
+    "u",
+    27.028,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    21.094,
+    21.764
+   ],
+   "src": [
+    "u",
+    28.344,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    21.764,
+    22.217
+   ],
+   "src": [
+    "u",
+    29.611,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    22.217,
+    23.817
+   ],
+   "src": [
+    "v",
+    10.8,
+    null
+   ]
+  },
+  {
+   "t": [
+    23.817,
+    24.754
+   ],
+   "src": [
+    "v",
+    14.078,
+    null
+   ]
+  },
+  {
+   "t": [
+    24.754,
+    26.04
+   ],
+   "src": [
+    "v",
+    18.194,
+    null
+   ]
+  },
+  {
+   "t": [
+    26.04,
+    26.8
+   ],
+   "src": [
+    "v",
+    19.82,
+    null
+   ]
+  },
+  {
+   "t": [
+    26.8,
+    27.82
+   ],
+   "src": [
+    "u",
+    6.278,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    27.82,
+    28.6
+   ],
+   "src": [
+    "u",
+    8.51,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    28.6,
+    29.17
+   ],
+   "src": [
+    "u",
+    12.928,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    29.17,
+    30.123
+   ],
+   "src": [
+    "u",
+    10.478,
+    null
+   ],
+   "rect": [
+    0,
+    0.17,
+    1,
+    0.55
+   ]
+  },
+  {
+   "t": [
+    30.123,
+    31.723
+   ],
+   "src": [
+    "g",
+    6.7,
+    null
+   ],
+   "rect": [
+    0,
+    0.12,
+    1,
+    0.8
+   ]
+  },
+  {
+   "t": [
+    31.723,
+    33.027
+   ],
+   "src": [
+    "v",
+    77.161,
+    null
+   ]
+  },
+  {
+   "t": [
+    33.027,
+    34.33
+   ],
+   "src": [
+    "v",
+    82.644,
+    null
+   ]
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false,
+  "start": 4.42
+ }
+}

@@ -1,0 +1,65 @@
+[
+ {
+  "s": 0.0,
+  "e": 1.4,
+  "take": "videos/snowballz/cam/facecam_2026-12-19_20-49-07.mp4",
+  "off": 3.5,
+  "r": 0.61
+ },
+ {
+  "s": 1.4,
+  "e": 4.46,
+  "take": "videos/snowballz/cam/facecam_2026-12-19_20-31-38.mp4",
+  "off": 4.27,
+  "r": 0.52
+ },
+ {
+  "s": 4.46,
+  "e": 9.87,
+  "take": "videos/snowballz/cam/facecam_2026-12-19_20-47-51.mp4",
+  "off": 32.58,
+  "r": 0.95
+ },
+ {
+  "s": 9.87,
+  "e": 15.02,
+  "take": "videos/snowballz/cam/facecam_2026-12-19_20-49-07.mp4",
+  "off": -6.25,
+  "r": 0.96
+ },
+ {
+  "s": 15.02,
+  "e": 22.51,
+  "take": "videos/snowballz/cam/facecam_2026-12-19_20-49-57.mp4",
+  "off": -10.19,
+  "r": 0.92
+ },
+ {
+  "s": 22.51,
+  "e": 24.7,
+  "take": "videos/snowballz/cam/facecam_2026-12-19_20-47-51.mp4",
+  "off": -16.64,
+  "r": 0.62
+ },
+ {
+  "s": 24.7,
+  "e": 26.05,
+  "take": "videos/snowballz/cam/facecam_2026-12-19_20-47-51.mp4",
+  "off": -17.02,
+  "r": 0.68
+ },
+ {
+  "s": 26.05,
+  "e": 26.92,
+  "take": "videos/snowballz/cam/facecam_2026-12-19_20-51-11.mp4",
+  "off": -20.65,
+  "r": 0.88
+ },
+ {
+  "s": 26.92,
+  "e": 34.14,
+  "take": "videos/snowballz/cam/facecam_2026-12-19_20-51-11.mp4",
+  "off": -23.96,
+  "r": 0.94
+ }
+]
