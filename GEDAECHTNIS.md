@@ -37,7 +37,7 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- **SNOWBALLZ:** Video V1 geschnitten + geschickt (19.12., 34,3 s) → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/snowballz/edit.json` (Trailer neu laden).
+- **SNOWBALLZ:** Video V2 = 1 Minute (Deglau 19.12.: „mach 1 min“, Montage 34,3–60 s, jeder Shot nur 1x) geschickt → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/snowballz/edit.json` (Trailer neu laden).
 - **Animal Shelter 2:** Video V1 geschnitten + geschickt (17.12., 39,3 s, 10 Cam-Takes, davon passende automatisch rausgesucht) → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/animal-shelter-2/edit.json` (Trailer neu laden).
 - **ORMOD: Directive:** Video V1 geschnitten + geschickt (17.12., 47,5 s, 8 Cam-Takes) → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/ormod-directive/edit.json` (Trailer neu laden, siehe script.md).
 - **Agents 404:** Video passt laut Deglau. Danach doppelte Clips gefunden → edit.json korrigiert (keine Doppel-Shots mehr, Flur-Shot 38.35–40.4 mit Dessous-Figur raus, dafür Schnurrbart-Gag 2.67), aber NICHT neu gerendert (Deglau hat abgebrochen). Bei Bedarf: `python3 scripts/render.py videos/agents-404/edit.json`.
@@ -113,3 +113,4 @@
 - 17.12.2026: Animal Shelter 2 Video V1: Aufnahme 1217_3, Hook mit süßen Tier-Szenen (Deglau-Wunsch), Cam ab Blitz 6,1 s, Kachel + Steam-Logo + „-41 % RABATT“-Stempel, Titelbild Hund mit Shirt + Mütze „EUER EIGENES TIERHEIM!“.
 - 19.12.2026: SNOWBALLZ (App 5618230, 5,84 € −25 %, Update 18.12. Team Elimination/Schneemann-Revive) – Referenz Mildsoss-TikTok, 3 Trailer, Script V1 (Hook: Schneeball trifft wie ein LKW).
 - 19.12.2026: Deglau-Mikro (Elgato Wave:3) rauschte → Gain am Rad zu hoch; neue Aufnahme sauber. SNOWBALLZ Video V1 (krasseste Treffer im Hook, Cam ab Blitz 4,42 s, Kachel/Steam/„NUR 5,84 €“, Titelbild „SCHNEEBÄLLE WIE EIN LKW?!“). Neues Hilfsskript fill.py-Methode: Shots automatisch an Szenengrenzen legen.
+- 19.12.2026: SNOWBALLZ auf 1 Minute verlängert (25 neue Shots als Montage, Studio-Logo „MOROZ GAMES“ rausgenommen).
