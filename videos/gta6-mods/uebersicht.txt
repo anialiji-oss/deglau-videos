@@ -1,0 +1,127 @@
+GTA 6 – VERRÜCKTE MODS (Stand 21.12.2026)
+==========================================
+24 Clips, alle 1080p mit Ton, alle YouTube-Videos ab 19.11.2026, keine Facecam, keine Streams.
+Jeder Clip wurde mit Standbildern geprüft (4–8 Bilder pro Sekunde bei den kritischen Stellen).
+(!) = bitte beachten
+
+CLIPS
+-----
+1) STAR WARS – "Grand Theft Star Wars 6" (Lichtschwert/Macht) – Video vom Mod-Autor selbst (Kingy)
+01a_starwars_machtstoss_im_laden_Kingy            12 s  Tankstellen-Shop, rotes Lichtschwert, Leute werden per Macht gepackt/geschleudert
+01b_starwars_polizeiauto_anheben_Kingy            11 s  Polizeiauto schwebt in der Luft (Machtgriff), Lichtschwert rot
+01c_starwars_auto_wurf_explosion_Kingy            12 s  Auto wird weggeschleudert und explodiert
+01d_starwars_auto_schwebt_explodiert_Kingy        12 s  lila Lichtschwert, Auto wird hochgezogen und explodiert in der Luft
+01e_starwars_lichtschwert_tattoo_laden_Kingy      12 s  lila Lichtschwert im Tattoo-Studio
+01f_starwars_lichtschwert_kampf_gruen_Kingy       12 s  grünes Lichtschwert, brennende Straße, Kampf
+   Unten im Bild steht die Mod-Steuerung als kleiner Text (z. B. "Force Choke – Right Mouse tap / G throw | H crush").
+   Kein Kanal-Logo. Leichter roter/blauer Rand-Effekt kommt von der Mod (Machtnutzung).
+
+2) STAR WARS – Imperiums-Invasion am Strand (AT-AT, Sternenzerstörer, TIE-Fighter)
+02a_invasion_atat_sternenzerstoerer_AUSSCHNITT_JaegerHimselfToo  4 s   (!) AUSSCHNITT 4:3 – AT-ATs + Sternenzerstörer
+02b_invasion_atat_tie_fighter_AUSSCHNITT_JaegerHimselfToo        3 s   (!) AUSSCHNITT ~1:1 – Sternenzerstörer, TIE-Fighter, AT-AT
+   (!) Im ganzen Original-Video läuft Lucia im BIKINI groß durchs Bild – in JEDER Einstellung.
+       Deshalb habe ich nur Bildausschnitte gemacht, in denen sie nicht drin ist (jedes Bild geprüft).
+       Die Ausschnitte sind hochskaliert (leicht unscharf) und kurz.
+   (!) Das Original stammt von X (@GTAVIGALAXY), nicht von YouTube. Jäger Himself Too ist ein
+       Zusammenschnitt-Kanal (Reupload). Es gibt auf YouTube KEINE Originalquelle. Alle anderen
+       YouTube-Versionen haben Facecam (Smash JT, FloydSchov) oder Untertitel/Logo (GriMzvX, AVBOX).
+   (!) Alle Strand-Versionen zeigen auch viele Badegäste in Badekleidung -> keine weiteren Clips daraus.
+
+3) PS5-MOD-MENÜ "Leonida" (gejailbreakte PS5)
+03a_ps5_menue_model_changer_hahn_Vitorini         11 s  Menü "Leonida v0.2 beta – Model Changer", Jason ist ein Hahn auf der Straße
+03b_ps5_als_pferd_unterwegs_Vitorini              14 s  als Pferd im Verkehr, Pferd gegen Auto
+03c_ps5_als_hund_Vitorini                         14 s  als Hund in einer Wohnstraße
+03d_ps5_als_papagei_fliegen_Vitorini              15 s  als Papagei fliegen, über Hafen und Wasser
+03e_ps5_auto_spawnen_Zufoba                       14 s  Menü offen, roter Supersportwagen erscheint, Jason steigt ein
+03f_ps5_figur_tauschen_Zufoba                     14 s  Figur wechselt (Jason -> Person im Kapuzenpullover)
+   (!) Vitorini-Clips haben eingeblendete gelbe/weiße Texte (z. B. "ROOSTER – ANIMALS: FARM", "HORSE VS CAR",
+       "FLYING LOW OVER THE WATER"). Kein Logo, aber Text im Bild.
+   (!) 03f habe ich bei 14 s abgeschnitten: direkt danach wechselt die Figur zu einer Frau im Bikini.
+
+4) WEITERE MODS
+04a_hulk_mod_ps5_Andrew2007                       14 s  Hulk wirft Leute/Autos, Hubschrauber, Zerstörung
+04b_superman_fliegen_flugzeug_Stoypanti           14 s  Superman fliegt hoch über Vice City, neben einem Flugzeug
+04c_superman_laser_zerstoerung_Stoypanti          14 s  Superman auf dem Militärflughafen, Laser-Augen, fliegt los
+   (!) Stoypanti schreibt im Video "third-party footage belong to their respective owners" – kann
+       fremdes Material sein (Original nicht gefunden).
+   (!) Hulk: Laut Titel "PS5 GTA 6 Hulk Mod". Im Bild ist kein Menü zu sehen – Plattform nicht am Bild prüfbar.
+
+5) HANDY-MOD – "Pocket-iOS" (echtes iPhone-System im Spiel-Handy) + ROBLOX + SKATEBOARD
+05a_handy_ios_startet_BunnyRabbit                 14 s  Spiel-Handy bootet mit Apple-Logo, Sperrbildschirm, Homescreen mit echten Apps
+05b_handy_subway_surfers_BunnyRabbit              12 s  Subway Surfers läuft auf dem Spiel-Handy
+05c_handy_crossy_road_BunnyRabbit                 12 s  Crossy Road auf dem Spiel-Handy
+05d_handy_kontrollzentrum_youtube_BunnyRabbit     14 s  Kontrollzentrum, danach YouTube-App
+06a_roblox_app_im_spielhandy_BunnyRabbit          12 s  ROBLOX-App im Spiel-Handy ("Recommended For You", Roblox-Spiele)
+06b_skateboard_mod_strasse_Trojan                 14 s  Skateboard-Mod, Tricks auf der Straße (Trickname + Punkte unten links)
+06c_skateboard_mod_kante_Trojan                   14 s  Grind/Tricks an einer Kante am Wasser
+   (!) WICHTIG: Die Mod "Real Android Phone" habe ich auf YouTube NICHT gefunden (kein einziges Video,
+       auch nicht vom Autor). Stattdessen: "Pocket-iOS" von BunnyRabbit – ein ANDERES Mod, gleiche Idee
+       (echtes Handy-System im Spiel-Handy), aber iPhone/iOS statt Android. Nicht als "Real Android Phone" ausgeben!
+   (!) Anrufe/Nachrichten wurden in keinem Pocket-iOS-Clip gezeigt.
+   (!) Unten rechts im Handy-Bild steht die Steuerung "RENDERER / SELECT / EXIT", oben links eine kleine FPS-Anzeige.
+
+GEPRÜFTE FAKTEN (am Bild / in der Video-Beschreibung abgelesen)
+---------------------------------------------------------------
+STAR WARS LICHTSCHWERT
+- Name: "Grand Theft Star Wars 6" (oft auch "ForceSaber"), Autor: Kingy (YouTube @officialkingyy, Video vom 16.12.2026).
+- Plattform: inoffizieller PC-Port. Am Bild: Steuerung mit Maus/Tastatur ("Right Mouse tap / G throw | H crush").
+- Kräfte laut Autor: Force Pull, Force Choke (Würgen), Force Launch, Force Saber Throw (Schwert fliegt zielsuchend zum Kopf und zurück).
+  Im Bild steht "Force Choke" bzw. "Force Pull" als aktive Kraft unten links.
+- 3 Lichtschwerter: rot, grün, lila (alle im Video zu sehen). Autos werden hochgehoben, geworfen und explodieren.
+- NPCs heben die Hände und betteln (laut Autor), Menü mit F3.
+
+STAR WARS STRAND-INVASION
+- Das ist KEIN veröffentlichter Mod zum Herunterladen, sondern nur ein Video. Kein Mod-Name, kein Download.
+  ComicBook.com nennt es "low-quality video", erster Upload auf X von @GTAVIGALAXY (Repost von @GTAVI_Countdown am 12.12.2026).
+- Im Bild: Lucia im Bikini am Strand, mehrere AT-ATs, AT-STs, Sternenzerstörer am Himmel, TIE-Fighter, Panzer feuern zurück.
+- Ein zweites virales Video (Smash JT ab 9:36) zeigt ein Rocket-League-Auto am Strand zwischen AT-ATs (laut Sportskeeda von @CoretchiV auf X).
+- Laut ComicBook könnten die Modelle aus EAs "Battlefront 2" stammen (Vermutung, nicht bestätigt).
+
+PS5-MOD-MENÜ
+- Name: "Leonida" (Menü-Kopf im Bild: "Leonida – https://goodfeeling.cc", "v0.2 beta", "Model Changer").
+  Andere Videos zeigen Versionen v0.4b1, v0.5, v0.6, v0.7.
+- Plattform: gejailbreakte PS5, nur Einzelspieler/offline (Vitorini: "single player only, I keep my console offline").
+  Laut VGTimes nur Firmware 13.60.
+- Model Changer (abgelesen): Main Characters (2), Story Characters (389), Animals: Dogs (43), Cats (7), Birds (68),
+  Fish & Sea Life (64), Reptiles & Amphibians (34), Farm (12), Wild (33), Police (151), Emergency (16), Gangs (62) ...
+- Gezeigt: Hahn, Pferd, Hund, Papagei (fliegt), Auto spawnen, Figur tauschen.
+
+HANDY
+- "Real Android Phone": existiert laut gta6-mods.fr (Autor Wozman420, v1.1.0, 18./20.12.2026, nur PC-Port, Android 11+,
+  spiegelt den echten Handy-Bildschirm über scrcpy). KEIN Video auf YouTube gefunden -> nicht am Bild geprüft.
+- "Pocket-iOS-GTA6" von BunnyRabbit (FaZeBuns auf GitHub), Video 10.12.2026: echtes iOS läuft im Spiel-Handy
+  (über "vphone-windows" = PC). Am Bild: Apple-Bootlogo, iOS-Homescreen, Subway Surfers, Temple Run, Crossy Road,
+  Einstellungen, Kontrollzentrum, YouTube, Roblox.
+
+ROBLOX / SKATEBOARD
+- Roblox: JA, aber nur als App auf dem Spiel-Handy (Pocket-iOS). Am Bild: Roblox-Startseite "Recommended For You"
+  mit Roblox-Spielen (BunnyRabbit, 10.12.2026). Kein Roblox-Spiel "in der GTA-Welt".
+  (!) Die vielen Videos "GTA 6 in Roblox" (NicsterV, KAYE, Foltyn ...) sind das UMGEKEHRTE: Fan-Spiele IN Roblox, nicht GTA 6.
+  (!) Das spanische Video "Lograron instalar Roblox dentro de GTA VI" (ORION) nutzt BunnyRabbits Material -> nicht verwendet.
+- Skateboard: JA, echt im Spielbild. Mod "vise-skate" (GitHub xdyujx, läuft über den Script-Loader "VISE"),
+  Trojan nennt das Video "This is Skate 3 in GTA 6" (14.12.2026). Am Bild: Ollies, Kickflips, Grinds, Trick-Namen + Punkte.
+  Ein zweiter Skate-Mod-Clip von daModder100 hat ein Kanal-Wasserzeichen -> nicht verwendet.
+
+ROCKSTAR / TAKE-TWO
+- Es gibt KEIN offizielles Zitat von Rockstar oder Take-Two zu den Mods (nichts in den Artikeln von Kotaku 18.12.,
+  Digital Trends 5.12., Univers-Simu 20.12.).
+- Take-Two geht per DMCA gegen die PC-PORTS vor (nicht gegen einzelne Mods):
+  * 01.12.2026: GitHub sperrt ein Netzwerk von ca. 3.400 Repositories (Digital Trends).
+  * 15.12.2026: neue DMCA-Meldung von Take-Two auf GitHub (geprüft: github.com/github/dmca, 2026-12-15-take-two.md),
+    gegen Port-Projekte wie larp, foxhound, Darner, VIctory-Ableger (zusammen über 3.000 Forks).
+    Begründung: geleakte Xbox- und PS5-Builds dekompiliert und zu einer PC-Version umgebaut.
+  * Star Wars, Leonida, VISE, ViceHook, Pocket-iOS werden darin NICHT genannt.
+- Bans von Spielern (z. B. PS5-Jailbreak) sind NICHT bestätigt – keine Quelle gefunden.
+- Offizielle PC-Version: von Rockstar weiterhin nicht angekündigt.
+
+WIDERSPRÜCHE ZWISCHEN DEN QUELLEN
+---------------------------------
+- Star-Wars-Mod: Kingy selbst nennt 3 Lichtschwerter; VGTimes beschreibt Version 2.0.0 mit 7 Farben. LibertyCity listet v1.0.0
+  mit 3 Schwertern. Speicherbedarf: VGTimes "ca. 600 MB", LibertyCity "ca. 2,5 GB" – die Datei selbst hat nur 7 MB.
+- VGTimes schreibt, "ORDER66" sei eine umbenannte Kopie von Kingys Mod – auf LibertyCity steht das nicht.
+- The Direct nennt die Strand-Invasion "den ersten Star-Wars-Mod" – es ist aber nur ein Video, kein Mod.
+  Viele YouTuber zeigen Strand-Invasion und Lichtschwert-Mod durcheinander, als wäre es dasselbe – es sind ZWEI verschiedene Sachen.
+- "Real Android Phone": gta6-mods.fr nennt Autor Wozman420 (v1.1.0), eine andere Seite "bwcon" (v1.0.0).
+- PS5-Firmware: VGTimes "nur 13.60", ein GitHub-Menü "getestet auf 7.40", andere Berichte 13.40 / 11.60.
+- Takedown-Zahlen: VGTimes "über 3.000 Repos" (29.11.), Digital Trends "ca. 3.400" (01.12.) – ohne offizielle Bestätigung von Take-Two.
+- Herkunft der Ports: "geleakter Xbox-Build" (GamersExtra), "Emulation" (The Direct), DMCA-Text: "Xbox- und PS5-Builds".
