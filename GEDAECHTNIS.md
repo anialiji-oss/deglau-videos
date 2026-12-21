@@ -37,7 +37,7 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- GTA 6 MODS (Download_60): 24 Clips + uebersicht.txt da (videos/gta6-mods/clips, nicht im Repo). Script V1 geschickt → warte auf OK + Aufnahme. 1 Minute.
+- GTA 6 MODS (Download_60): Script V2 geschickt (Strand-Hinweis raus). Wenn Aufnahme kommt: ZWEI Versionen rendern – 1 Minute (`"end": 60.0`, Montage) UND normal (~1 s nach letztem Wort). Clips: videos/gta6-mods/clips (nicht im Repo).
 - **SNOWBALLZ:** Video V2 = 1 Minute (Deglau 19.12.: „mach 1 min“, Montage 34,3–60 s, jeder Shot nur 1x) geschickt → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/snowballz/edit.json` (Trailer neu laden).
 - **Animal Shelter 2:** Video V1 geschnitten + geschickt (17.12., 39,3 s, 10 Cam-Takes, davon passende automatisch rausgesucht) → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/animal-shelter-2/edit.json` (Trailer neu laden).
 - **ORMOD: Directive:** Video V1 geschnitten + geschickt (17.12., 47,5 s, 8 Cam-Takes) → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/ormod-directive/edit.json` (Trailer neu laden, siehe script.md).
