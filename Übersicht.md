@@ -8,9 +8,10 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 - [[CLAUDE]] – Ablauf „Mach das Game X“
 - [[referenz/voiceover-beispiele|Voiceover-Beispiele]] – Ton und Aufbau
 
-## Alle Videos (63, neueste oben)
+## Alle Videos (64, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
+| **aliens-took-my-stuff** | Aliens Took My Stuff – Recherche + Script V1 (21.12.2026, Steam-App 4441950) | – | [[videos/aliens-took-my-stuff/script.md|script]] |
 | **gta6-mods** | GTA 6 – komplett vermoddet · Script V2 (21.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/gta6-mods/script.md|script]] · [[videos/gta6-mods/posts.md|posts]] |
 | **snowballz** | SNOWBALLZ (Steam 5618230) | Titelbild, Beschreibungen, Schnittplan | [[videos/snowballz/script.md|script]] · [[videos/snowballz/posts.md|posts]] |
 | **animal-shelter-2** | Animal Shelter 2 (Steam 2658510) | Titelbild, Beschreibungen, Schnittplan | [[videos/animal-shelter-2/script.md|script]] · [[videos/animal-shelter-2/posts.md|posts]] |
