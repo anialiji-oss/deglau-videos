@@ -1,0 +1,665 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "output": "/home/user/deglau-videos/videos/gta6-mods/gta6_mods_1min.mp4",
+ "sources": {
+  "03a": "/home/user/deglau-videos/videos/gta6-mods/clips/2bd3a479-03a_ps5_menue_model_changer_hahn_Vitorini.mp4",
+  "06a": "/home/user/deglau-videos/videos/gta6-mods/clips/4420b2b0-06a_roblox_app_im_spielhandy_BunnyRabbit.mp4",
+  "04c": "/home/user/deglau-videos/videos/gta6-mods/clips/4b1b3b55-04c_superman_laser_zerstoerung_Stoypanti.mp4",
+  "03b": "/home/user/deglau-videos/videos/gta6-mods/clips/4fddf478-03b_ps5_als_pferd_unterwegs_Vitorini.mp4",
+  "01c": "/home/user/deglau-videos/videos/gta6-mods/clips/62092baf-01c_starwars_auto_wurf_explosion_Kingy.mp4",
+  "02b": "/home/user/deglau-videos/videos/gta6-mods/clips/685f7f72-02b_invasion_atat_tie_fighter_AUSSCHNITT_JaegerHimselfToo.mp4",
+  "03c": "/home/user/deglau-videos/videos/gta6-mods/clips/6e7015a0-03c_ps5_als_hund_Vitorini.mp4",
+  "01d": "/home/user/deglau-videos/videos/gta6-mods/clips/6e756b78-01d_starwars_auto_schwebt_explodiert_Kingy.mp4",
+  "01f": "/home/user/deglau-videos/videos/gta6-mods/clips/758cdb97-01f_starwars_lichtschwert_kampf_gruen_Kingy.mp4",
+  "04b": "/home/user/deglau-videos/videos/gta6-mods/clips/7a78bef9-04b_superman_fliegen_flugzeug_Stoypanti.mp4",
+  "05b": "/home/user/deglau-videos/videos/gta6-mods/clips/7fc8e4f0-05b_handy_subway_surfers_BunnyRabbit.mp4",
+  "06c": "/home/user/deglau-videos/videos/gta6-mods/clips/91f6b4d2-06c_skateboard_mod_kante_Trojan.mp4",
+  "06b": "/home/user/deglau-videos/videos/gta6-mods/clips/94040f37-06b_skateboard_mod_strasse_Trojan.mp4",
+  "03f": "/home/user/deglau-videos/videos/gta6-mods/clips/98981af1-03f_ps5_figur_tauschen_Zufoba.mp4",
+  "01e": "/home/user/deglau-videos/videos/gta6-mods/clips/a2631c55-01e_starwars_lichtschwert_tattoo_laden_Kingy.mp4",
+  "05c": "/home/user/deglau-videos/videos/gta6-mods/clips/bcddb44e-05c_handy_crossy_road_BunnyRabbit.mp4",
+  "03e": "/home/user/deglau-videos/videos/gta6-mods/clips/bcf82487-03e_ps5_auto_spawnen_Zufoba.mp4",
+  "02a": "/home/user/deglau-videos/videos/gta6-mods/clips/c8609718-02a_invasion_atat_sternenzerstoerer_AUSSCHNITT_JaegerHimselfToo.mp4",
+  "05d": "/home/user/deglau-videos/videos/gta6-mods/clips/d0a9d1dd-05d_handy_kontrollzentrum_youtube_BunnyRabbit.mp4",
+  "05a": "/home/user/deglau-videos/videos/gta6-mods/clips/d1e889f2-05a_handy_ios_startet_BunnyRabbit.mp4",
+  "04a": "/home/user/deglau-videos/videos/gta6-mods/clips/e0b66a7a-04a_hulk_mod_ps5_Andrew2007.mp4",
+  "01a": "/home/user/deglau-videos/videos/gta6-mods/clips/e3105a2e-01a_starwars_machtstoss_im_laden_Kingy.mp4",
+  "01b": "/home/user/deglau-videos/videos/gta6-mods/clips/e5bb4ecc-01b_starwars_polizeiauto_anheben_Kingy.mp4",
+  "03d": "/home/user/deglau-videos/videos/gta6-mods/clips/ee456693-03d_ps5_als_papagei_fliegen_Vitorini.mp4"
+ },
+ "_quellen": "Clips: Kingy, JaegerHimselfToo (Ausschnitte ohne Bikini), Vitorini, Zufoba, Andrew2007, Stoypanti, BunnyRabbit, Trojan – Links in quellen.txt/uebersicht.txt. Jeder Shot nur 1x.",
+ "flash": 5.72,
+ "end": 60.0,
+ "title": {
+  "lines": [
+   "GTA 6 komplett",
+   "vermoddet"
+  ],
+  "emojis": [
+   "🤯",
+   "🔥"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "Jedes",
+   "Jedis"
+  ],
+  [
+   "Halkan",
+   "Hulk"
+  ],
+  [
+   "weiß",
+   "Vice"
+  ],
+  [
+   "skalten",
+   "skaten"
+  ],
+  [
+   "Mastenhaft",
+   "massenhaft"
+  ]
+ ],
+ "caption_colors": {
+  "GTA": "#FFD000",
+  "6": "#FFD000",
+  "STAR": "#FFD000",
+  "WARS": "#FFD000",
+  "VICE": "#FF3B8C",
+  "CITY": "#FF3B8C",
+  "CITY.": "#FF3B8C",
+  "AT-ATS,": "#D9E4EE",
+  "STERNENZERSTÖRER": "#D9E4EE",
+  "LICHTSCHWERTERN": "#FF3B3B",
+  "JEDIS": "#39FF14",
+  "POLIZEIAUTOS": "#3FC5FF",
+  "SUPERMAN,": "#3FC5FF",
+  "HULK": "#39FF14",
+  "DEGLAU": "#FFD000",
+  "IPHONE": "#D9E4EE",
+  "SUBWAY": "#FFD000",
+  "SURFERS,": "#FFD000",
+  "YOUTUBE": "#FF3B3B",
+  "TIKTOK": "#FF3B8C",
+  "PS5": "#3FC5FF",
+  "MOD-MENÜ,": "#3FC5FF",
+  "HUHN": "#FFD000",
+  "PFERD": "#FFD000",
+  "PAPAGEI": "#39FF14",
+  "SKATEN.": "#FFD000",
+  "INOFFIZIELLEN": "#FF3B3B",
+  "GEHACKTEN": "#FF3B3B",
+  "TAKE-TWO": "#FF3B3B",
+  "LÖSCHEN,": "#FF3B3B",
+  "GEILSTEN": "#FFD000"
+ },
+ "bigwords": [],
+ "sfx": [],
+ "icons": [
+  {
+   "img": "assets/gta6_kachel.png",
+   "t": [
+    22.7,
+    23.7
+   ],
+   "spin": 0,
+   "size": 420,
+   "y": 300,
+   "sfx": "swoosh"
+  },
+  {
+   "img": "videos/gta6-mods/ov/cta_r.mov",
+   "t": [
+    24.0,
+    26.0
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-mods/ov/st_ps5_r.mov",
+   "t": [
+    31.7,
+    33.1
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 300,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/gta6-mods/ov/st_inoff_r.mov",
+   "t": [
+    41.9,
+    43.3
+   ],
+   "spin": 0,
+   "size": 760,
+   "y": 300,
+   "sfx": "mouse_click"
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ },
+ "segments": [
+  {
+   "t": [
+    0.0,
+    1.4
+   ],
+   "src": [
+    "01d",
+    9.4,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    1.4,
+    2.8
+   ],
+   "src": [
+    "04a",
+    0.8,
+    null
+   ]
+  },
+  {
+   "t": [
+    2.8,
+    4.2
+   ],
+   "src": [
+    "04c",
+    11.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    4.2,
+    5.72
+   ],
+   "src": [
+    "01f",
+    3.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    5.72,
+    7.6
+   ],
+   "src": [
+    "02a",
+    0.1,
+    null
+   ],
+   "rect": [
+    0,
+    0.1,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    7.6,
+    9.0
+   ],
+   "src": [
+    "02b",
+    1.2,
+    null
+   ],
+   "rect": [
+    0,
+    0.1,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    9.0,
+    9.7
+   ],
+   "src": [
+    "02a",
+    2.0,
+    null
+   ],
+   "rect": [
+    0,
+    0.1,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    9.7,
+    11.4
+   ],
+   "src": [
+    "01e",
+    9.0,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    11.4,
+    13.1
+   ],
+   "src": [
+    "01b",
+    2.3,
+    null
+   ],
+   "rect": [
+    0,
+    0.07,
+    1,
+    0.83
+   ]
+  },
+  {
+   "t": [
+    13.1,
+    14.8
+   ],
+   "src": [
+    "01c",
+    2.5,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    14.8,
+    18.6
+   ],
+   "src": [
+    "04b",
+    2.6,
+    null
+   ]
+  },
+  {
+   "t": [
+    18.6,
+    20.2
+   ],
+   "src": [
+    "04a",
+    9.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    20.2,
+    22.5
+   ],
+   "src": [
+    "04c",
+    4.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    22.5,
+    24.2
+   ],
+   "src": [
+    "01f",
+    7.3,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    24.2,
+    25.9
+   ],
+   "src": [
+    "01a",
+    8.4,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    25.9,
+    28.6
+   ],
+   "src": [
+    "05a",
+    0.3,
+    null
+   ],
+   "cx": 0.55
+  },
+  {
+   "t": [
+    28.6,
+    29.55
+   ],
+   "src": [
+    "05b",
+    3.0,
+    null
+   ],
+   "cx": 0.55
+  },
+  {
+   "t": [
+    29.55,
+    30.2
+   ],
+   "src": [
+    "05d",
+    10.2,
+    null
+   ],
+   "cx": 0.55
+  },
+  {
+   "t": [
+    30.2,
+    31.4
+   ],
+   "src": [
+    "06a",
+    5.0,
+    null
+   ],
+   "cx": 0.55
+  },
+  {
+   "t": [
+    31.4,
+    33.2
+   ],
+   "src": [
+    "03e",
+    2.4,
+    null
+   ],
+   "cx": 0.6
+  },
+  {
+   "t": [
+    33.2,
+    34.4
+   ],
+   "src": [
+    "03a",
+    2.0,
+    null
+   ],
+   "rect": [
+    0,
+    0.22,
+    1,
+    0.78
+   ]
+  },
+  {
+   "t": [
+    34.4,
+    35.05
+   ],
+   "src": [
+    "03b",
+    6.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    35.05,
+    36.9
+   ],
+   "src": [
+    "03d",
+    2.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    36.9,
+    38.5
+   ],
+   "src": [
+    "06b",
+    9.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    38.5,
+    40.1
+   ],
+   "src": [
+    "06c",
+    0.9,
+    null
+   ]
+  },
+  {
+   "t": [
+    40.1,
+    41.9
+   ],
+   "src": [
+    "03d",
+    9.3,
+    null
+   ]
+  },
+  {
+   "t": [
+    41.9,
+    43.5
+   ],
+   "src": [
+    "01a",
+    1.4,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    43.5,
+    44.7
+   ],
+   "src": [
+    "03f",
+    1.3,
+    null
+   ],
+   "cx": 0.6
+  },
+  {
+   "t": [
+    44.7,
+    47.1
+   ],
+   "src": [
+    "03e",
+    8.6,
+    null
+   ]
+  },
+  {
+   "t": [
+    47.1,
+    49.4
+   ],
+   "src": [
+    "01b",
+    7.0,
+    null
+   ],
+   "rect": [
+    0,
+    0.07,
+    1,
+    0.83
+   ]
+  },
+  {
+   "t": [
+    49.4,
+    51.0
+   ],
+   "src": [
+    "03c",
+    7.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    51.0,
+    52.5
+   ],
+   "src": [
+    "05c",
+    6.0,
+    null
+   ],
+   "cx": 0.55
+  },
+  {
+   "t": [
+    52.5,
+    54.0
+   ],
+   "src": [
+    "03f",
+    9.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    54.0,
+    55.4
+   ],
+   "src": [
+    "01a",
+    10.5,
+    null
+   ],
+   "rect": [
+    0,
+    0.07,
+    1,
+    0.83
+   ]
+  },
+  {
+   "t": [
+    55.4,
+    56.9
+   ],
+   "src": [
+    "03c",
+    4.0,
+    null
+   ]
+  },
+  {
+   "t": [
+    56.9,
+    58.4
+   ],
+   "src": [
+    "01e",
+    0.3,
+    null
+   ],
+   "rect": [
+    0,
+    0,
+    1,
+    0.9
+   ]
+  },
+  {
+   "t": [
+    58.4,
+    60.0
+   ],
+   "src": [
+    "06b",
+    11.0,
+    null
+   ]
+  }
+ ]
+}

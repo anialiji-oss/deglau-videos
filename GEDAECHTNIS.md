@@ -37,7 +37,7 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- GTA 6 MODS (Download_60): Script V2 geschickt (Strand-Hinweis raus). Wenn Aufnahme kommt: ZWEI Versionen rendern – 1 Minute (`"end": 60.0`, Montage) UND normal (~1 s nach letztem Wort). Clips: videos/gta6-mods/clips (nicht im Repo).
+- GTA 6 MODS (Download_60): V1 GESCHICKT – normal (gta6_mods.mp4, 50,4 s, edit_kurz.json) + 1 Minute (gta6_mods_1min.mp4, edit.json), Titelbild Superman-Laser, posts.md. Warte auf Feedback.
 - **SNOWBALLZ:** Video V2 = 1 Minute (Deglau 19.12.: „mach 1 min“, Montage 34,3–60 s, jeder Shot nur 1x) geschickt → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/snowballz/edit.json` (Trailer neu laden).
 - **Animal Shelter 2:** Video V1 geschnitten + geschickt (17.12., 39,3 s, 10 Cam-Takes, davon passende automatisch rausgesucht) → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/animal-shelter-2/edit.json` (Trailer neu laden).
 - **ORMOD: Directive:** Video V1 geschnitten + geschickt (17.12., 47,5 s, 8 Cam-Takes) → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/ormod-directive/edit.json` (Trailer neu laden, siehe script.md).
@@ -49,6 +49,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 21.12.2026: GTA 6 Mods geschnitten: Aufnahme 1221_1 + 10 Cam-Takes (alle gefunden), Blitz 5,72. Zwei Versionen (normal 50,4 s + 1 Minute mit Montage). Zuschnitte: Kingy-Steuerung + „Compiling pipelines“ (rect), Vitorini-Text beim Huhn. Er sagte „TikTok“ statt Roblox – Bild zeigt Roblox-App.
 - 21.12.2026: Download_60 (GTA 6 Mods) – erst als Fake eingeschätzt, Deglau: „ist echt, sieht man öfter“. Nachrecherche: stimmt (inoffizieller PC-Port aus Leak + PS5-Jailbreak; Star-Wars-Mod, Android-Handy-Mod). iPhone/Discord, Roblox, Skateboard unbestätigt. Recherche in videos/gta6-mods/recherche.md, Clip-Auftrag an Deglau geschickt. Keine Download-Hinweise (Piraterie).
 - 15.12.2026: Clear the Snow (6,79 €, Koop bis 4) – Trailer geladen, Viral-Recherche-Auftrag an Deglau geschickt (erstes Mal).
 - 15.12.2026: Clear the Snow – viral_analyse.txt (16 Shorts) ausgewertet, Script V1 geschrieben (Hook „Freunde gründen Schneeräum-Firma, keiner arbeitet“, CTA „Schick das dem Freund …“). „gratis“ weggelassen (keine Demo mehr). V2: Gelber-Schnee-Gag rein (Deglau: auch ohne Bild okay). Spiel-Kachel bei „Gibt's auf Steam“ im Outro einblenden (Name nicht im Hook).
