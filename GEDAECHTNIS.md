@@ -37,6 +37,7 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
+- GTA 6 MODS (Download_60): Clip-Auftrag geschickt (PowerShell, Ordner gta6\mods) → warte auf Clips + uebersicht.txt, dann Script.
 - **SNOWBALLZ:** Video V2 = 1 Minute (Deglau 19.12.: „mach 1 min“, Montage 34,3–60 s, jeder Shot nur 1x) geschickt → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/snowballz/edit.json` (Trailer neu laden).
 - **Animal Shelter 2:** Video V1 geschnitten + geschickt (17.12., 39,3 s, 10 Cam-Takes, davon passende automatisch rausgesucht) → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/animal-shelter-2/edit.json` (Trailer neu laden).
 - **ORMOD: Directive:** Video V1 geschnitten + geschickt (17.12., 47,5 s, 8 Cam-Takes) → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/ormod-directive/edit.json` (Trailer neu laden, siehe script.md).
@@ -48,7 +49,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
-- 21.12.2026: Download_60 (GTA 6 „komplett zerrissen“: Star-Wars-AT-ATs am Strand, Discord/Roblox aufs Handy, Skateboard) geprüft → nicht bestätigt. GTA 6 offiziell nur auf Konsole, kein PC-Release, kein offizieller Mod-Support; Clips von @xsquiizzy (fremd, wirken KI-/Port-Fake), zum Teil Bikini-Szenen. Wie Download_57: nicht gemacht, Deglau gefragt (Alternative: „Fake-Check“).
+- 21.12.2026: Download_60 (GTA 6 Mods) – erst als Fake eingeschätzt, Deglau: „ist echt, sieht man öfter“. Nachrecherche: stimmt (inoffizieller PC-Port aus Leak + PS5-Jailbreak; Star-Wars-Mod, Android-Handy-Mod). iPhone/Discord, Roblox, Skateboard unbestätigt. Recherche in videos/gta6-mods/recherche.md, Clip-Auftrag an Deglau geschickt. Keine Download-Hinweise (Piraterie).
 - 15.12.2026: Clear the Snow (6,79 €, Koop bis 4) – Trailer geladen, Viral-Recherche-Auftrag an Deglau geschickt (erstes Mal).
 - 15.12.2026: Clear the Snow – viral_analyse.txt (16 Shorts) ausgewertet, Script V1 geschrieben (Hook „Freunde gründen Schneeräum-Firma, keiner arbeitet“, CTA „Schick das dem Freund …“). „gratis“ weggelassen (keine Demo mehr). V2: Gelber-Schnee-Gag rein (Deglau: auch ohne Bild okay). Spiel-Kachel bei „Gibt's auf Steam“ im Outro einblenden (Name nicht im Hook).
 - 15.12.2026: Hashtags: KEIN #fyp mehr (Deglau). Clear the Snow geschnitten – Voice 1215_3.mp4 (freestyle: „Ich bin Deglau“ erst nach den Features, Name nur über Spiel-Kachel bei „Steam“), 6 Cam-Takes (2 kamen nach), 32,4 s. Quellen rel=trailer_release, alt=trailer_alt; Szenenwechsel per ffmpeg scene-Detection gesucht (Trailer schneiden schnell). Pinkel-Szene gibt es doch im Release-Trailer (Tankstellen-Dach, rel 9.0–9.8) → bei „keiner arbeitet“. alt-Logo ab 61,2 s. Cover: alt 34.6 (Halle mit Traktoren) „EURE EIGENE SCHNEERÄUM-FIRMA!“.
