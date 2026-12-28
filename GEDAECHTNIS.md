@@ -37,7 +37,7 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- HACKUSATION (Download_66, App 5791010, Release 5.1.2027): Script V1 geschickt → warte auf OK + Aufnahme. ZWEI Versionen: ~30 s (normal, wie er redet) + 1 Minute.
+- HACKUSATION (Download_66, App 5791010, Release 5.1.2027): Script V2 (~45–50 s, Deglau wollte mehr reden) geschickt → warte auf OK + Aufnahme. ZWEI Versionen: normal (wie er redet) + 1 Minute.
 - ALIENS TOOK MY STUFF (App 4441950): Trailer geladen, Script V1 geschickt (videos/aliens-took-my-stuff/script.md) → warte auf OK + Aufnahme. Playtest bis 28.12. anfragbar.
 - GTA 6 MODS (Download_60): V1 GESCHICKT – normal (gta6_mods.mp4, 50,4 s, edit_kurz.json) + 1 Minute (gta6_mods_1min.mp4, edit.json), Titelbild Superman-Laser, posts.md. Warte auf Feedback.
 - **SNOWBALLZ:** Video V2 = 1 Minute (Deglau 19.12.: „mach 1 min“, Montage 34,3–60 s, jeder Shot nur 1x) geschickt → warte auf Feedback. Neu-Render: `python3 scripts/render.py videos/snowballz/edit.json` (Trailer neu laden).
