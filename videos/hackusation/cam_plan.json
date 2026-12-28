@@ -1,0 +1,107 @@
+[
+ {
+  "s": 0.0,
+  "e": 0.85,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-24-03.mp4",
+  "off": 2.92,
+  "r": 0.82
+ },
+ {
+  "s": 0.85,
+  "e": 2.16,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-21-13.mp4",
+  "off": 0.38,
+  "r": 0.7
+ },
+ {
+  "s": 2.16,
+  "e": 3.01,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-23-35.mp4",
+  "off": 6.41,
+  "r": 0.74
+ },
+ {
+  "s": 3.01,
+  "e": 4.18,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-23-00.mp4",
+  "off": 47.15,
+  "r": 0.7
+ },
+ {
+  "s": 4.18,
+  "e": 6.06,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-23-35.mp4",
+  "off": 7.08,
+  "r": 0.63
+ },
+ {
+  "s": 6.06,
+  "e": 10.36,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-18-30.mp4",
+  "off": 18.82,
+  "r": 0.86
+ },
+ {
+  "s": 10.36,
+  "e": 18.94,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-19-22.mp4",
+  "off": 10.96,
+  "r": 0.91
+ },
+ {
+  "s": 18.94,
+  "e": 23.0,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-19-49.mp4",
+  "off": -17.8,
+  "r": 0.96
+ },
+ {
+  "s": 23.0,
+  "e": 27.54,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-20-24.mp4",
+  "off": -7.07,
+  "r": 0.96
+ },
+ {
+  "s": 27.54,
+  "e": 32.1,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-21-13.mp4",
+  "off": -21.68,
+  "r": "manuell"
+ },
+ {
+  "s": 32.1,
+  "e": 38.2,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-23-00.mp4",
+  "off": 42.76,
+  "r": "manuell"
+ },
+ {
+  "s": 38.2,
+  "e": 43.65,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-23-35.mp4",
+  "off": -29.8,
+  "r": "manuell"
+ },
+ {
+  "s": 43.65,
+  "e": 48.57,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-24-03.mp4",
+  "off": -40.63,
+  "r": 0.95
+ },
+ {
+  "s": 48.57,
+  "e": 52.73,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-24-45.mp4",
+  "off": -38.87,
+  "r": 0.94
+ },
+ {
+  "s": 52.73,
+  "e": 60.6,
+  "take": "videos/hackusation/cam/facecam_2026-12-28_19-25-08.mp4",
+  "off": -47.74,
+  "r": 0.96
+ }
+]
