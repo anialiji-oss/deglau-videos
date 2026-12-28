@@ -8,9 +8,10 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 - [[CLAUDE]] – Ablauf „Mach das Game X“
 - [[referenz/voiceover-beispiele|Voiceover-Beispiele]] – Ton und Aufbau
 
-## Alle Videos (64, neueste oben)
+## Alle Videos (65, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
+| **hackusation** | Hackusation – Ban Your Friends · Recherche + Script V1 (28.12.2026, Steam-App 5791010) | – | [[videos/hackusation/script.md|script]] |
 | **aliens-took-my-stuff** | Aliens Took My Stuff – Recherche + Script V1 (21.12.2026, Steam-App 4441950) | – | [[videos/aliens-took-my-stuff/script.md|script]] |
 | **gta6-mods** | GTA 6 – komplett vermoddet · Script V2 (21.12.2026) | Titelbild, Beschreibungen, Schnittplan | [[videos/gta6-mods/script.md|script]] · [[videos/gta6-mods/posts.md|posts]] |
 | **snowballz** | SNOWBALLZ (Steam 5618230) | Titelbild, Beschreibungen, Schnittplan | [[videos/snowballz/script.md|script]] · [[videos/snowballz/posts.md|posts]] |
