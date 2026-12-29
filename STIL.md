@@ -418,3 +418,5 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - (17.12.) Nennt Deglau andere Spiele (z. B. „Rust, Tarkov und Satisfactory“), deren **Steam-Kacheln klein nebeneinander einblenden**, jede genau bei ihrem Wort, mit **kurzem Aufleuchten** (`"glow": true` im Icon, render.py) + mouse_click. Beispiel: videos/ormod-directive/edit.json.
 - (17.12.) Bei süßen/Cozy-Spielen (z. B. Tier-Simulator): Hook mit den SÜSSESTEN Tier-Szenen starten (Deglau) – „coolste Stellen zuerst“ heißt je nach Spiel: Action → Explosionen, Cozy → süße Tiere.
 - (17.12.) Deglau schickt oft mehr Cam-Takes als nötig, auch vertauscht → `cam_takes.py` sucht die passenden automatisch raus.
+
+- **Scriptlänge (Deglau, 28.12.2026):** „Lass mich mehr reden, damit es nicht so lang zieht“ → Scripts eher **40–50 s** gesprochen statt 25–35 s.
