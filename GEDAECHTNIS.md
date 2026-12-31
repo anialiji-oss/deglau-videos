@@ -52,6 +52,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 31.12.2026: Draw a Lie – Deglau: Cam nicht synchron. Ursache: cam_takes hatte für 11,8–13,9 s den falschen Take (14-22-04 statt 14-19-43). Geprüft, indem die Cam-Tonspur ab Voice-Zeit+Offset transkribiert und mit words.json verglichen wurde → alle anderen Abschnitte exakt. cam_plan.json korrigiert, beide Versionen neu.
 - 31.12.2026: Draw a Lie geschnitten (edit_kurz.json + edit.json). Liar's-Bar-Kachel bei „Liar's Bar“ (0,44 s). Wenig Trailer-Material → Steam-Screenshots als Zoom-Clips (stills/, zoompan 3 s) für die 1-Minuten-Montage. Store-Clips x2/x3 = gleiche Szenen wie Trailer → jeweils nur eine Quelle.
 - 29.12.2026: Download_67 = Draw a Lie (im TikTok nur „Paint your Bluff!“ aus dem Trailer). Steam-Recherche, Trailer, Kacheln (Spiel + Liar's Bar), Script V1 ~40–45 s (Deglau will länger reden, vgl. Hackusation).
 - 28.12.2026: Hackusation geschnitten. Trailer + Store-Clips zeigen dieselben Szenen → jede Szene nur aus einer Quelle; leichte Zeitlupe (0,75–0,9) weil wenig Material. Ende: Steam-Capsule (header.jpg) mit Zoom statt Trailer-Logokarte. cam_takes erwischt bei mehreren Ansätzen im Take den falschen → cam_plan.json von Hand korrigieren + cam_takes.build().

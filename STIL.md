@@ -424,3 +424,5 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - **Aufnahme-Mikro (Deglau, 31.12.2026):** In der Aufnahme-App immer **„Wave Link MicrophoneFX (Elgato Wave:3)“** wählen (nur Stimme mit Wave-Link-Filtern, ohne Spiel-/Discord-/Musik-Ton). Ist Wave Link geschlossen → „Mic In (Elgato Wave:3)“. NICHT: Wave Link Stream (enthält PC-Sound), Wave Link Monitor (Kopfhörer-Mix), EMEET-Cam- oder Corsair-Headset-Mikro (schlechter).
 
 - **Zu wenig Material für 1 Minute (31.12.2026):** Steam-Screenshots (appdetails `screenshots`) als 3-s-Zoom-Clips (ffmpeg zoompan, abwechselnd rein/raus) für die Montage nutzen statt Shots zu wiederholen.
+
+- **Cam-Sync prüfen (31.12.2026):** Nach cam_takes.py jeden Abschnitt kontrollieren: Cam-Ton ab (Voice-Start + off) ausschneiden, transkribieren, Wortzeiten mit words.json vergleichen. Auch Abschnitte mit r≈0.8 können der falsche Take sein.
