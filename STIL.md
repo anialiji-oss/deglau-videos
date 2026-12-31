@@ -426,3 +426,5 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - **Zu wenig Material für 1 Minute (31.12.2026):** Steam-Screenshots (appdetails `screenshots`) als 3-s-Zoom-Clips (ffmpeg zoompan, abwechselnd rein/raus) für die Montage nutzen statt Shots zu wiederholen.
 
 - **Cam-Sync prüfen (31.12.2026):** Nach cam_takes.py jeden Abschnitt kontrollieren: Cam-Ton ab (Voice-Start + off) ausschneiden, transkribieren, Wortzeiten mit words.json vergleichen. Auch Abschnitte mit r≈0.8 können der falsche Take sein.
+
+- **Verwandlungs-Szenen (31.12.2026):** Wenn Deglau etwas wie „aus einer 3 eine 8“ sagt, muss das Ergebnis (die fertige 8) GENAU beim Wort zu sehen sein und kurz stehen bleiben. Nicht wegschneiden, bevor das Ergebnis da ist. Notfalls Shot in Tempo-Stücke teilen (langsam/schnell).

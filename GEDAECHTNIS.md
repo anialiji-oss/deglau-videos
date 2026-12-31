@@ -52,6 +52,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 31.12.2026: Draw a Lie – Deglau: „malt aus einer 3 eine 8“ zu früh geschnitten. Mal-Szene jetzt 9,6–13,0 s in 3 Tempo-Stücken (3 sichtbar bei „3“, fertige 8 bei „8“, danach gehalten).
 - 31.12.2026: Draw a Lie – Deglau: Cam nicht synchron. Ursache: cam_takes hatte für 11,8–13,9 s den falschen Take (14-22-04 statt 14-19-43). Geprüft, indem die Cam-Tonspur ab Voice-Zeit+Offset transkribiert und mit words.json verglichen wurde → alle anderen Abschnitte exakt. cam_plan.json korrigiert, beide Versionen neu.
 - 31.12.2026: Draw a Lie geschnitten (edit_kurz.json + edit.json). Liar's-Bar-Kachel bei „Liar's Bar“ (0,44 s). Wenig Trailer-Material → Steam-Screenshots als Zoom-Clips (stills/, zoompan 3 s) für die 1-Minuten-Montage. Store-Clips x2/x3 = gleiche Szenen wie Trailer → jeweils nur eine Quelle.
 - 29.12.2026: Download_67 = Draw a Lie (im TikTok nur „Paint your Bluff!“ aus dem Trailer). Steam-Recherche, Trailer, Kacheln (Spiel + Liar's Bar), Script V1 ~40–45 s (Deglau will länger reden, vgl. Hackusation).
