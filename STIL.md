@@ -420,3 +420,5 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - (17.12.) Deglau schickt oft mehr Cam-Takes als nötig, auch vertauscht → `cam_takes.py` sucht die passenden automatisch raus.
 
 - **Scriptlänge (Deglau, 28.12.2026):** „Lass mich mehr reden, damit es nicht so lang zieht“ → Scripts eher **40–50 s** gesprochen statt 25–35 s.
+
+- **Aufnahme-Mikro (Deglau, 31.12.2026):** In der Aufnahme-App immer **„Wave Link MicrophoneFX (Elgato Wave:3)“** wählen (nur Stimme mit Wave-Link-Filtern, ohne Spiel-/Discord-/Musik-Ton). Ist Wave Link geschlossen → „Mic In (Elgato Wave:3)“. NICHT: Wave Link Stream (enthält PC-Sound), Wave Link Monitor (Kopfhörer-Mix), EMEET-Cam- oder Corsair-Headset-Mikro (schlechter).
