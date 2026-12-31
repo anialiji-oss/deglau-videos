@@ -37,7 +37,7 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- DRAW A LIE (Download_67, App 5613190, Release 14.1.2027): Script V1 geschickt (Liar's-Bar-Bezug am Anfang) → warte auf OK + Aufnahme. Wohl wieder 2 Versionen (normal + 1 Minute) anbieten.
+- DRAW A LIE (Download_67, 1231_1.mp4 + 6 Cams): 2 Versionen GESCHICKT (draw_a_lie.mp4 40,5 s / draw_a_lie_1min.mp4 60 s, Montage aus Steam-Screenshots als Zoom-Clips). ACHTUNG: Deglau sagt „14. November“ – richtig ist 14. JANUAR (Untertitel + Stempel korrigiert, Ton nicht) → gefragt, ob er den Satz neu aufnimmt. Warte auf Feedback.
 - HACKUSATION (Download_66): V1 GESCHICKT (hackusation.mp4, 60,9 s – er hat ~60 s gesprochen, daher nur EINE Version = schon 1 Minute). Cam 27,5–43,7 von Hand gesetzt (mehrere Ansätze in den Takes). Titelbild GUILTY BANNED, posts.md. Warte auf Feedback.
 - ALIENS TOOK MY STUFF (App 4441950): Trailer geladen, Script V1 geschickt (videos/aliens-took-my-stuff/script.md) → warte auf OK + Aufnahme. Playtest bis 28.12. anfragbar.
 - GTA 6 MODS (Download_60): V1 GESCHICKT – normal (gta6_mods.mp4, 50,4 s, edit_kurz.json) + 1 Minute (gta6_mods_1min.mp4, edit.json), Titelbild Superman-Laser, posts.md. Warte auf Feedback.
@@ -52,6 +52,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 31.12.2026: Draw a Lie geschnitten (edit_kurz.json + edit.json). Liar's-Bar-Kachel bei „Liar's Bar“ (0,44 s). Wenig Trailer-Material → Steam-Screenshots als Zoom-Clips (stills/, zoompan 3 s) für die 1-Minuten-Montage. Store-Clips x2/x3 = gleiche Szenen wie Trailer → jeweils nur eine Quelle.
 - 29.12.2026: Download_67 = Draw a Lie (im TikTok nur „Paint your Bluff!“ aus dem Trailer). Steam-Recherche, Trailer, Kacheln (Spiel + Liar's Bar), Script V1 ~40–45 s (Deglau will länger reden, vgl. Hackusation).
 - 28.12.2026: Hackusation geschnitten. Trailer + Store-Clips zeigen dieselben Szenen → jede Szene nur aus einer Quelle; leichte Zeitlupe (0,75–0,9) weil wenig Material. Ende: Steam-Capsule (header.jpg) mit Zoom statt Trailer-Logokarte. cam_takes erwischt bei mehreren Ansätzen im Take den falschen → cam_plan.json von Hand korrigieren + cam_takes.build().
 - 28.12.2026: Download_66 (soltekl, Hackusation) – Deglau will das Video, Anfang der Referenz als Idee. Steam-Recherche, Trailer + 5 Store-Clips geladen, Script V1.

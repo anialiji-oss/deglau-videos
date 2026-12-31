@@ -1,0 +1,334 @@
+{
+ "voice": "voice.m4a",
+ "words": "words.json",
+ "sources": {
+  "T": "/home/user/deglau-videos/videos/draw-a-lie/trailer_official.mp4",
+  "H": "/home/user/deglau-videos/videos/draw-a-lie/header_zoom.mp4",
+  "x1": "/home/user/deglau-videos/videos/draw-a-lie/extras/x1.mp4",
+  "x2": "/home/user/deglau-videos/videos/draw-a-lie/extras/x2.mp4",
+  "x4": "/home/user/deglau-videos/videos/draw-a-lie/extras/x4.mp4",
+  "s1": "/home/user/deglau-videos/videos/draw-a-lie/stills/s1.mp4",
+  "s2": "/home/user/deglau-videos/videos/draw-a-lie/stills/s2.mp4",
+  "s4": "/home/user/deglau-videos/videos/draw-a-lie/stills/s4.mp4",
+  "s5": "/home/user/deglau-videos/videos/draw-a-lie/stills/s5.mp4",
+  "s6": "/home/user/deglau-videos/videos/draw-a-lie/stills/s6.mp4",
+  "s7": "/home/user/deglau-videos/videos/draw-a-lie/stills/s7.mp4",
+  "s8": "/home/user/deglau-videos/videos/draw-a-lie/stills/s8.mp4",
+  "s9": "/home/user/deglau-videos/videos/draw-a-lie/stills/s9.mp4",
+  "s10": "/home/user/deglau-videos/videos/draw-a-lie/stills/s10.mp4"
+ },
+ "_quellen": "Offizieller Steam-Trailer (5613190), Store-Clips extras/x1,x2,x4 (x2 = gleiche Mal-Szene wie Trailer 30–33 -> Trailer-Teil nicht genutzt; x3 = Impostor wie Trailer 49–55 -> nicht genutzt), Steam-Screenshots als Zoom-Clips (stills/). Liar's-Bar-Kachel = Steam header_image 3097560.",
+ "flash": 5.1,
+ "title": {
+  "lines": [
+   "Lügen mit",
+   "dem Pinsel"
+  ],
+  "emojis": [
+   "🎨",
+   "🃏"
+  ]
+ },
+ "caption_fixes": [
+  [
+   "Liars",
+   "Liar's"
+  ],
+  [
+   "Worten",
+   "Wort"
+  ],
+  [
+   "müssten",
+   "müssen"
+  ],
+  [
+   "rumscheinen",
+   "rumschreien"
+  ],
+  [
+   "November",
+   "Januar"
+  ]
+ ],
+ "caption_colors": {
+  "LIAR'S": "#FF3B3B",
+  "BAR": "#FF3B3B",
+  "LÜGEN": "#FF3B3B",
+  "MALEN.": "#FFD000",
+  "6": "#39FF14",
+  "PINSEL": "#FFD000",
+  "3,": "#FF3B3B",
+  "8.": "#39FF14",
+  "OFFEN": "#3FC5FF",
+  "BLUFF": "#FF3B3B",
+  "VERLIERT,": "#FF3B3B",
+  "IMPOSTOR": "#FF3B3B",
+  "GEHEIME": "#FFD000",
+  "PROXIMITY": "#3FC5FF",
+  "CHAT,": "#3FC5FF",
+  "DEGLAU": "#FFD000",
+  "DRAW": "#FF3B3B",
+  "LIE": "#FF3B3B",
+  "14.": "#FFD000",
+  "JANUAR": "#FFD000",
+  "STEAM,": "#3FC5FF"
+ },
+ "bigwords": [],
+ "sfx": [
+  [
+   "steam_sound",
+   35.94
+  ]
+ ],
+ "icons": [
+  {
+   "img": "videos/draw-a-lie/kachel_liarsbar.png",
+   "t": [
+    0.44,
+    1.9
+   ],
+   "spin": 0,
+   "size": 560,
+   "y": 1180,
+   "sfx": "mouse_click",
+   "glow": true
+  },
+  {
+   "img": "videos/draw-a-lie/ov_cta_r.mov",
+   "t": [
+    30.8,
+    32.8
+   ],
+   "spin": 0,
+   "size": 860,
+   "y": 560,
+   "sfx": "mouse_click"
+  },
+  {
+   "img": "videos/draw-a-lie/spiel_kachel.png",
+   "t": [
+    33.75,
+    34.9
+   ],
+   "spin": 0,
+   "size": 640,
+   "y": 380,
+   "sfx": "mouse_click",
+   "glow": true
+  },
+  {
+   "img": "assets/steam_logo.png",
+   "t": [
+    35.9,
+    36.6
+   ],
+   "spin": 1.0,
+   "size": 260,
+   "y": 690
+  },
+  {
+   "img": "videos/draw-a-lie/ov_datum_r.mov",
+   "t": [
+    36.6,
+    38.0
+   ],
+   "spin": 0,
+   "size": 740,
+   "y": 300,
+   "sfx": "mouse_click"
+  }
+ ],
+ "facecam": {
+  "src": "cam_full_src.mp4",
+  "offset": 0,
+  "h": 640,
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "grade": false
+ },
+ "output": "/home/user/deglau-videos/videos/draw-a-lie/draw_a_lie.mp4",
+ "end": 40.5,
+ "segments": [
+  {
+   "t": [
+    0,
+    1.6
+   ],
+   "src": [
+    "T",
+    16.15,
+    18.0
+   ]
+  },
+  {
+   "t": [
+    1.6,
+    2.7
+   ],
+   "src": [
+    "T",
+    40.1,
+    41.5
+   ]
+  },
+  {
+   "t": [
+    2.7,
+    3.8
+   ],
+   "src": [
+    "T",
+    19.0,
+    20.5
+   ]
+  },
+  {
+   "t": [
+    3.8,
+    5.1
+   ],
+   "src": [
+    "T",
+    27.2,
+    29.0
+   ]
+  },
+  {
+   "t": [
+    5.1,
+    7.2
+   ],
+   "src": [
+    "T",
+    0.5,
+    3.0
+   ]
+  },
+  {
+   "t": [
+    7.2,
+    10.3
+   ],
+   "src": [
+    "T",
+    10.0,
+    13.5
+   ]
+  },
+  {
+   "t": [
+    10.3,
+    12.4
+   ],
+   "src": [
+    "T",
+    5.4,
+    null
+   ]
+  },
+  {
+   "t": [
+    12.4,
+    14.6
+   ],
+   "src": [
+    "T",
+    36.5,
+    39.0
+   ]
+  },
+  {
+   "t": [
+    14.6,
+    17.1
+   ],
+   "src": [
+    "T",
+    21.0,
+    24.0
+   ]
+  },
+  {
+   "t": [
+    17.1,
+    19.3
+   ],
+   "src": [
+    "T",
+    42.0,
+    44.8
+   ]
+  },
+  {
+   "t": [
+    19.3,
+    23.6
+   ],
+   "src": [
+    "T",
+    49.3,
+    55.0
+   ]
+  },
+  {
+   "t": [
+    23.6,
+    28.6
+   ],
+   "src": [
+    "x1",
+    0.0,
+    6.0
+   ]
+  },
+  {
+   "t": [
+    28.6,
+    33.2
+   ],
+   "src": [
+    "x2",
+    0.0,
+    5.5
+   ]
+  },
+  {
+   "t": [
+    33.2,
+    35.9
+   ],
+   "src": [
+    "x4",
+    0.5,
+    3.5
+   ]
+  },
+  {
+   "t": [
+    35.9,
+    38.0
+   ],
+   "src": [
+    "T",
+    58.0,
+    60.6
+   ]
+  },
+  {
+   "t": [
+    38.0,
+    40.5
+   ],
+   "src": [
+    "s4",
+    0.0,
+    null
+   ]
+  }
+ ]
+}
