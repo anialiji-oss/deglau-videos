@@ -8,9 +8,10 @@ Startseite für Obsidian. Alles, was Claude sich merkt, steht hier im Projekt.
 - [[CLAUDE]] – Ablauf „Mach das Game X“
 - [[referenz/voiceover-beispiele|Voiceover-Beispiele]] – Ton und Aufbau
 
-## Alle Videos (66, neueste oben)
+## Alle Videos (67, neueste oben)
 | Ordner | Thema | Vorhanden | Notizen |
 |---|---|---|---|
+| **tontics-gallery-heist** | Tontics: Gallery Heist · Recherche + Script V1 (31.12.2026, Steam-App 5644030) | – | [[videos/tontics-gallery-heist/script.md|script]] |
 | **draw-a-lie** | Draw a Lie · Recherche + Script V1 (29.12.2026, Steam-App 5613190) | Titelbild, Beschreibungen, Schnittplan | [[videos/draw-a-lie/script.md|script]] · [[videos/draw-a-lie/posts.md|posts]] |
 | **hackusation** | Hackusation – Ban Your Friends · Recherche + Script V1 (28.12.2026, Steam-App 5791010) | Titelbild, Beschreibungen, Schnittplan | [[videos/hackusation/script.md|script]] · [[videos/hackusation/posts.md|posts]] |
 | **aliens-took-my-stuff** | Aliens Took My Stuff – Recherche + Script V1 (21.12.2026, Steam-App 4441950) | – | [[videos/aliens-took-my-stuff/script.md|script]] |

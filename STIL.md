@@ -428,3 +428,5 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - **Cam-Sync prüfen (31.12.2026):** Nach cam_takes.py jeden Abschnitt kontrollieren: Cam-Ton ab (Voice-Start + off) ausschneiden, transkribieren, Wortzeiten mit words.json vergleichen. Auch Abschnitte mit r≈0.8 können der falsche Take sein.
 
 - **Verwandlungs-Szenen (31.12.2026):** Wenn Deglau etwas wie „aus einer 3 eine 8“ sagt, muss das Ergebnis (die fertige 8) GENAU beim Wort zu sehen sein und kurz stehen bleiben. Nicht wegschneiden, bevor das Ergebnis da ist. Notfalls Shot in Tempo-Stücke teilen (langsam/schnell).
+
+- **Lustige Szenen (Deglau, 31.12.2026):** Wenn Deglau „lustige Clips“ will: die witzigsten Trailer-Momente (Reaktionen, Fails, knapp entkommen) nach vorne und an die passenden Sätze. Fremdes Gameplay aus der Referenz trotzdem NICHT verwenden – nur offizielles Material.
