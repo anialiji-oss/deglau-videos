@@ -430,3 +430,5 @@ Ziel: Alles, was gesagt wird, auch **sehen**. Gameplay läuft immer weiter dahin
 - **Verwandlungs-Szenen (31.12.2026):** Wenn Deglau etwas wie „aus einer 3 eine 8“ sagt, muss das Ergebnis (die fertige 8) GENAU beim Wort zu sehen sein und kurz stehen bleiben. Nicht wegschneiden, bevor das Ergebnis da ist. Notfalls Shot in Tempo-Stücke teilen (langsam/schnell).
 
 - **Lustige Szenen (Deglau, 31.12.2026):** Wenn Deglau „lustige Clips“ will: die witzigsten Trailer-Momente (Reaktionen, Fails, knapp entkommen) nach vorne und an die passenden Sätze. Fremdes Gameplay aus der Referenz trotzdem NICHT verwenden – nur offizielles Material.
+
+- **Transkription (01.01.2027):** `python3 scripts/tr3.py <audio/video> <out.json> "<Namen>"` (faster-whisper medium, Bindestrich-Teile werden zusammengefügt). Neuer Container → vorher `pip install faster-whisper`. Trailer müssen in neuen Containern neu geladen werden (Steam-API).

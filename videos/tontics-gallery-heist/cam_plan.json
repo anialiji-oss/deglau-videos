@@ -1,0 +1,65 @@
+[
+ {
+  "s": 0.0,
+  "e": 4.85,
+  "take": "videos/tontics-gallery-heist/cam/facecam_2027-01-01_19-55-56.mp4",
+  "off": 15.86,
+  "r": 0.93
+ },
+ {
+  "s": 4.85,
+  "e": 10.43,
+  "take": "videos/tontics-gallery-heist/cam/facecam_2027-01-01_19-57-31.mp4",
+  "off": 9.55,
+  "r": 0.91
+ },
+ {
+  "s": 10.43,
+  "e": 16.09,
+  "take": "videos/tontics-gallery-heist/cam/facecam_2027-01-01_19-58-36.mp4",
+  "off": 5.16,
+  "r": 0.95
+ },
+ {
+  "s": 16.09,
+  "e": 23.9,
+  "take": "videos/tontics-gallery-heist/cam/facecam_2027-01-01_19-59-21.mp4",
+  "off": 6.26,
+  "r": 0.91
+ },
+ {
+  "s": 23.9,
+  "e": 27.42,
+  "take": "videos/tontics-gallery-heist/cam/facecam_2027-01-01_20-00-11.mp4",
+  "off": -0.64,
+  "r": 0.95
+ },
+ {
+  "s": 27.42,
+  "e": 32.0,
+  "take": "videos/tontics-gallery-heist/cam/facecam_2027-01-01_20-00-51.mp4",
+  "off": -6.05,
+  "r": 0.85
+ },
+ {
+  "s": 32.0,
+  "e": 37.57,
+  "take": "videos/tontics-gallery-heist/cam/facecam_2027-01-01_20-01-27.mp4",
+  "off": -24.28,
+  "r": 0.96
+ },
+ {
+  "s": 37.57,
+  "e": 41.94,
+  "take": "videos/tontics-gallery-heist/cam/facecam_2027-01-01_20-02-01.mp4",
+  "off": -33.75,
+  "r": 0.95
+ },
+ {
+  "s": 41.94,
+  "e": 49.5,
+  "take": "videos/tontics-gallery-heist/cam/facecam_2027-01-01_20-02-36.mp4",
+  "off": -36.93,
+  "r": 0.98
+ }
+]

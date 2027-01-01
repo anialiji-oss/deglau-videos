@@ -37,7 +37,7 @@
 - Abgelehnt/nicht machen: fremde Videos 1:1 kopieren, Nacktheit/sexualisierte Inhalte, YouTube-Sperren umgehen, Secrets ausgeben.
 
 ## Offen
-- TONTICS: GALLERY HEIST (Download_68, App 5644030, 6,79 €, seit 16.12.2026): Script V1 geschickt → warte auf OK + Aufnahme. Deglau will LUSTIGE Szenen → Cinematic-Trailer (trailer.mp4) hat die lustigen Momente. Wohl wieder normal + 1 Minute.
+- TONTICS: GALLERY HEIST (0101_1.mp4 + 9 Cams): 2 Versionen GESCHICKT (tontics.mp4 49,7 s / tontics_1min.mp4 60 s), lustige Trailer-Szenen (Tanz neben Wache, Disko im Archivraum, Klo, Wache trägt Dieb). Cam-Sync Wort für Wort geprüft (alle 9 Abschnitte ok). Warte auf Feedback.
 - DRAW A LIE (Download_67, 1231_1.mp4 + 6 Cams): 2 Versionen GESCHICKT (draw_a_lie.mp4 40,5 s / draw_a_lie_1min.mp4 60 s, Montage aus Steam-Screenshots als Zoom-Clips). ACHTUNG: Deglau sagt „14. November“ – richtig ist 14. JANUAR (Untertitel + Stempel korrigiert, Ton nicht) → gefragt, ob er den Satz neu aufnimmt. Warte auf Feedback.
 - HACKUSATION (Download_66): V1 GESCHICKT (hackusation.mp4, 60,9 s – er hat ~60 s gesprochen, daher nur EINE Version = schon 1 Minute). Cam 27,5–43,7 von Hand gesetzt (mehrere Ansätze in den Takes). Titelbild GUILTY BANNED, posts.md. Warte auf Feedback.
 - ALIENS TOOK MY STUFF (App 4441950): Trailer geladen, Script V1 geschickt (videos/aliens-took-my-stuff/script.md) → warte auf OK + Aufnahme. Playtest bis 28.12. anfragbar.
@@ -53,6 +53,7 @@
 - Ältere Ideen ohne Clips: goldener Rolls-Royce, Dimensions-Koffer.
 
 ## Verlauf (neueste oben)
+- 01.01.2027: Tontics geschnitten. Neuer Container: faster-whisper fehlte → `pip install faster-whisper`; Transkription jetzt als `scripts/tr3.py` im Repo (vorher nur im Scratchpad).
 - 31.12.2026: Download_68 = Tontics: Gallery Heist (erst Act Normal/Sussy NPC geprüft – passten nicht). Referenz-Gameplay gehört anderem Creator → nicht verwenden, nur Trailer. Script V1.
 - 31.12.2026: Draw a Lie – Deglau: „malt aus einer 3 eine 8“ zu früh geschnitten. Mal-Szene jetzt 9,6–13,0 s in 3 Tempo-Stücken (3 sichtbar bei „3“, fertige 8 bei „8“, danach gehalten).
 - 31.12.2026: Draw a Lie – Deglau: Cam nicht synchron. Ursache: cam_takes hatte für 11,8–13,9 s den falschen Take (14-22-04 statt 14-19-43). Geprüft, indem die Cam-Tonspur ab Voice-Zeit+Offset transkribiert und mit words.json verglichen wurde → alle anderen Abschnitte exakt. cam_plan.json korrigiert, beide Versionen neu.
